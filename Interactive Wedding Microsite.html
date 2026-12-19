@@ -1,0 +1,3636 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" style="color-scheme: light; background-color: #FAF8FC;">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aparna &amp; Suman — Wedding Celebration</title>
+
+  <!-- Google Fonts: Alex Brush (locked couple names), Cormorant Garamond, Plus Jakarta Sans & Noto Serif Bengali -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Noto+Serif+Bengali:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN with dynamic RGB token config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: 'rgb(var(--c-ivory) / <alpha-value>)',
+            champagne: 'rgb(var(--c-champagne) / <alpha-value>)',
+            'champagne-deep': 'rgb(var(--c-champagne-deep) / <alpha-value>)',
+            gold: 'rgb(var(--c-gold) / <alpha-value>)',
+            'gold-light': 'rgb(var(--c-gold-light) / <alpha-value>)',
+            'gold-dark': 'rgb(var(--c-gold-dark) / <alpha-value>)',
+            sage: 'rgb(var(--c-sage) / <alpha-value>)',
+            'sage-soft': 'rgb(var(--c-sage-soft) / <alpha-value>)',
+            rose: 'rgb(var(--c-rose) / <alpha-value>)',
+            'rose-soft': 'rgb(var(--c-rose-soft) / <alpha-value>)',
+            charcoal: 'rgb(var(--c-charcoal) / <alpha-value>)',
+            'charcoal-soft': 'rgb(var(--c-charcoal-soft) / <alpha-value>)',
+            'charcoal-muted': 'rgb(var(--c-charcoal-muted) / <alpha-value>)'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            script: ['"Alex Brush"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            bengali: ['"Noto Serif Bengali"', '"Cormorant Garamond"', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ==========================================================================
+       Default Theme Tokens: Royal Purple (RGB triplets for Tailwind alpha support)
+       ========================================================================== */
+    :root {
+      --c-ivory: 250 248 252;
+      --c-champagne: 243 238 249;
+      --c-champagne-deep: 231 221 242;
+      --c-gold: 158 122 196;
+      --c-gold-light: 192 165 220;
+      --c-gold-dark: 109 70 150;
+      --c-sage: 88 52 126;
+      --c-sage-soft: 236 229 245;
+      --c-rose: 184 128 170;
+      --c-rose-soft: 246 235 244;
+      --c-charcoal: 42 30 56;
+      --c-charcoal-soft: 86 70 104;
+      --c-charcoal-muted: 122 106 138;
+    }
+
+    html {
+      color-scheme: light;
+      background-color: rgb(var(--c-ivory));
+      color: rgb(var(--c-charcoal));
+      overflow-x: clip;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: rgb(var(--c-ivory));
+      color: rgb(var(--c-charcoal));
+      min-height: 100vh;
+      overflow-x: clip;
+      margin: 0;
+    }
+
+    /* Fixed full-viewport Bengali background layer (mobile URL-bar safe) */
+    .bengali-bg-layer {
+      min-height: 100vh;
+      min-height: 100lvh;
+    }
+
+    /* Translucent editorial card surface with crisp depth */
+    .frosted-card {
+      background-color: rgb(var(--c-ivory) / 0.88);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .editorial-shadow {
+      box-shadow:
+        0 16px 42px -20px rgb(var(--c-charcoal) / 0.16),
+        0 4px 14px -4px rgb(var(--c-gold-dark) / 0.1);
+    }
+
+    /* Locked Alex Brush styling for Aparna & Suman */
+    .couple-script-name {
+      font-family: 'Alex Brush', cursive;
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: 0.01em;
+    }
+
+    /* Soft bottom fade mask for heritage Thakurdalan arches */
+    .arch-fade-mask {
+      -webkit-mask-image: linear-gradient(to bottom, #000 56%, transparent 100%);
+      mask-image: linear-gradient(to bottom, #000 56%, transparent 100%);
+    }
+
+    /* Responsive Hero Prodip lamp positioning (clears saree borders & mobile edges) */
+    .hero-lamp-left {
+      left: max(12px, calc(50% - 350px));
+    }
+    .hero-lamp-right {
+      right: max(12px, calc(50% - 350px));
+    }
+    @media (min-width: 768px) {
+      .hero-lamp-left {
+        left: max(70px, calc(50% - 350px));
+      }
+      .hero-lamp-right {
+        right: max(70px, calc(50% - 350px));
+      }
+    }
+
+    /* Progressive-enhancement scroll reveal (content stays visible by default) */
+    .reveal {
+      opacity: 1;
+      transform: none;
+    }
+    html.reveal-ready .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    html.reveal-ready .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       Bengali Background Density Modes (Grand / Classic / Minimal)
+       ========================================================================== */
+    body[data-bg-style="classic"] .bg-grand-only {
+      display: none !important;
+    }
+    body[data-bg-style="minimal"] .bg-grand-only,
+    body[data-bg-style="minimal"] .bg-classic-up {
+      display: none !important;
+    }
+    body[data-bg-style="minimal"] .jamdani-overlay {
+      opacity: 0.28;
+    }
+
+    /* ==========================================================================
+       Gentle Heritage Animations
+       ========================================================================== */
+    @keyframes alpanaSpinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes alpanaSpinReverse {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes floatSoft {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes toranSway {
+      0%, 100% { transform: rotate(-2.5deg); }
+      50% { transform: rotate(2.5deg); }
+    }
+    @keyframes flameFlicker {
+      0%, 100% { transform: scaleY(1) rotate(-1deg); opacity: 0.95; }
+      35% { transform: scaleY(1.1) rotate(1.8deg); opacity: 1; }
+      70% { transform: scaleY(0.92) rotate(-1.5deg); opacity: 0.88; }
+    }
+    @keyframes diyaPulse {
+      0%, 100% { transform: scale(1); opacity: 0.82; }
+      50% { transform: scale(1.12); opacity: 1; }
+    }
+    @keyframes petalFall {
+      0% { transform: translate3d(0, -10vh, 0); opacity: 0; }
+      12% { opacity: var(--p-opacity, 0.68); }
+      85% { opacity: var(--p-opacity, 0.68); }
+      100% { transform: translate3d(var(--drift-x, 36px), 112vh, 0); opacity: 0; }
+    }
+    @keyframes petalSpin {
+      0%, 100% { transform: rotate(-22deg) scale(1); }
+      50% { transform: rotate(24deg) scale(0.92); }
+    }
+
+    .alpana-spin {
+      animation: alpanaSpinSlow 110s linear infinite;
+      transform-origin: center;
+    }
+    .alpana-spin-reverse {
+      animation: alpanaSpinReverse 135s linear infinite;
+      transform-origin: center;
+    }
+    .float-soft {
+      animation: floatSoft 7.5s ease-in-out infinite;
+    }
+    .toran-sway {
+      transform-origin: top center;
+      animation: toranSway 5.8s ease-in-out infinite;
+    }
+    .toran-sway-delay {
+      transform-origin: top center;
+      animation: toranSway 6.6s ease-in-out -2.4s infinite;
+    }
+    .prodip-flame {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: flameFlicker 2.1s ease-in-out infinite;
+    }
+    .diya-aura {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: diyaPulse 2.8s ease-in-out infinite;
+    }
+
+    .bengali-petal {
+      position: absolute;
+      top: 0;
+      will-change: transform, opacity;
+      animation: petalFall var(--fall-dur, 18s) linear var(--fall-delay, 0s) infinite;
+    }
+    .bengali-petal-inner {
+      display: block;
+      will-change: transform;
+      animation: petalSpin var(--spin-dur, 7.5s) ease-in-out infinite;
+    }
+    .bengali-petal-inner svg {
+      display: block;
+    }
+
+    /* Drawer scrollbar polish */
+    .drawer-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .drawer-scroll::-webkit-scrollbar-thumb {
+      background-color: rgb(var(--c-gold) / 0.4);
+      border-radius: 999px;
+    }
+
+    /* Reduced motion accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      #bengaliPetalsLayer {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body data-bg-style="grand" class="antialiased selection:bg-gold/25 selection:text-charcoal">
+
+  <!-- =========================================================================
+       0. Fixed Full-Viewport Bengali Wedding Background Layer
+       ========================================================================= -->
+  <div id="bengaliBgLayer" class="bengali-bg-layer fixed inset-0 z-0 pointer-events-none select-none overflow-hidden" aria-hidden="true">
+    <!-- Ambient theme-tinted radial depth washes -->
+    <div
+      class="absolute inset-0"
+      style="background:
+        radial-gradient(circle at 12% 10%, rgb(var(--c-gold) / 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 88% 18%, rgb(var(--c-rose) / 0.11) 0%, transparent 38%),
+        radial-gradient(circle at 50% 92%, rgb(var(--c-sage) / 0.10) 0%, transparent 46%);"
+    ></div>
+
+    <!-- Dhakai Jamdani Weave + Shared Reusable Bengali Heritage SVG Symbols -->
+    <svg class="jamdani-overlay block w-full h-full opacity-90" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <!-- Dhakai Jamdani & Nakshi Kantha diamond-buti handloom weave -->
+        <pattern id="bengaliJamdaniTile" width="140" height="140" patternUnits="userSpaceOnUse">
+          <!-- Soft diagonal loom lattice -->
+          <path d="M0 70 L70 0 L140 70 L70 140 Z" fill="none" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="0.65" stroke-opacity="0.20" />
+          <path d="M0 70 L70 0 M70 140 L140 70" fill="none" style="stroke: rgb(var(--c-sage, 88 52 126));" stroke-width="0.45" stroke-opacity="0.14" stroke-dasharray="3 5" />
+          <!-- Center lotus buti -->
+          <g transform="translate(70 70)">
+            <path d="M0 -13 C5 -6 5 6 0 13 C-5 6 -5 -6 0 -13 Z" style="fill: rgb(var(--c-gold, 158 122 196));" fill-opacity="0.11" />
+            <path d="M-13 0 C-6 -5 6 -5 13 0 C6 5 -6 5 -13 0 Z" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.11" />
+            <circle cx="0" cy="0" r="2.2" style="fill: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.22" />
+            <circle cx="0" cy="-19" r="1.2" style="fill: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.18" />
+            <circle cx="0" cy="19" r="1.2" style="fill: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.18" />
+            <circle cx="-19" cy="0" r="1.2" style="fill: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.18" />
+            <circle cx="19" cy="0" r="1.2" style="fill: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.18" />
+          </g>
+          <!-- Corner star dots -->
+          <circle cx="0" cy="0" r="2" style="fill: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.18" />
+          <circle cx="140" cy="0" r="2" style="fill: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.18" />
+          <circle cx="0" cy="140" r="2" style="fill: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.18" />
+          <circle cx="140" cy="140" r="2" style="fill: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.18" />
+        </pattern>
+
+        <!-- Alpana (আলপনা) Lotus Mandala -->
+        <symbol id="alpanaMandala" viewBox="0 0 320 320">
+          <g transform="translate(160 160)" fill="none" style="stroke: rgb(var(--c-gold-dark, 109 70 150));">
+            <circle r="148" stroke-width="1.4" stroke-opacity="0.55" />
+            <circle r="136" stroke-width="1.1" stroke-dasharray="4 6" stroke-opacity="0.55" />
+            <circle r="112" stroke-width="1.3" stroke-opacity="0.6" />
+            <circle r="76" stroke-width="1.2" stroke-opacity="0.65" />
+            <circle r="44" stroke-width="1.2" stroke-opacity="0.7" />
+            <circle r="18" stroke-width="1.4" stroke-opacity="0.8" />
+            <circle r="7" style="fill: rgb(var(--c-gold, 158 122 196));" fill-opacity="0.55" stroke="none" />
+            <!-- 12 Outer Alpana Petals -->
+            <g stroke-width="1.2" stroke-opacity="0.6">
+              <path d="M0 -112 C22 -128 16 -144 0 -150 C-16 -144 -22 -128 0 -112 Z" />
+              <path d="M0 -112 C22 -128 16 -144 0 -150 C-16 -144 -22 -128 0 -112 Z" transform="rotate(30)" />
+              <path d="M0 -112 C22 -128 16 -144 0 -150 C-16 -144 -22 -128 0 -112 Z" transform="rotate(60)" />
+              <path d="M0 -112 C22 -128 16 -144 0 -150 C-16 -144 -22 -128 0 -112 Z" transform="rotate(90)" />
+              <path d="M0 -112 C22 -128 16 -144 0 -150 C-16 -144 -22 -128 0 -112 Z" transform="rotate(120)" />
+              <path d="M0 -112 C22 -128 16 -144 0 -150 C-16 -144 -22 -128 0 -112 Z" transform="rotate(150)" />
+              <path d="M0 -112 C22 -128 16 -144 0 -150 C-16 -144 -22 -128 0 -112 Z" transform="rotate(180)" />
+              <path d="M0 -112 C22 -128 16 -144 0 -150 C-16 -144 -22 -128 0 -112 Z" transform="rotate(210)" />
+              <path d="M0 -112 C22 -128 16 -144 0 -150 C-16 -144 -22 -128 0 -112 Z" transform="rotate(240)" />
+              <path d="M0 -112 C22 -128 16 -144 0 -150 C-16 -144 -22 -128 0 -112 Z" transform="rotate(270)" />
+              <path d="M0 -112 C22 -128 16 -144 0 -150 C-16 -144 -22 -128 0 -112 Z" transform="rotate(300)" />
+              <path d="M0 -112 C22 -128 16 -144 0 -150 C-16 -144 -22 -128 0 -112 Z" transform="rotate(330)" />
+            </g>
+            <!-- 8 Inner Lotus Petals -->
+            <g stroke-width="1.25" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.14">
+              <path d="M0 -44 C20 -66 18 -94 0 -108 C-18 -94 -20 -66 0 -44 Z" />
+              <path d="M0 -44 C20 -66 18 -94 0 -108 C-18 -94 -20 -66 0 -44 Z" transform="rotate(45)" />
+              <path d="M0 -44 C20 -66 18 -94 0 -108 C-18 -94 -20 -66 0 -44 Z" transform="rotate(90)" />
+              <path d="M0 -44 C20 -66 18 -94 0 -108 C-18 -94 -20 -66 0 -44 Z" transform="rotate(135)" />
+              <path d="M0 -44 C20 -66 18 -94 0 -108 C-18 -94 -20 -66 0 -44 Z" transform="rotate(180)" />
+              <path d="M0 -44 C20 -66 18 -94 0 -108 C-18 -94 -20 -66 0 -44 Z" transform="rotate(225)" />
+              <path d="M0 -44 C20 -66 18 -94 0 -108 C-18 -94 -20 -66 0 -44 Z" transform="rotate(270)" />
+              <path d="M0 -44 C20 -66 18 -94 0 -108 C-18 -94 -20 -66 0 -44 Z" transform="rotate(315)" />
+            </g>
+            <!-- Rice-paste Alpana dots -->
+            <g style="fill: rgb(var(--c-sage, 88 52 126));" stroke="none" fill-opacity="0.45">
+              <circle cx="0" cy="-124" r="3" />
+              <circle cx="0" cy="124" r="3" />
+              <circle cx="-124" cy="0" r="3" />
+              <circle cx="124" cy="0" r="3" />
+              <circle cx="88" cy="-88" r="2.6" />
+              <circle cx="88" cy="88" r="2.6" />
+              <circle cx="-88" cy="88" r="2.6" />
+              <circle cx="-88" cy="-88" r="2.6" />
+            </g>
+          </g>
+        </symbol>
+
+        <!-- Kalka (কলকা) Paisley Corner Flourish -->
+        <symbol id="kalkaCorner" viewBox="0 0 220 220">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 196 C18 112 72 42 192 20" style="stroke: rgb(var(--c-gold-dark, 109 70 150));" stroke-width="1.8" stroke-opacity="0.62" />
+            <path d="M30 162 C24 106 66 56 146 34" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1.1" stroke-dasharray="3 4" stroke-opacity="0.65" />
+            <!-- Main Kalka teardrop -->
+            <path d="M46 112 C28 84 42 46 78 44 C106 42 114 70 96 86 C82 98 62 94 60 80 C58 68 72 60 80 68" style="stroke: rgb(var(--c-sage, 88 52 126)); fill: rgb(var(--c-rose, 184 128 170));" stroke-width="1.6" fill-opacity="0.18" stroke-opacity="0.68" />
+            <!-- Side leaves -->
+            <path d="M36 146 C14 134 12 110 26 98 C38 112 42 128 36 146 Z" style="fill: rgb(var(--c-gold, 158 122 196)); stroke: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.24" stroke-width="1.1" />
+            <path d="M108 42 C112 18 134 10 150 22 C136 36 122 44 108 42 Z" style="fill: rgb(var(--c-gold, 158 122 196)); stroke: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.24" stroke-width="1.1" />
+            <path d="M74 108 C92 108 106 96 112 80 C94 82 80 92 74 108 Z" style="fill: rgb(var(--c-sage, 88 52 126)); stroke: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.18" stroke-width="0.9" />
+            <!-- Decorative dots -->
+            <circle cx="164" cy="24" r="3.4" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.7" />
+            <circle cx="24" cy="172" r="3.2" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.7" />
+            <circle cx="76" cy="70" r="2.8" style="fill: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.7" />
+          </g>
+        </symbol>
+
+        <!-- Heritage Kolkata Thakurdalan Multi-Cusped Archway -->
+        <symbol id="thakurdalanArch" viewBox="0 0 800 500">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Outer slender pillars -->
+            <line x1="48" y1="150" x2="48" y2="495" style="stroke: rgb(var(--c-gold-dark, 109 70 150));" stroke-width="2" stroke-opacity="0.45" />
+            <line x1="60" y1="158" x2="60" y2="495" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1" stroke-opacity="0.4" />
+            <line x1="752" y1="150" x2="752" y2="495" style="stroke: rgb(var(--c-gold-dark, 109 70 150));" stroke-width="2" stroke-opacity="0.45" />
+            <line x1="740" y1="158" x2="740" y2="495" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1" stroke-opacity="0.4" />
+            <!-- Pillar capitals -->
+            <rect x="40" y="142" width="28" height="8" rx="2" style="stroke: rgb(var(--c-gold-dark, 109 70 150)); fill: rgb(var(--c-gold, 158 122 196));" stroke-width="1.2" fill-opacity="0.18" stroke-opacity="0.5" />
+            <rect x="732" y="142" width="28" height="8" rx="2" style="stroke: rgb(var(--c-gold-dark, 109 70 150)); fill: rgb(var(--c-gold, 158 122 196));" stroke-width="1.2" fill-opacity="0.18" stroke-opacity="0.5" />
+            <!-- Outer multi-cusped Bengal archway -->
+            <path d="M52 142 C82 96 130 98 164 82 C202 64 242 74 282 56 C322 38 364 46 400 18 C436 46 478 38 518 56 C558 74 598 64 636 82 C670 98 718 96 748 142" style="stroke: rgb(var(--c-gold-dark, 109 70 150));" stroke-width="2.1" stroke-opacity="0.52" />
+            <!-- Inner filigree cusp line -->
+            <path d="M68 150 C96 110 140 112 174 96 C210 80 248 88 286 72 C324 56 364 62 400 36 C436 62 476 56 514 72 C552 88 590 80 626 96 C660 112 704 110 732 150" style="stroke: rgb(var(--c-sage, 88 52 126));" stroke-width="1.2" stroke-opacity="0.4" stroke-dasharray="4 4" />
+            <!-- Crown Lotus Finial -->
+            <path d="M400 6 C407 16 406 26 400 32 C394 26 393 16 400 6 Z" style="fill: rgb(var(--c-rose, 184 128 170)); stroke: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.32" stroke-width="1.1" />
+            <circle cx="400" cy="4" r="2.6" style="fill: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.65" />
+          </g>
+        </symbol>
+
+        <!-- Glowing Traditional Prodip Oil Lamp (pure concentric circles, zero cross-SVG gradients) -->
+        <symbol id="prodipLamp" viewBox="0 0 88 88">
+          <g class="diya-aura">
+            <circle cx="44" cy="36" r="30" fill="#F2B866" fill-opacity="0.14" />
+            <circle cx="44" cy="36" r="21" fill="#F7C974" fill-opacity="0.22" />
+            <circle cx="44" cy="36" r="12" fill="#FFE6A3" fill-opacity="0.34" />
+          </g>
+          <g class="prodip-flame">
+            <path d="M44 17 C51 28 53 38 44 45 C35 38 37 28 44 17 Z" fill="#F4A63B" />
+            <path d="M44 26 C48 32 48 38 44 43 C40 38 40 32 44 26 Z" fill="#FFF3C4" />
+          </g>
+          <!-- Clay saucer (Prodip) -->
+          <path d="M18 48 C24 44 64 44 70 48 C68 65 56 71 44 71 C32 71 20 65 18 48 Z" style="fill: rgb(var(--c-gold-dark, 109 70 150)); stroke: rgb(var(--c-charcoal, 42 30 56));" stroke-width="1.3" stroke-opacity="0.45" />
+          <ellipse cx="44" cy="48" rx="26" ry="5.5" style="fill: rgb(var(--c-gold, 158 122 196)); stroke: rgb(var(--c-gold-dark, 109 70 150));" stroke-width="1" />
+          <ellipse cx="44" cy="72.5" rx="16" ry="3.2" style="fill: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.2" />
+        </symbol>
+
+        <!-- Auspicious Paan Pata & Padma Lotus Crest (zero monogram) -->
+        <symbol id="paanPataCrest" viewBox="0 0 120 88">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Left & Right Betel Leaves (Paan Pata) -->
+            <path d="M56 64 C26 62 12 40 16 20 C36 22 52 38 56 64 Z" style="fill: rgb(var(--c-sage, 88 52 126)); stroke: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.18" stroke-width="1.2" stroke-opacity="0.6" />
+            <path d="M64 64 C94 62 108 40 104 20 C84 22 68 38 64 64 Z" style="fill: rgb(var(--c-sage, 88 52 126)); stroke: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.18" stroke-width="1.2" stroke-opacity="0.6" />
+            <!-- Center Blooming Lotus (Padma) -->
+            <path d="M60 14 C72 28 74 50 60 66 C46 50 48 28 60 14 Z" style="fill: rgb(var(--c-rose, 184 128 170)); stroke: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.34" stroke-width="1.3" />
+            <path d="M46 28 C54 38 56 54 60 66 C44 60 36 44 46 28 Z" style="fill: rgb(var(--c-gold, 158 122 196)); stroke: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.22" stroke-width="1.1" />
+            <path d="M74 28 C66 38 64 54 60 66 C76 60 84 44 74 28 Z" style="fill: rgb(var(--c-gold, 158 122 196)); stroke: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.22" stroke-width="1.1" />
+            <!-- Delicate pedestal line -->
+            <path d="M24 72 H96" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1.1" stroke-opacity="0.6" />
+            <circle cx="60" cy="72" r="2.8" style="fill: rgb(var(--c-gold-dark, 109 70 150));" />
+          </g>
+        </symbol>
+
+        <!-- Mangal Ghat (মঙ্গল ঘট) -->
+        <symbol id="mangalGhat" viewBox="0 0 180 210">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke: rgb(var(--c-gold-dark, 109 70 150));">
+            <!-- Mango leaves fan -->
+            <path d="M90 88 C68 62 44 66 34 48 C56 42 80 56 90 88 Z" style="fill: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.28" stroke-width="1.4" />
+            <path d="M90 88 C112 62 136 66 146 48 C124 42 100 56 90 88 Z" style="fill: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.28" stroke-width="1.4" />
+            <path d="M90 84 C70 50 74 26 90 16 C106 26 110 50 90 84 Z" style="fill: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.22" stroke-width="1.4" />
+            <!-- Coconut -->
+            <circle cx="90" cy="68" r="20" style="fill: rgb(var(--c-gold, 158 122 196));" fill-opacity="0.28" stroke-width="1.6" />
+            <!-- Pot rim & body -->
+            <ellipse cx="90" cy="92" rx="34" ry="8" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.24" stroke-width="1.8" />
+            <path d="M62 96 C26 118 28 172 68 192 H112 C152 172 154 118 118 96" style="fill: rgb(var(--c-gold, 158 122 196));" fill-opacity="0.16" stroke-width="1.9" />
+            <!-- Auspicious dot cross / Mangal symbol -->
+            <circle cx="90" cy="144" r="14" stroke-width="1.4" stroke-dasharray="3 3" />
+            <circle cx="90" cy="144" r="4" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.6" stroke="none" />
+            <path d="M62 192 H118" stroke-width="2" />
+          </g>
+        </symbol>
+
+        <!-- Mayur (Peacock) Jamdani Motif -->
+        <symbol id="mayurMotif" viewBox="0 0 220 220">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke: rgb(var(--c-sage, 88 52 126));">
+            <!-- Plume arc -->
+            <path d="M126 116 C168 92 196 118 188 156 C168 174 124 176 92 156" style="fill: rgb(var(--c-gold, 158 122 196));" fill-opacity="0.16" stroke-width="1.7" />
+            <!-- Feather eyes -->
+            <circle cx="164" cy="126" r="8" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.26" stroke-width="1.1" />
+            <circle cx="174" cy="146" r="7" style="fill: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.24" stroke-width="1.1" />
+            <circle cx="148" cy="154" r="6" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.26" stroke-width="1.1" />
+            <!-- Body & curved neck -->
+            <path d="M98 158 C70 158 64 134 78 110 C90 90 92 70 76 58 C64 49 52 60 62 72" stroke-width="2" style="fill: rgb(var(--c-gold, 158 122 196));" fill-opacity="0.12" />
+            <!-- Crest crown -->
+            <path d="M68 54 L60 36 M74 52 L74 32 M80 56 L88 38" stroke-width="1.3" />
+            <circle cx="60" cy="34" r="2.5" style="fill: rgb(var(--c-gold-dark, 109 70 150));" />
+            <circle cx="74" cy="30" r="2.5" style="fill: rgb(var(--c-gold-dark, 109 70 150));" />
+            <circle cx="88" cy="36" r="2.5" style="fill: rgb(var(--c-gold-dark, 109 70 150));" />
+            <!-- Beak -->
+            <path d="M58 64 L44 68 L58 72" stroke-width="1.4" />
+          </g>
+        </symbol>
+
+        <!-- Jora Maach (Auspicious Twin Fish) -->
+        <symbol id="joraMaach" viewBox="0 0 220 200">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke: rgb(var(--c-gold-dark, 109 70 150));">
+            <path d="M40 72 C68 38 122 42 150 72 C122 102 68 106 40 72 Z" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.16" stroke-width="1.8" />
+            <path d="M150 72 L176 54 L170 72 L176 90 Z" style="fill: rgb(var(--c-gold, 158 122 196));" fill-opacity="0.22" stroke-width="1.6" />
+            <circle cx="68" cy="68" r="3" style="fill: rgb(var(--c-sage, 88 52 126));" stroke="none" />
+            <path d="M96 58 Q106 72 96 86 M112 58 Q122 72 112 86" stroke-width="1" stroke-opacity="0.65" />
+
+            <path d="M180 128 C152 162 98 158 70 128 C98 98 152 94 180 128 Z" style="fill: rgb(var(--c-gold, 158 122 196));" fill-opacity="0.18" stroke-width="1.8" />
+            <path d="M70 128 L44 110 L50 128 L44 146 Z" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.22" stroke-width="1.6" />
+            <circle cx="152" cy="124" r="3" style="fill: rgb(var(--c-sage, 88 52 126));" stroke="none" />
+            <path d="M124 114 Q114 128 124 142 M108 114 Q98 128 108 142" stroke-width="1" stroke-opacity="0.65" />
+          </g>
+        </symbol>
+
+        <!-- Subho Shankha (Sacred Conch Shell) -->
+        <symbol id="subhoShankha" viewBox="0 0 180 120">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke: rgb(var(--c-gold-dark, 109 70 150));">
+            <path d="M22 66 C48 26 112 18 154 52 C164 60 156 76 142 78 C116 96 62 104 22 66 Z" style="fill: rgb(var(--c-ivory, 250 248 252));" stroke-width="2" />
+            <path d="M52 44 C78 46 84 82 62 90" stroke-width="1.5" />
+            <path d="M76 34 C104 42 108 78 88 92" stroke-width="1.5" />
+            <path d="M104 34 C126 42 128 70 114 86" stroke-width="1.5" />
+            <path d="M128 42 C142 50 142 66 134 76" stroke-width="1.3" />
+          </g>
+        </symbol>
+
+        <!-- Hanging Chandmala Shola Tassel -->
+        <symbol id="chandmalaTassel" viewBox="0 0 60 130">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="30" y1="0" x2="30" y2="96" style="stroke: rgb(var(--c-gold-dark, 109 70 150));" stroke-width="1.5" />
+            <circle cx="30" cy="24" r="7" style="fill: rgb(var(--c-ivory, 250 248 252)); stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1.2" />
+            <circle cx="30" cy="48" r="10" style="fill: rgb(var(--c-rose, 184 128 170)); stroke: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.32" stroke-width="1.2" />
+            <circle cx="30" cy="74" r="7.5" style="fill: rgb(var(--c-ivory, 250 248 252)); stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1.2" />
+            <path d="M30 88 L16 116 L30 124 L44 116 Z" style="fill: rgb(var(--c-gold, 158 122 196)); stroke: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.32" stroke-width="1.2" />
+          </g>
+        </symbol>
+
+        <!-- Night-Flowering Shiuli Blossom -->
+        <symbol id="shiuliFlower" viewBox="0 0 64 64">
+          <g transform="translate(32 32)">
+            <path d="M0 -6 C8 -16 8 -26 0 -28 C-8 -26 -8 -16 0 -6 Z" fill="#FFFFFF" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1" />
+            <path d="M0 -6 C8 -16 8 -26 0 -28 C-8 -26 -8 -16 0 -6 Z" transform="rotate(60)" fill="#FFFFFF" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1" />
+            <path d="M0 -6 C8 -16 8 -26 0 -28 C-8 -26 -8 -16 0 -6 Z" transform="rotate(120)" fill="#FFFFFF" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1" />
+            <path d="M0 -6 C8 -16 8 -26 0 -28 C-8 -26 -8 -16 0 -6 Z" transform="rotate(180)" fill="#FFFFFF" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1" />
+            <path d="M0 -6 C8 -16 8 -26 0 -28 C-8 -26 -8 -16 0 -6 Z" transform="rotate(240)" fill="#FFFFFF" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1" />
+            <path d="M0 -6 C8 -16 8 -26 0 -28 C-8 -26 -8 -16 0 -6 Z" transform="rotate(300)" fill="#FFFFFF" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1" />
+            <circle cx="0" cy="0" r="6" fill="#E67E45" />
+            <circle cx="0" cy="0" r="2.8" fill="#FCE2B6" />
+          </g>
+        </symbol>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#bengaliJamdaniTile)" />
+    </svg>
+
+    <!-- Self-contained Desktop Left Saree Border (Kalka-Mandir-Par) -->
+    <div class="hidden md:block absolute top-0 left-0 bottom-0 w-[58px] opacity-90 bg-classic-up">
+      <svg class="block w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="parLeftDesk" width="58" height="120" patternUnits="userSpaceOnUse">
+            <line x1="5" y1="0" x2="5" y2="120" style="stroke: rgb(var(--c-sage, 88 52 126));" stroke-width="1.8" stroke-opacity="0.34" />
+            <line x1="10" y1="0" x2="10" y2="120" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1" stroke-opacity="0.42" />
+            <line x1="14" y1="0" x2="14" y2="120" style="stroke: rgb(var(--c-rose, 184 128 170));" stroke-width="0.9" stroke-opacity="0.38" stroke-dasharray="3 3" />
+            <path d="M14 8 L44 30 L14 52 M14 68 L44 90 L14 112" fill="none" style="stroke: rgb(var(--c-gold-dark, 109 70 150));" stroke-width="1.2" stroke-opacity="0.38" stroke-linejoin="round" />
+            <path d="M14 17 L32 30 L14 43 M14 77 L32 90 L14 103" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.2" />
+            <path d="M38 60 C46 53 52 57 50 64 C47 69 40 65 38 60 Z" style="fill: rgb(var(--c-gold, 158 122 196)); stroke: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.28" stroke-opacity="0.32" stroke-width="0.7" />
+            <path d="M38 0 C46 -7 52 -3 50 4 C47 9 40 5 38 0 Z" style="fill: rgb(var(--c-gold, 158 122 196)); stroke: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.28" stroke-opacity="0.32" stroke-width="0.7" />
+            <path d="M38 120 C46 113 52 117 50 124 C47 129 40 125 38 120 Z" style="fill: rgb(var(--c-gold, 158 122 196)); stroke: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.28" stroke-opacity="0.32" stroke-width="0.7" />
+            <circle cx="49" cy="30" r="2.5" style="fill: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.34" />
+            <circle cx="49" cy="90" r="2.5" style="fill: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.34" />
+            <circle cx="22" cy="30" r="1.8" style="fill: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.48" />
+            <circle cx="22" cy="90" r="1.8" style="fill: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.48" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#parLeftDesk)" />
+      </svg>
+    </div>
+
+    <!-- Self-contained Desktop Right Saree Border -->
+    <div class="hidden md:block absolute top-0 right-0 bottom-0 w-[58px] opacity-90 scale-x-[-1] bg-classic-up">
+      <svg class="block w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="parRightDesk" width="58" height="120" patternUnits="userSpaceOnUse">
+            <line x1="5" y1="0" x2="5" y2="120" style="stroke: rgb(var(--c-sage, 88 52 126));" stroke-width="1.8" stroke-opacity="0.34" />
+            <line x1="10" y1="0" x2="10" y2="120" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1" stroke-opacity="0.42" />
+            <line x1="14" y1="0" x2="14" y2="120" style="stroke: rgb(var(--c-rose, 184 128 170));" stroke-width="0.9" stroke-opacity="0.38" stroke-dasharray="3 3" />
+            <path d="M14 8 L44 30 L14 52 M14 68 L44 90 L14 112" fill="none" style="stroke: rgb(var(--c-gold-dark, 109 70 150));" stroke-width="1.2" stroke-opacity="0.38" stroke-linejoin="round" />
+            <path d="M14 17 L32 30 L14 43 M14 77 L32 90 L14 103" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.2" />
+            <path d="M38 60 C46 53 52 57 50 64 C47 69 40 65 38 60 Z" style="fill: rgb(var(--c-gold, 158 122 196)); stroke: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.28" stroke-opacity="0.32" stroke-width="0.7" />
+            <path d="M38 0 C46 -7 52 -3 50 4 C47 9 40 5 38 0 Z" style="fill: rgb(var(--c-gold, 158 122 196)); stroke: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.28" stroke-opacity="0.32" stroke-width="0.7" />
+            <path d="M38 120 C46 113 52 117 50 124 C47 129 40 125 38 120 Z" style="fill: rgb(var(--c-gold, 158 122 196)); stroke: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.28" stroke-opacity="0.32" stroke-width="0.7" />
+            <circle cx="49" cy="30" r="2.5" style="fill: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.34" />
+            <circle cx="49" cy="90" r="2.5" style="fill: rgb(var(--c-sage, 88 52 126));" fill-opacity="0.34" />
+            <circle cx="22" cy="30" r="1.8" style="fill: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.48" />
+            <circle cx="22" cy="90" r="1.8" style="fill: rgb(var(--c-gold-dark, 109 70 150));" fill-opacity="0.48" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#parRightDesk)" />
+      </svg>
+    </div>
+
+    <!-- Self-contained Mobile Micro Saree Borders -->
+    <div class="md:hidden absolute top-0 left-0 bottom-0 w-[11px] opacity-75 bg-classic-up">
+      <svg class="block w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="parLeftMob" width="11" height="44" patternUnits="userSpaceOnUse">
+            <line x1="2" y1="0" x2="2" y2="44" style="stroke: rgb(var(--c-sage, 88 52 126));" stroke-width="1" stroke-opacity="0.28" />
+            <path d="M3 2 L9.5 11 L3 20 M3 24 L9.5 33 L3 42" fill="none" style="stroke: rgb(var(--c-gold-dark, 109 70 150));" stroke-width="0.85" stroke-opacity="0.34" stroke-linejoin="round" />
+            <circle cx="5.2" cy="11" r="1.15" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.42" />
+            <circle cx="5.2" cy="33" r="1.15" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.42" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#parLeftMob)" />
+      </svg>
+    </div>
+    <div class="md:hidden absolute top-0 right-0 bottom-0 w-[11px] opacity-75 scale-x-[-1] bg-classic-up">
+      <svg class="block w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="parRightMob" width="11" height="44" patternUnits="userSpaceOnUse">
+            <line x1="2" y1="0" x2="2" y2="44" style="stroke: rgb(var(--c-sage, 88 52 126));" stroke-width="1" stroke-opacity="0.28" />
+            <path d="M3 2 L9.5 11 L3 20 M3 24 L9.5 33 L3 42" fill="none" style="stroke: rgb(var(--c-gold-dark, 109 70 150));" stroke-width="0.85" stroke-opacity="0.34" stroke-linejoin="round" />
+            <circle cx="5.2" cy="11" r="1.15" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.42" />
+            <circle cx="5.2" cy="33" r="1.15" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.42" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#parRightMob)" />
+      </svg>
+    </div>
+
+    <!-- Top Hanging Chandmala Garlands (Grand Mode) -->
+    <div class="bg-grand-only hidden sm:block absolute top-14 left-6 md:left-[70px] w-12 h-28 opacity-75 toran-sway">
+      <svg class="block w-full h-full" viewBox="0 0 60 130"><use href="#chandmalaTassel" width="60" height="130" /></svg>
+    </div>
+    <div class="bg-grand-only hidden sm:block absolute top-14 right-6 md:right-[70px] w-12 h-28 opacity-75 toran-sway-delay">
+      <svg class="block w-full h-full" viewBox="0 0 60 130"><use href="#chandmalaTassel" width="60" height="130" /></svg>
+    </div>
+
+    <!-- Watermarked Rotating Alpana Lotus Mandalas -->
+    <svg class="absolute -top-28 -left-28 sm:-top-36 sm:-left-36 w-[300px] h-[300px] sm:w-[440px] sm:h-[440px] opacity-[0.20] alpana-spin" viewBox="0 0 320 320">
+      <use href="#alpanaMandala" width="320" height="320" />
+    </svg>
+    <svg class="absolute -bottom-32 -right-32 sm:-bottom-40 sm:-right-40 w-[320px] h-[320px] sm:w-[460px] sm:h-[460px] opacity-[0.20] alpana-spin-reverse" viewBox="0 0 320 320">
+      <use href="#alpanaMandala" width="320" height="320" />
+    </svg>
+
+    <!-- Floating Bengali Heritage Watermark Motifs (Grand Mode, clears 58px borders) -->
+    <svg class="bg-grand-only hidden lg:block absolute top-[20%] right-[68px] w-36 h-44 opacity-[0.17]" viewBox="0 0 180 210">
+      <use href="#mangalGhat" width="180" height="210" />
+    </svg>
+    <svg class="bg-grand-only hidden lg:block absolute top-[44%] left-[68px] w-40 h-40 opacity-[0.16]" viewBox="0 0 220 220">
+      <use href="#mayurMotif" width="220" height="220" />
+    </svg>
+    <svg class="bg-grand-only hidden md:block absolute top-[62%] right-[68px] w-40 h-36 opacity-[0.16]" viewBox="0 0 220 200">
+      <use href="#joraMaach" width="220" height="200" />
+    </svg>
+    <svg class="bg-grand-only hidden md:block absolute top-[78%] left-[68px] w-40 h-28 opacity-[0.18] -rotate-12" viewBox="0 0 180 120">
+      <use href="#subhoShankha" width="180" height="120" />
+    </svg>
+
+    <!-- Drifting Shiuli Blossoms & Zari Sparkles (Grand Mode, populated via JS) -->
+    <div id="bengaliPetalsLayer" class="bg-grand-only absolute inset-0 overflow-hidden"></div>
+  </div>
+
+  <!-- =========================================================================
+       1. Sticky Navigation Header (No Monogram, No RSVP)
+       ========================================================================= -->
+  <header class="sticky top-0 z-30 bg-ivory/90 backdrop-blur-md border-b border-gold/25">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 md:px-[72px] h-14 flex items-center justify-between gap-2">
+      <a href="#top" class="font-bengali text-sm font-medium text-gold-dark tracking-wide hover:opacity-80 transition shrink-0">
+        শুভ বিবাহ
+      </a>
+
+      <!-- Desktop Inline Navigation -->
+      <nav class="hidden md:flex items-center gap-5 text-xs font-semibold tracking-wider uppercase text-charcoal-soft" aria-label="Main navigation">
+        <a href="#invitation-letter" class="hover:text-gold-dark transition">Invitation</a>
+        <a href="#story" class="hover:text-gold-dark transition">Story</a>
+        <a href="#events" class="hover:text-gold-dark transition">Events</a>
+        <a href="#venue" class="hover:text-gold-dark transition">Venue</a>
+        <a href="#gallery" class="hover:text-gold-dark transition">Gallery</a>
+        <a href="#faq" class="hover:text-gold-dark transition">FAQs</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          id="shareBtn"
+          type="button"
+          class="inline-flex items-center gap-1.5 rounded-full border border-gold/40 bg-ivory px-3 py-1.5 text-xs font-semibold text-charcoal hover:border-gold-dark hover:bg-champagne transition"
+        >
+          <svg class="w-3.5 h-3.5 text-gold-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+          </svg>
+          <span>Share</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-gold/35 bg-ivory text-charcoal hover:bg-champagne transition"
+          aria-expanded="false"
+          aria-controls="mobileNavDrawer"
+          aria-label="Toggle navigation menu"
+        >
+          <svg id="mobileMenuIcon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Collapsible Mobile Navigation Links -->
+    <nav id="mobileNavDrawer" class="hidden md:hidden border-t border-gold/20 bg-ivory/95 backdrop-blur-md px-4 py-3" aria-label="Mobile navigation">
+      <div class="grid grid-cols-3 gap-2 text-center text-xs font-semibold uppercase tracking-wider text-charcoal-soft">
+        <a href="#invitation-letter" class="mobile-nav-link py-2 rounded-xl hover:bg-champagne transition">Invitation</a>
+        <a href="#story" class="mobile-nav-link py-2 rounded-xl hover:bg-champagne transition">Story</a>
+        <a href="#events" class="mobile-nav-link py-2 rounded-xl hover:bg-champagne transition">Events</a>
+        <a href="#venue" class="mobile-nav-link py-2 rounded-xl hover:bg-champagne transition">Venue</a>
+        <a href="#gallery" class="mobile-nav-link py-2 rounded-xl hover:bg-champagne transition">Gallery</a>
+        <a href="#faq" class="mobile-nav-link py-2 rounded-xl hover:bg-champagne transition">FAQs</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="relative z-10">
+    <!-- =======================================================================
+         2. Editorial Hero Section (Thakurdalan Arch, Alpana & Prodip Lamps)
+         ======================================================================= -->
+    <section class="relative px-4 sm:px-6 md:px-[72px] pt-14 sm:pt-20 pb-24 sm:pb-28 overflow-hidden">
+      <!-- Top scalloped Bela/Chandmala garland arch -->
+      <svg class="bg-classic-up pointer-events-none select-none absolute top-0 left-1/2 -translate-x-1/2 w-[540px] sm:w-[820px] h-14 opacity-70" viewBox="0 0 760 56" fill="none" aria-hidden="true">
+        <path d="M0 6 Q95 54 190 6 Q285 54 380 6 Q475 54 570 6 Q665 54 760 6" style="stroke: rgb(var(--c-gold, 158 122 196));" stroke-width="1.4" stroke-dasharray="4 4" />
+        <circle cx="95" cy="30" r="3" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.7" />
+        <circle cx="285" cy="30" r="3" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.7" />
+        <circle cx="475" cy="30" r="3" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.7" />
+        <circle cx="665" cy="30" r="3" style="fill: rgb(var(--c-rose, 184 128 170));" fill-opacity="0.7" />
+        <circle cx="190" cy="6" r="2.5" style="fill: rgb(var(--c-gold-dark, 109 70 150));" />
+        <circle cx="380" cy="6" r="3.2" style="fill: rgb(var(--c-gold-dark, 109 70 150));" />
+        <circle cx="570" cy="6" r="2.5" style="fill: rgb(var(--c-gold-dark, 109 70 150));" />
+      </svg>
+
+      <!-- Heritage Kolkata Thakurdalan Archway -->
+      <svg class="bg-grand-only arch-fade-mask pointer-events-none select-none absolute top-4 sm:top-6 left-1/2 -translate-x-1/2 w-[92%] md:w-[calc(100%-136px)] max-w-[820px] h-[94%] opacity-85" viewBox="0 0 800 500" preserveAspectRatio="xMidYMin meet" aria-hidden="true">
+        <use href="#thakurdalanArch" width="800" height="500" />
+      </svg>
+
+      <!-- Flanking Glowing Prodip Oil Lamps -->
+      <svg class="bg-grand-only hero-lamp-left pointer-events-none select-none absolute bottom-3 w-11 h-11 sm:w-14 sm:h-14 md:w-16 md:h-16 opacity-90" viewBox="0 0 88 88" aria-hidden="true">
+        <use href="#prodipLamp" width="88" height="88" />
+      </svg>
+      <svg class="bg-grand-only hero-lamp-right pointer-events-none select-none absolute bottom-3 w-11 h-11 sm:w-14 sm:h-14 md:w-16 md:h-16 opacity-90" viewBox="0 0 88 88" aria-hidden="true">
+        <use href="#prodipLamp" width="88" height="88" />
+      </svg>
+
+      <!-- Rotating Alpana Halo behind couple names -->
+      <div class="pointer-events-none select-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-[52%] w-[300px] h-[300px] sm:w-[440px] sm:h-[440px] opacity-[0.22]" aria-hidden="true">
+        <svg class="block w-full h-full alpana-spin" viewBox="0 0 320 320"><use href="#alpanaMandala" width="320" height="320" /></svg>
+      </div>
+
+      <!-- Kalka Corner Flourishes (wrapper isolates float animation from horizontal mirror) -->
+      <div class="pointer-events-none select-none absolute -top-2 -left-4 md:left-[58px] w-32 sm:w-44 md:w-52 opacity-75 float-soft" aria-hidden="true">
+        <svg class="w-full h-auto block" viewBox="0 0 220 220"><use href="#kalkaCorner" width="220" height="220" /></svg>
+      </div>
+      <div class="pointer-events-none select-none absolute -top-2 -right-4 md:right-[58px] w-32 sm:w-44 md:w-52 opacity-75 float-soft" aria-hidden="true">
+        <svg class="w-full h-auto block scale-x-[-1]" viewBox="0 0 220 220"><use href="#kalkaCorner" width="220" height="220" /></svg>
+      </div>
+
+      <div class="relative z-10 max-w-3xl mx-auto text-center">
+        <!-- Paan Pata & Padma Lotus Crest -->
+        <div class="flex justify-center mb-3" aria-hidden="true">
+          <svg class="w-24 sm:w-28 h-auto" viewBox="0 0 120 88"><use href="#paanPataCrest" width="120" height="88" /></svg>
+        </div>
+
+        <p class="text-[11px] sm:text-xs font-semibold tracking-[0.24em] uppercase text-gold-dark mb-2">
+          Together with their families
+        </p>
+
+        <h1 id="heroCoupleNames" class="couple-script-name text-[3.35rem] sm:text-[5rem] md:text-[5.7rem] text-charcoal drop-shadow-[0_1px_0_rgba(255,255,255,0.65)]">
+          Aparna &amp; Suman
+        </h1>
+
+        <p id="heroTagline" class="font-serif italic text-xl sm:text-2xl text-charcoal-soft mt-2 max-w-xl mx-auto">
+          Joyfully invite you to celebrate their wedding &amp; reception
+        </p>
+
+        <!-- Ornamental diamond divider -->
+        <div class="flex items-center justify-center gap-3 my-5 max-w-xs mx-auto" aria-hidden="true">
+          <span class="h-px flex-1 bg-gradient-to-r from-transparent to-gold"></span>
+          <span class="w-2 h-2 rotate-45 bg-gold"></span>
+          <span class="h-px flex-1 bg-gradient-to-l from-transparent to-gold"></span>
+        </div>
+
+        <p id="heroMetaLine" class="text-sm sm:text-base font-medium text-charcoal-soft tracking-wide">
+          Wedding &bull; 29 Jan 2027 &nbsp;|&nbsp; Reception &bull; 31 Jan 2027
+        </p>
+
+        <!-- Balanced Dual CTA Buttons (No RSVP button) -->
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+          <a
+            href="#events"
+            class="inline-flex items-center justify-center gap-2 rounded-full bg-gold-dark px-6 py-3 text-sm font-semibold text-white shadow-md hover:bg-sage transition"
+          >
+            View Schedule
+          </a>
+          <a
+            href="#venue"
+            class="inline-flex items-center justify-center gap-2 rounded-full border border-gold/60 bg-ivory/90 px-6 py-3 text-sm font-semibold text-charcoal hover:bg-champagne hover:border-gold-dark transition"
+          >
+            Location &amp; Map
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         3. Live Countdown Timer Section
+         ======================================================================= -->
+    <section id="countdown" class="px-4 sm:px-6 md:px-[72px] pb-12 sm:pb-16 reveal scroll-mt-16">
+      <div class="max-w-3xl mx-auto rounded-[28px] border border-gold/35 frosted-card editorial-shadow p-6 sm:p-8 text-center">
+        <p class="text-[11px] font-semibold tracking-[0.22em] uppercase text-gold-dark">Counting Down</p>
+        <h2 id="countdownHeading" class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal mt-1">
+          Until the Wedding
+        </h2>
+        <p id="countdownDateLabel" class="text-xs sm:text-sm text-charcoal-muted mt-1">
+          Friday, 29th January 2027 &bull; 6:30 PM
+        </p>
+
+        <div id="countdownGrid" class="grid grid-cols-4 gap-2 sm:gap-4 mt-6 max-w-lg mx-auto">
+          <div class="rounded-2xl bg-champagne/80 border border-gold/25 py-3.5 px-1 sm:px-3">
+            <div id="cdDays" class="font-serif text-3xl sm:text-4xl font-bold text-gold-dark leading-none">00</div>
+            <div class="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-charcoal-muted mt-1.5">Days</div>
+          </div>
+          <div class="rounded-2xl bg-champagne/80 border border-gold/25 py-3.5 px-1 sm:px-3">
+            <div id="cdHours" class="font-serif text-3xl sm:text-4xl font-bold text-gold-dark leading-none">00</div>
+            <div class="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-charcoal-muted mt-1.5">Hours</div>
+          </div>
+          <div class="rounded-2xl bg-champagne/80 border border-gold/25 py-3.5 px-1 sm:px-3">
+            <div id="cdMinutes" class="font-serif text-3xl sm:text-4xl font-bold text-gold-dark leading-none">00</div>
+            <div class="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-charcoal-muted mt-1.5">Mins</div>
+          </div>
+          <div class="rounded-2xl bg-champagne/80 border border-gold/25 py-3.5 px-1 sm:px-3">
+            <div id="cdSeconds" class="font-serif text-3xl sm:text-4xl font-bold text-gold-dark leading-none">00</div>
+            <div class="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-charcoal-muted mt-1.5">Secs</div>
+          </div>
+        </div>
+
+        <div id="countdownDone" class="hidden mt-6 rounded-2xl border border-gold/50 bg-champagne/70 py-4 px-5 font-serif text-2xl font-semibold text-gold-dark">
+          The celebration is here!
+        </div>
+
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5">
+          <a
+            id="cdGcalBtn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-full bg-gold-dark px-5 py-2.5 text-xs sm:text-sm font-semibold text-white hover:bg-sage transition"
+          >
+            Add to Google Calendar
+          </a>
+          <button
+            id="cdIcsBtn"
+            type="button"
+            class="inline-flex items-center gap-2 rounded-full border border-gold/50 bg-ivory px-5 py-2.5 text-xs sm:text-sm font-semibold text-charcoal hover:bg-champagne transition"
+          >
+            Download .ics
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4. Formal Invitation Letter (Switcher: Reception / Wedding — No Print)
+         ======================================================================= -->
+    <section id="invitation-letter" class="px-4 sm:px-6 md:px-[72px] py-14 sm:py-20 bg-champagne/35 border-y border-gold/25 reveal scroll-mt-16">
+      <div class="max-w-3xl mx-auto">
+        <!-- Switcher Above the Letter -->
+        <div class="flex flex-col items-center mb-7">
+          <p class="text-[11px] font-semibold tracking-[0.22em] uppercase text-gold-dark mb-3">Choose Invitation Letter</p>
+          <div class="inline-flex rounded-full bg-ivory border border-gold/35 p-1 shadow-sm" role="tablist" aria-label="Invitation letter type">
+            <button
+              type="button"
+              data-letter-btn="wedding"
+              role="tab"
+              aria-selected="true"
+              class="letter-switch-btn rounded-full px-5 py-2 text-xs sm:text-sm font-semibold transition"
+            >
+              Wedding Invitation
+            </button>
+            <button
+              type="button"
+              data-letter-btn="reception"
+              role="tab"
+              aria-selected="false"
+              class="letter-switch-btn rounded-full px-5 py-2 text-xs sm:text-sm font-semibold transition"
+            >
+              Reception Invitation
+            </button>
+          </div>
+        </div>
+
+        <!-- Framed Editorial Invitation Letter Card -->
+        <article class="relative rounded-[28px] border border-gold/50 bg-ivory editorial-shadow p-3 sm:p-4 overflow-hidden">
+          <div class="relative rounded-[20px] border border-gold/30 px-5 sm:px-10 md:px-12 pt-16 sm:pt-20 pb-10 sm:pb-12 text-center overflow-hidden">
+            <!-- Top full-width Thakurdalan scalloped filigree arch -->
+            <div class="bg-classic-up arch-fade-mask pointer-events-none select-none absolute top-0 left-1/2 -translate-x-1/2 w-[92%] max-w-[520px] h-20 sm:h-28 overflow-hidden opacity-45" aria-hidden="true">
+              <svg class="w-full h-auto block" viewBox="0 0 800 500" preserveAspectRatio="xMidYMin meet">
+                <use href="#thakurdalanArch" width="800" height="500" />
+              </svg>
+            </div>
+
+            <!-- Kalka Corners inside the letter -->
+            <div class="pointer-events-none select-none absolute top-0 left-0 w-20 sm:w-28 opacity-55" aria-hidden="true">
+              <svg class="w-full h-auto block" viewBox="0 0 220 220"><use href="#kalkaCorner" width="220" height="220" /></svg>
+            </div>
+            <div class="pointer-events-none select-none absolute top-0 right-0 w-20 sm:w-28 opacity-55" aria-hidden="true">
+              <svg class="w-full h-auto block scale-x-[-1]" viewBox="0 0 220 220"><use href="#kalkaCorner" width="220" height="220" /></svg>
+            </div>
+
+            <!-- Subtle Alpana Watermark behind letter text -->
+            <svg class="pointer-events-none select-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 sm:w-80 h-64 sm:h-80 opacity-[0.07]" viewBox="0 0 320 320" aria-hidden="true">
+              <use href="#alpanaMandala" width="320" height="320" />
+            </svg>
+
+            <div class="relative z-10">
+              <!-- Small Mangal Ghat Crest -->
+              <div class="flex justify-center mb-2" aria-hidden="true">
+                <svg class="w-11 h-12 opacity-80" viewBox="0 0 180 210"><use href="#mangalGhat" width="180" height="210" /></svg>
+              </div>
+
+              <span id="letterPill" class="inline-block rounded-full bg-champagne border border-gold/35 px-4 py-1 text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-dark mb-3">
+                Wedding Invitation
+              </span>
+
+              <h2 id="letterHeading" class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal">
+                Request the Honor of Your Presence
+              </h2>
+
+              <p class="couple-script-name text-[2.85rem] sm:text-[4.25rem] text-gold-dark mt-2" id="letterCoupleNames">
+                Aparna &amp; Suman
+              </p>
+
+              <p id="letterSalutation" class="font-serif italic text-lg sm:text-xl text-charcoal-soft mt-5">
+                Dear Family &amp; Friends,
+              </p>
+
+              <p id="letterMessage" class="mt-3 text-sm sm:text-base leading-relaxed text-charcoal-soft max-w-xl mx-auto">
+                Together with our families, we joyfully invite you to witness our Subho Bibaho ceremony as we exchange vows and begin a new chapter surrounded by the people we love most.
+              </p>
+
+              <!-- Date, Time & Venue Details Strip -->
+              <div class="my-7 rounded-2xl bg-champagne/65 border border-gold/30 p-5 sm:p-6 max-w-md mx-auto space-y-3">
+                <div>
+                  <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-gold-dark">Date &amp; Time</p>
+                  <p id="letterDateText" class="font-serif text-2xl font-semibold text-charcoal mt-0.5">
+                    Friday, 29th January 2027
+                  </p>
+                  <p id="letterTimeText" class="text-sm font-medium text-charcoal-soft">6:30 PM onwards</p>
+                </div>
+
+                <div class="h-px bg-gold/25"></div>
+
+                <div>
+                  <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-gold-dark">Venue</p>
+                  <p id="letterVenueName" class="font-serif text-xl sm:text-2xl font-semibold text-charcoal mt-0.5">
+                    Heritage Courtyard Conservatory
+                  </p>
+                  <p id="letterVenueAddress" class="text-sm text-charcoal-soft">
+                    14 Ballygunge Circular Road, Kolkata
+                  </p>
+                </div>
+              </div>
+
+              <p class="text-sm text-charcoal-soft">With warmth and gratitude,</p>
+              <p id="letterHosts" class="font-serif text-xl sm:text-2xl font-semibold text-charcoal mt-1">
+                Aparna, Suman &amp; Their Families
+              </p>
+
+              <!-- Clean Action Buttons (No Print / Save PDF) -->
+              <div class="mt-7 flex flex-wrap items-center justify-center gap-2.5">
+                <a
+                  id="letterMapsBtn"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 rounded-full bg-gold-dark px-5 py-2.5 text-xs sm:text-sm font-semibold text-white hover:bg-sage transition"
+                >
+                  Open in Google Maps
+                </a>
+                <a
+                  id="letterGcalBtn"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 rounded-full border border-gold/50 bg-ivory px-4 py-2.5 text-xs sm:text-sm font-semibold text-charcoal hover:bg-champagne transition"
+                >
+                  Add to Calendar
+                </a>
+                <button
+                  id="letterIcsBtn"
+                  type="button"
+                  class="inline-flex items-center gap-2 rounded-full border border-gold/50 bg-ivory px-4 py-2.5 text-xs sm:text-sm font-semibold text-charcoal hover:bg-champagne transition"
+                >
+                  Download .ics
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. Our Story (Fully Customizable Milestones)
+         ======================================================================= -->
+    <section id="story" class="px-4 sm:px-6 md:px-[72px] py-14 sm:py-20 reveal scroll-mt-16">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-10">
+          <p id="storyEyebrow" class="text-[11px] font-semibold tracking-[0.22em] uppercase text-gold-dark">Our Journey</p>
+          <h2 id="storyHeading" class="font-serif text-3xl sm:text-5xl font-semibold text-charcoal mt-1">Our Story</h2>
+        </div>
+        <div id="storyGrid" class="grid gap-5"></div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         6. Events / Itinerary (Dynamic Tabs, Accordion & Per-Event Map Links)
+         ======================================================================= -->
+    <section id="events" class="px-4 sm:px-6 md:px-[72px] py-14 sm:py-20 bg-champagne/30 border-y border-gold/20 reveal scroll-mt-16">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-8">
+          <p class="text-[11px] font-semibold tracking-[0.22em] uppercase text-gold-dark">Celebrations</p>
+          <h2 id="eventsHeading" class="font-serif text-3xl sm:text-5xl font-semibold text-charcoal mt-1">Wedding Itinerary</h2>
+          <p id="eventsSubtitle" class="text-sm sm:text-base text-charcoal-soft mt-2 max-w-xl mx-auto">
+            Tap any ceremony to view venue details and directions.
+          </p>
+        </div>
+
+        <!-- Dynamic Day Filter Tabs -->
+        <div id="eventDayTabs" class="flex flex-wrap items-center justify-center gap-2 mb-7" role="tablist" aria-label="Filter events by day"></div>
+
+        <!-- Dynamic Accordion List -->
+        <div id="eventsAccordion" class="space-y-3.5"></div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         7. Venue & Directions (Dual Map Pins — No Parking / Accessibility)
+         ======================================================================= -->
+    <section id="venue" class="px-4 sm:px-6 md:px-[72px] py-14 sm:py-20 reveal scroll-mt-16">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-7">
+          <p class="text-[11px] font-semibold tracking-[0.22em] uppercase text-gold-dark">Where to Join Us</p>
+          <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-charcoal mt-1">Venue &amp; Directions</h2>
+        </div>
+
+        <!-- Synced Wedding / Reception Venue Switcher -->
+        <div class="flex justify-center mb-7">
+          <div class="inline-flex rounded-full bg-champagne border border-gold/35 p-1" role="tablist" aria-label="Select venue location">
+            <button
+              type="button"
+              data-letter-btn="wedding"
+              role="tab"
+              aria-selected="true"
+              class="letter-switch-btn rounded-full px-5 py-2 text-xs sm:text-sm font-semibold transition"
+            >
+              Wedding Venue
+            </button>
+            <button
+              type="button"
+              data-letter-btn="reception"
+              role="tab"
+              aria-selected="false"
+              class="letter-switch-btn rounded-full px-5 py-2 text-xs sm:text-sm font-semibold transition"
+            >
+              Reception Venue
+            </button>
+          </div>
+        </div>
+
+        <div class="rounded-[28px] border border-gold/35 frosted-card editorial-shadow overflow-hidden grid md:grid-cols-2">
+          <!-- Illustrated Theme-Reactive Map Graphic -->
+          <div class="bg-champagne/65 min-h-[220px] flex items-center justify-center p-6 border-b md:border-b-0 md:border-r border-gold/25">
+            <svg class="w-full max-w-[290px] h-auto" viewBox="0 0 320 220" fill="none" aria-hidden="true">
+              <rect x="6" y="6" width="308" height="208" rx="20" style="fill: rgb(var(--c-ivory)); stroke: rgb(var(--c-gold));" stroke-width="1.5" stroke-opacity="0.55" />
+              <!-- Stylized streets -->
+              <path d="M18 68 Q90 42 170 76 T304 54" style="stroke: rgb(var(--c-gold-light));" stroke-width="12" stroke-linecap="round" stroke-opacity="0.45" />
+              <path d="M88 18 L128 202" style="stroke: rgb(var(--c-champagne-deep));" stroke-width="10" stroke-linecap="round" />
+              <path d="M220 18 Q208 118 238 202" style="stroke: rgb(var(--c-champagne-deep));" stroke-width="9" stroke-linecap="round" />
+              <path d="M18 158 Q160 128 304 166" style="stroke: rgb(var(--c-gold-light));" stroke-width="8" stroke-linecap="round" stroke-opacity="0.5" />
+              <!-- Dashed route path -->
+              <path d="M46 184 Q112 132 162 110" style="stroke: rgb(var(--c-sage));" stroke-width="2.5" stroke-dasharray="6 5" stroke-linecap="round" />
+              <!-- Location Pin -->
+              <g transform="translate(162 96)">
+                <circle cx="0" cy="0" r="24" style="fill: rgb(var(--c-gold));" fill-opacity="0.18" />
+                <circle cx="0" cy="0" r="14" style="fill: rgb(var(--c-rose));" fill-opacity="0.28" />
+                <path d="M0 -30 C-11 -30 -19 -22 -19 -11 C-19 4 0 18 0 18 C0 18 19 4 19 -11 C19 -22 11 -30 0 -30 Z" style="fill: rgb(var(--c-gold-dark)); stroke: rgb(var(--c-ivory));" stroke-width="2" />
+                <circle cx="0" cy="-11" r="6" style="fill: rgb(var(--c-ivory));" />
+              </g>
+              <circle cx="46" cy="184" r="5" style="fill: rgb(var(--c-sage));" />
+            </svg>
+          </div>
+
+          <!-- Venue Details (No Parking/Valet, No Accessibility) -->
+          <div class="p-6 sm:p-9 flex flex-col justify-center text-center md:text-left">
+            <span id="venueBadge" class="inline-block self-center md:self-start rounded-full bg-champagne border border-gold/35 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-gold-dark mb-3">
+              Wedding Venue
+            </span>
+
+            <h3 id="venueNameDisplay" class="font-serif text-3xl font-semibold text-charcoal">
+              Heritage Courtyard Conservatory
+            </h3>
+            <p id="venueAddressDisplay" class="text-sm sm:text-base text-charcoal-soft mt-2">
+              14 Ballygunge Circular Road, Kolkata
+            </p>
+            <p id="venueDateTimeDisplay" class="text-xs sm:text-sm font-semibold text-sage mt-3">
+              Friday, 29th January 2027 &bull; 6:30 PM
+            </p>
+
+            <div class="mt-6 flex flex-wrap justify-center md:justify-start gap-2.5">
+              <a
+                id="venueMapsBtn"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-full bg-gold-dark px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-sage transition"
+              >
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Open in Google Maps</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         8. Gallery Preview (No Color Palette Section above it)
+         ======================================================================= -->
+    <section id="gallery" class="px-4 sm:px-6 md:px-[72px] py-14 sm:py-20 bg-champagne/30 border-y border-gold/20 reveal scroll-mt-16">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-10">
+          <p class="text-[11px] font-semibold tracking-[0.22em] uppercase text-gold-dark">Moments &amp; Memories</p>
+          <h2 id="galleryHeading" class="font-serif text-3xl sm:text-5xl font-semibold text-charcoal mt-1">Gallery Preview</h2>
+          <p class="text-sm sm:text-base text-charcoal-soft mt-2 max-w-xl mx-auto">
+            Tap any frame to view closer or upload your own photos directly in preview mode.
+          </p>
+        </div>
+
+        <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         9. FAQs (Zero RSVP mentions)
+         ======================================================================= -->
+    <section id="faq" class="px-4 sm:px-6 md:px-[72px] py-14 sm:py-20 reveal scroll-mt-16">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-9">
+          <p class="text-[11px] font-semibold tracking-[0.22em] uppercase text-gold-dark">Good to Know</p>
+          <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-charcoal mt-1">Frequently Asked Questions</h2>
+        </div>
+
+        <div id="faqAccordion" class="space-y-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       10. Editorial Footer
+       ========================================================================= -->
+  <footer class="relative z-10 px-4 sm:px-6 md:px-[72px] pt-12 pb-28 bg-champagne/70 frosted-card border-t border-gold/30 text-center overflow-hidden">
+    <div class="max-w-2xl mx-auto">
+      <div class="flex justify-center mb-2" aria-hidden="true">
+        <svg class="w-16 h-auto opacity-85" viewBox="0 0 120 88"><use href="#paanPataCrest" width="120" height="88" /></svg>
+      </div>
+      <p id="footerCoupleNames" class="couple-script-name text-[3rem] sm:text-[3.7rem] text-charcoal">
+        Aparna &amp; Suman
+      </p>
+      <p id="footerMetaLine" class="text-xs sm:text-sm font-medium text-charcoal-soft mt-1">
+        Wedding &bull; 29 January 2027 &nbsp;|&nbsp; Reception &bull; 31 January 2027
+      </p>
+      <p class="font-bengali text-xs text-gold-dark/85 mt-3">শুভ বিবাহ &bull; With love &amp; gratitude</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       Gallery Lightbox Modal
+       ========================================================================= -->
+  <div id="lightboxModal" class="hidden fixed inset-0 z-[55] bg-charcoal/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Gallery preview">
+    <div class="relative w-full max-w-2xl rounded-[28px] bg-ivory border border-gold/45 overflow-hidden shadow-2xl">
+      <button
+        id="lbCloseBtn"
+        type="button"
+        class="absolute top-3 right-3 z-20 w-9 h-9 rounded-full bg-ivory/90 border border-gold/40 text-charcoal font-semibold hover:bg-champagne transition"
+        aria-label="Close lightbox"
+      >
+        &times;
+      </button>
+
+      <!-- Visual stage -->
+      <div class="relative bg-champagne aspect-[16/10] flex items-center justify-center overflow-hidden">
+        <div id="lbMediaStage" class="w-full h-full flex items-center justify-center"></div>
+
+        <button
+          id="lbPrevBtn"
+          type="button"
+          class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-ivory/85 border border-gold/40 text-charcoal font-bold hover:bg-ivory transition"
+          aria-label="Previous photo"
+        >
+          &lsaquo;
+        </button>
+        <button
+          id="lbNextBtn"
+          type="button"
+          class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-ivory/85 border border-gold/40 text-charcoal font-bold hover:bg-ivory transition"
+          aria-label="Next photo"
+        >
+          &rsaquo;
+        </button>
+      </div>
+
+      <!-- Caption & Upload Controls -->
+      <div class="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div>
+          <h3 id="lbTitle" class="font-serif text-2xl font-semibold text-charcoal"></h3>
+          <p id="lbCaption" class="text-sm text-charcoal-soft mt-0.5"></p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 shrink-0">
+          <label class="cursor-pointer inline-flex items-center gap-1.5 rounded-full bg-gold-dark px-4 py-2 text-xs font-semibold text-white hover:bg-sage transition">
+            <span>Upload Photo</span>
+            <input id="lbFileInput" type="file" accept="image/*" class="sr-only" />
+          </label>
+          <button
+            id="lbResetPhotoBtn"
+            type="button"
+            class="hidden rounded-full border border-gold/45 bg-ivory px-3.5 py-2 text-xs font-semibold text-charcoal hover:bg-champagne transition"
+          >
+            Reset Photo
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       Smart Share Invitation Modal (Prevents 404 Preview Links)
+       ========================================================================= -->
+  <div id="shareModal" class="hidden fixed inset-0 z-[55] bg-charcoal/70 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+    <div class="relative w-full max-w-lg max-h-[90vh] overflow-y-auto drawer-scroll rounded-[28px] bg-ivory border border-gold/45 shadow-2xl p-5 sm:p-7 space-y-4">
+      <button
+        id="shareCloseBtn"
+        type="button"
+        class="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-champagne border border-gold/35 text-charcoal text-lg font-semibold hover:bg-champagne-deep transition"
+        aria-label="Close share dialog"
+      >
+        &times;
+      </button>
+
+      <div class="pr-8">
+        <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-dark">Share Invitation</p>
+        <h3 id="shareModalTitle" class="font-serif text-3xl font-semibold text-charcoal mt-0.5">Invite Family &amp; Friends</h3>
+      </div>
+
+      <!-- Status notice explaining 404 preview/local link issue when applicable -->
+      <div id="shareStatusBox" class="rounded-2xl border p-3.5 text-xs sm:text-sm leading-relaxed"></div>
+
+      <!-- Optional Public Hosted Website URL -->
+      <div class="space-y-1.5">
+        <label for="sharePublicUrlInput" class="block text-xs font-semibold text-charcoal">
+          Public Website Link <span class="font-normal text-charcoal-muted">(optional)</span>
+        </label>
+        <input
+          id="sharePublicUrlInput"
+          type="url"
+          placeholder="https://your-wedding-site.netlify.app"
+          class="w-full rounded-xl border border-gold/40 bg-white px-3.5 py-2.5 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-gold/50"
+        />
+        <p id="sharePublicUrlHint" class="text-[11px] text-charcoal-muted"></p>
+      </div>
+
+      <!-- Formatted Invitation Message Preview -->
+      <div class="space-y-1.5">
+        <label for="shareMessagePreview" class="block text-xs font-semibold text-charcoal">
+          Message Preview <span id="shareActiveLabel" class="font-normal text-gold-dark"></span>
+        </label>
+        <textarea
+          id="shareMessagePreview"
+          rows="7"
+          readonly
+          class="w-full rounded-2xl border border-gold/30 bg-champagne/55 px-3.5 py-2.5 text-xs sm:text-sm text-charcoal-soft leading-relaxed focus:outline-none resize-none"
+        ></textarea>
+      </div>
+
+      <!-- Primary Share Actions -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        <a
+          id="shareWhatsappBtn"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 rounded-full bg-gold-dark px-4 py-3 text-xs sm:text-sm font-semibold text-white hover:bg-sage transition"
+        >
+          Share on WhatsApp
+        </a>
+        <button
+          id="shareCopyMsgBtn"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-gold/55 bg-ivory px-4 py-3 text-xs sm:text-sm font-semibold text-charcoal hover:bg-champagne transition"
+        >
+          Copy Invite Message
+        </button>
+        <button
+          id="shareCopyLinkBtn"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-gold/55 bg-ivory px-4 py-2.5 text-xs sm:text-sm font-semibold text-charcoal hover:bg-champagne transition disabled:opacity-45 disabled:cursor-not-allowed"
+        >
+          Copy Website Link
+        </button>
+        <button
+          id="shareNativeBtn"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-gold/55 bg-ivory px-4 py-2.5 text-xs sm:text-sm font-semibold text-charcoal hover:bg-champagne transition"
+        >
+          More Share Options
+        </button>
+      </div>
+
+      <!-- Ready-to-Host Single HTML Export -->
+      <div class="rounded-2xl border border-gold/30 bg-champagne/45 p-3.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div class="text-xs text-charcoal-soft leading-relaxed">
+          <p class="font-semibold text-charcoal">Need a real link that never shows 404?</p>
+          <p>Download your customized file and drop it on Netlify Drop, GitHub Pages, or Vercel to get a public link.</p>
+        </div>
+        <button
+          id="downloadSiteBtn"
+          type="button"
+          class="shrink-0 inline-flex items-center justify-center rounded-full bg-sage px-4 py-2.5 text-xs font-semibold text-white hover:bg-gold-dark transition"
+        >
+          Download index.html
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       Floating Customize Button & Tabbed Slide-Over Drawer
+       ========================================================================= -->
+  <button
+    id="openCustomizeBtn"
+    type="button"
+    class="fixed right-4 bottom-4 sm:right-6 sm:bottom-6 z-40 inline-flex items-center gap-2 rounded-full bg-gold-dark px-5 py-3 text-sm font-semibold text-white shadow-xl border border-white/25 hover:bg-sage transition"
+  >
+    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 20h9" />
+      <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+    </svg>
+    <span>Customize</span>
+  </button>
+
+  <div id="drawerBackdrop" class="hidden fixed inset-0 z-40 bg-charcoal/45 backdrop-blur-[2px]"></div>
+
+  <aside
+    id="customizeDrawer"
+    class="fixed top-0 right-0 bottom-0 z-50 w-full max-w-[460px] bg-ivory border-l border-gold/35 shadow-2xl flex flex-col translate-x-full transition-transform duration-300"
+    aria-label="Customize wedding website"
+  >
+    <!-- Drawer Header -->
+    <div class="px-5 py-4 bg-champagne border-b border-gold/25 flex items-center justify-between">
+      <div>
+        <h2 class="font-serif text-2xl font-bold text-charcoal leading-tight">Customize Microsite</h2>
+        <p class="text-[11px] text-charcoal-muted">Updates live &amp; saves automatically in your browser</p>
+      </div>
+      <button
+        id="closeCustomizeBtn"
+        type="button"
+        class="w-9 h-9 rounded-full bg-ivory border border-gold/35 text-charcoal text-lg font-semibold hover:bg-champagne-deep transition"
+        aria-label="Close customize menu"
+      >
+        &times;
+      </button>
+    </div>
+
+    <!-- Drawer Tabs -->
+    <div class="grid grid-cols-4 border-b border-gold/25 bg-champagne/45 text-xs font-semibold">
+      <button type="button" data-drawer-tab="general" class="drawer-tab-btn py-3 border-b-2 transition">General</button>
+      <button type="button" data-drawer-tab="story" class="drawer-tab-btn py-3 border-b-2 transition">Story</button>
+      <button type="button" data-drawer-tab="events" class="drawer-tab-btn py-3 border-b-2 transition">Events</button>
+      <button type="button" data-drawer-tab="gallery" class="drawer-tab-btn py-3 border-b-2 transition">Gallery</button>
+    </div>
+
+    <!-- Drawer Content -->
+    <div class="flex-1 overflow-y-auto drawer-scroll p-5 space-y-5">
+      <!-- TAB: GENERAL -->
+      <div id="tabPanel-general" class="drawer-panel space-y-5">
+        <!-- Color Theme Presets + Custom Accent Picker -->
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-dark mb-2.5">Color Theme</p>
+          <div id="themePresetsGrid" class="grid grid-cols-2 gap-2"></div>
+
+          <div class="mt-3 flex items-center justify-between gap-3 rounded-xl border border-gold/30 bg-champagne/55 px-3.5 py-2.5">
+            <div>
+              <p class="text-xs font-semibold text-charcoal">Custom Accent Color</p>
+              <p class="text-[11px] text-charcoal-muted">Generates a matching light palette</p>
+            </div>
+            <input id="customAccentInput" type="color" value="#6D4696" class="w-10 h-9 rounded-lg border border-gold/40 cursor-pointer bg-transparent p-0.5" aria-label="Custom accent color" />
+          </div>
+        </div>
+
+        <!-- Bengali Background Style -->
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-dark mb-2">Bengali Background Style</p>
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" data-bg-option="grand" class="bg-style-btn rounded-xl border border-gold/35 py-2 text-xs font-semibold transition">Grand</button>
+            <button type="button" data-bg-option="classic" class="bg-style-btn rounded-xl border border-gold/35 py-2 text-xs font-semibold transition">Classic</button>
+            <button type="button" data-bg-option="minimal" class="bg-style-btn rounded-xl border border-gold/35 py-2 text-xs font-semibold transition">Minimal</button>
+          </div>
+        </div>
+
+        <!-- Couple Details (Font locked to Alex Brush, No Monogram) -->
+        <div class="space-y-3 pt-2 border-t border-gold/20">
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-dark">Couple Details</p>
+          <div class="grid grid-cols-2 gap-2.5">
+            <label class="block">
+              <span class="text-xs font-medium text-charcoal-soft">Bride Name</span>
+              <input id="cfgBride" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-gold/50" />
+            </label>
+            <label class="block">
+              <span class="text-xs font-medium text-charcoal-soft">Groom Name</span>
+              <input id="cfgGroom" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-gold/50" />
+            </label>
+          </div>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Hero Tagline</span>
+            <input id="cfgTagline" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-gold/50" />
+          </label>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Active Invitation Letter &amp; Venue</span>
+            <select id="cfgActiveLetter" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-gold/50">
+              <option value="wedding">Wedding Invitation</option>
+              <option value="reception">Reception Invitation</option>
+            </select>
+          </label>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Public Website Link <span class="text-charcoal-muted">(for Sharing)</span></span>
+            <input id="cfgPublicUrl" type="url" placeholder="https://your-wedding-site.netlify.app" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-gold/50" />
+            <span id="publicUrlHint" class="block text-[11px] text-charcoal-muted mt-1"></span>
+          </label>
+        </div>
+
+        <!-- Wedding Venue & Letter Settings -->
+        <div class="space-y-3 pt-2 border-t border-gold/20 rounded-2xl bg-champagne/40 p-3.5 border">
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-dark">Wedding Venue &amp; Letter</p>
+          <div class="grid grid-cols-2 gap-2.5">
+            <label class="block">
+              <span class="text-xs font-medium text-charcoal-soft">Date</span>
+              <input id="cfgWedDate" type="date" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-2.5 py-2 text-sm text-charcoal" />
+            </label>
+            <label class="block">
+              <span class="text-xs font-medium text-charcoal-soft">Time</span>
+              <input id="cfgWedTime" type="time" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-2.5 py-2 text-sm text-charcoal" />
+            </label>
+          </div>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Wedding Venue Name</span>
+            <input id="cfgWedVenue" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal" />
+          </label>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Wedding Venue Address</span>
+            <input id="cfgWedAddress" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal" />
+          </label>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Wedding Google Maps Link</span>
+            <input id="cfgWedMapUrl" type="text" placeholder="Paste Google Maps share link here" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal" />
+            <span id="wedMapHint" class="block text-[11px] text-charcoal-muted mt-1"></span>
+          </label>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Wedding Letter Message</span>
+            <textarea id="cfgWedMessage" rows="3" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal"></textarea>
+          </label>
+        </div>
+
+        <!-- Reception Venue & Letter Settings -->
+        <div class="space-y-3 rounded-2xl bg-champagne/40 p-3.5 border border-gold/20">
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-dark">Reception Venue &amp; Letter</p>
+          <div class="grid grid-cols-2 gap-2.5">
+            <label class="block">
+              <span class="text-xs font-medium text-charcoal-soft">Date</span>
+              <input id="cfgRecDate" type="date" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-2.5 py-2 text-sm text-charcoal" />
+            </label>
+            <label class="block">
+              <span class="text-xs font-medium text-charcoal-soft">Time</span>
+              <input id="cfgRecTime" type="time" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-2.5 py-2 text-sm text-charcoal" />
+            </label>
+          </div>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Reception Venue Name</span>
+            <input id="cfgRecVenue" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal" />
+          </label>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Reception Venue Address</span>
+            <input id="cfgRecAddress" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal" />
+          </label>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Reception Google Maps Link</span>
+            <input id="cfgRecMapUrl" type="text" placeholder="Paste Google Maps share link here" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal" />
+            <span id="recMapHint" class="block text-[11px] text-charcoal-muted mt-1"></span>
+          </label>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Reception Letter Message</span>
+            <textarea id="cfgRecMessage" rows="3" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal"></textarea>
+          </label>
+        </div>
+
+        <!-- Shared Letter Wording -->
+        <div class="space-y-3 pt-2 border-t border-gold/20">
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-dark">Shared Letter Sign-Off</p>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Salutation</span>
+            <input id="cfgSalutation" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal" />
+          </label>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Hosts / Sign-Off</span>
+            <input id="cfgHosts" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal" />
+          </label>
+        </div>
+      </div>
+
+      <!-- TAB: STORY -->
+      <div id="tabPanel-story" class="drawer-panel hidden space-y-4">
+        <div class="space-y-2.5">
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Section Eyebrow</span>
+            <input id="cfgStoryEyebrow" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal" />
+          </label>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Section Heading</span>
+            <input id="cfgStoryHeading" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal" />
+          </label>
+        </div>
+        <div id="storyEditorList" class="space-y-3"></div>
+        <button id="addStoryBtn" type="button" class="w-full rounded-xl border border-dashed border-gold-dark/60 bg-champagne/40 py-2.5 text-xs font-semibold text-gold-dark hover:bg-champagne transition">
+          + Add Story Milestone
+        </button>
+      </div>
+
+      <!-- TAB: EVENTS -->
+      <div id="tabPanel-events" class="drawer-panel hidden space-y-4">
+        <div class="space-y-2.5">
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Section Heading</span>
+            <input id="cfgEventsHeading" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal" />
+          </label>
+          <label class="block">
+            <span class="text-xs font-medium text-charcoal-soft">Section Subtitle</span>
+            <input id="cfgEventsSubtitle" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal" />
+          </label>
+          <button id="syncEventDatesBtn" type="button" class="w-full rounded-xl border border-gold/45 bg-ivory py-2 text-xs font-semibold text-gold-dark hover:bg-champagne transition">
+            Sync Dates to Wedding &amp; Reception Dates
+          </button>
+        </div>
+        <div id="eventsEditorList" class="space-y-3"></div>
+        <button id="addEventBtn" type="button" class="w-full rounded-xl border border-dashed border-gold-dark/60 bg-champagne/40 py-2.5 text-xs font-semibold text-gold-dark hover:bg-champagne transition">
+          + Add Event
+        </button>
+      </div>
+
+      <!-- TAB: GALLERY -->
+      <div id="tabPanel-gallery" class="drawer-panel hidden space-y-4">
+        <label class="block">
+          <span class="text-xs font-medium text-charcoal-soft">Section Heading</span>
+          <input id="cfgGalleryHeading" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm text-charcoal" />
+        </label>
+        <div id="galleryEditorList" class="space-y-3"></div>
+        <button id="addGalleryBtn" type="button" class="w-full rounded-xl border border-dashed border-gold-dark/60 bg-champagne/40 py-2.5 text-xs font-semibold text-gold-dark hover:bg-champagne transition">
+          + Add Photo Frame
+        </button>
+      </div>
+    </div>
+
+    <!-- Drawer Footer (Two-tap safe Reset, never confirm()) -->
+    <div class="px-5 py-3.5 bg-champagne border-t border-gold/25 flex items-center gap-2.5">
+      <button id="resetAllBtn" type="button" class="flex-1 rounded-full border border-gold/50 bg-ivory py-2.5 text-xs font-semibold text-charcoal hover:bg-rose-soft transition">
+        Reset Sample
+      </button>
+      <button id="doneCustomizeBtn" type="button" class="flex-1 rounded-full bg-gold-dark py-2.5 text-xs font-semibold text-white hover:bg-sage transition">
+        Done
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast Message -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed left-1/2 bottom-6 z-[60] -translate-x-1/2 translate-y-4 opacity-0 pointer-events-none transition-all duration-300 rounded-full bg-charcoal text-ivory border border-gold/45 px-5 py-2.5 text-xs sm:text-sm font-medium shadow-xl max-w-[90vw] text-center"
+  ></div>
+
+  <!-- Baked configuration slot populated automatically when downloading index.html -->
+  <script id="bakedWeddingConfig">window.__BAKED_WEDDING_CONFIG__ = null;</script>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ======================================================================
+         1. Constants, Themes & Default Configuration
+         ====================================================================== */
+      const STORAGE_KEY = 'aparna_suman_wedding_microsite_v3';
+
+      const THEMES = {
+        purple: {
+          label: 'Royal Purple',
+          swatch: '#6D4696',
+          vars: {
+            '--c-ivory': '250 248 252',
+            '--c-champagne': '243 238 249',
+            '--c-champagne-deep': '231 221 242',
+            '--c-gold': '158 122 196',
+            '--c-gold-light': '192 165 220',
+            '--c-gold-dark': '109 70 150',
+            '--c-sage': '88 52 126',
+            '--c-sage-soft': '236 229 245',
+            '--c-rose': '184 128 170',
+            '--c-rose-soft': '246 235 244',
+            '--c-charcoal': '42 30 56',
+            '--c-charcoal-soft': '86 70 104',
+            '--c-charcoal-muted': '122 106 138'
+          }
+        },
+        sindoor: {
+          label: 'Sindoor & Gold',
+          swatch: '#A12632',
+          vars: {
+            '--c-ivory': '253 249 244',
+            '--c-champagne': '248 238 231',
+            '--c-champagne-deep': '238 220 210',
+            '--c-gold': '196 152 74',
+            '--c-gold-light': '222 188 122',
+            '--c-gold-dark': '161 38 50',
+            '--c-sage': '122 30 40',
+            '--c-sage-soft': '247 232 232',
+            '--c-rose': '205 110 92',
+            '--c-rose-soft': '250 237 233',
+            '--c-charcoal': '52 28 28',
+            '--c-charcoal-soft': '98 66 64',
+            '--c-charcoal-muted': '136 102 98'
+          }
+        },
+        haldi: {
+          label: 'Haldi Marigold',
+          swatch: '#C27816',
+          vars: {
+            '--c-ivory': '254 251 243',
+            '--c-champagne': '250 241 221',
+            '--c-champagne-deep': '242 225 190',
+            '--c-gold': '214 150 42',
+            '--c-gold-light': '234 188 96',
+            '--c-gold-dark': '168 98 14',
+            '--c-sage': '138 68 24',
+            '--c-sage-soft': '248 236 218',
+            '--c-rose': '214 114 68',
+            '--c-rose-soft': '251 238 229',
+            '--c-charcoal': '54 38 20',
+            '--c-charcoal-soft': '102 78 48',
+            '--c-charcoal-muted': '138 114 82'
+          }
+        },
+        sage: {
+          label: 'Gold & Sage',
+          swatch: '#5E7261',
+          vars: {
+            '--c-ivory': '251 248 243',
+            '--c-champagne': '243 236 224',
+            '--c-champagne-deep': '230 220 202',
+            '--c-gold': '197 160 89',
+            '--c-gold-light': '216 183 111',
+            '--c-gold-dark': '146 112 46',
+            '--c-sage': '94 114 97',
+            '--c-sage-soft': '232 239 233',
+            '--c-rose': '196 146 146',
+            '--c-rose-soft': '246 235 235',
+            '--c-charcoal': '44 38 35',
+            '--c-charcoal-soft': '91 82 76',
+            '--c-charcoal-muted': '128 116 108'
+          }
+        },
+        blush: {
+          label: 'Blush Rose',
+          swatch: '#B06178',
+          vars: {
+            '--c-ivory': '253 248 249',
+            '--c-champagne': '248 236 240',
+            '--c-champagne-deep': '238 220 226',
+            '--c-gold': '196 136 154',
+            '--c-gold-light': '220 174 188',
+            '--c-gold-dark': '158 76 100',
+            '--c-sage': '128 66 88',
+            '--c-sage-soft': '245 230 236',
+            '--c-rose': '206 146 130',
+            '--c-rose-soft': '249 238 235',
+            '--c-charcoal': '54 32 40',
+            '--c-charcoal-soft': '102 72 82',
+            '--c-charcoal-muted': '138 106 116'
+          }
+        },
+        emerald: {
+          label: 'Royal Emerald',
+          swatch: '#1F6A52',
+          vars: {
+            '--c-ivory': '246 250 248',
+            '--c-champagne': '232 243 238',
+            '--c-champagne-deep': '212 230 222',
+            '--c-gold': '176 146 84',
+            '--c-gold-light': '206 180 122',
+            '--c-gold-dark': '31 106 82',
+            '--c-sage': '22 78 60',
+            '--c-sage-soft': '224 240 233',
+            '--c-rose': '184 140 126',
+            '--c-rose-soft': '245 236 232',
+            '--c-charcoal': '22 40 34',
+            '--c-charcoal-soft': '62 88 78',
+            '--c-charcoal-muted': '96 122 112'
+          }
+        },
+        navy: {
+          label: 'Midnight Navy',
+          swatch: '#2C426E',
+          vars: {
+            '--c-ivory': '247 249 252',
+            '--c-champagne': '235 240 248',
+            '--c-champagne-deep': '217 225 238',
+            '--c-gold': '184 150 96',
+            '--c-gold-light': '210 182 136',
+            '--c-gold-dark': '44 66 110',
+            '--c-sage': '32 50 86',
+            '--c-sage-soft': '226 233 245',
+            '--c-rose': '156 138 174',
+            '--c-rose-soft': '238 234 244',
+            '--c-charcoal': '24 32 50',
+            '--c-charcoal-soft': '66 78 102',
+            '--c-charcoal-muted': '104 116 138'
+          }
+        },
+        terracotta: {
+          label: 'Terracotta',
+          swatch: '#B05A3C',
+          vars: {
+            '--c-ivory': '253 249 246',
+            '--c-champagne': '246 236 228',
+            '--c-champagne-deep': '235 218 206',
+            '--c-gold': '196 132 94',
+            '--c-gold-light': '220 168 134',
+            '--c-gold-dark': '164 78 48',
+            '--c-sage': '120 74 56',
+            '--c-sage-soft': '244 231 224',
+            '--c-rose': '198 136 122',
+            '--c-rose-soft': '248 236 232',
+            '--c-charcoal': '54 34 26',
+            '--c-charcoal-soft': '104 74 60',
+            '--c-charcoal-muted': '140 108 94'
+          }
+        }
+      };
+
+      const GALLERY_STYLES = [
+        { key: 'alpana', label: 'Alpana Mandala' },
+        { key: 'prodip', label: 'Glowing Prodip' },
+        { key: 'ghat', label: 'Mangal Ghat' },
+        { key: 'lotus', label: 'Paan Pata & Lotus' },
+        { key: 'shankha', label: 'Subho Shankha' },
+        { key: 'shiuli', label: 'Shiuli Blossoms' }
+      ];
+
+      const DEFAULT_CONFIG = {
+        bride: 'Aparna',
+        groom: 'Suman',
+        tagline: 'Joyfully invite you to celebrate their wedding & reception',
+        theme: 'purple',
+        customAccent: '#6D4696',
+        bgStyle: 'grand',
+        activeLetter: 'wedding',
+        defaultLetterVersion: 2,
+        publicUrl: '',
+        salutation: 'Dear Family & Friends,',
+        hosts: 'Aparna, Suman & Their Families',
+        reception: {
+          date: '2027-01-31',
+          time: '19:00',
+          venueName: 'The Royal Orchid Banquet',
+          venueAddress: '48 Park Circus Avenue, Kolkata',
+          mapUrl: '',
+          message:
+            'With the blessings of our elders and immense joy in our hearts, we warmly invite you to grace the evening of our wedding reception (Boubhat) with your presence, love, and good wishes.'
+        },
+        wedding: {
+          date: '2027-01-29',
+          time: '18:30',
+          venueName: 'Heritage Courtyard Conservatory',
+          venueAddress: '14 Ballygunge Circular Road, Kolkata',
+          mapUrl: '',
+          message:
+            'Together with our families, we joyfully invite you to witness our Subho Bibaho ceremony as we exchange vows and begin a new chapter surrounded by the people we love most.'
+        },
+        storyEyebrow: 'Our Journey',
+        storyHeading: 'Our Story',
+        story: [
+          {
+            id: 's1',
+            badge: 'Autumn 2022',
+            title: 'First Meeting',
+            text: 'A chance introduction over evening adda and warm cups of chai turned a quiet afternoon into hours of effortless laughter.'
+          },
+          {
+            id: 's2',
+            badge: 'Monsoon 2024',
+            title: 'Growing Together',
+            text: 'From shared playlists and weekend train rides to discovering every corner bookstore in town, every season felt brighter side by side.'
+          },
+          {
+            id: 's3',
+            badge: 'January 2027',
+            title: 'Forever Begins',
+            text: 'Surrounded by family blessings, conch shells, and marigold lights, we are ready to write the happiest chapter of our lives.'
+          }
+        ],
+        eventsHeading: 'Wedding Itinerary',
+        eventsSubtitle: 'Tap any ceremony to view venue details and directions.',
+        events: [
+          {
+            id: 'e1',
+            title: 'Gaye Holud & Morning Blessings',
+            date: '2027-01-29',
+            time: '9:30 AM',
+            hall: 'Courtyard Lawn',
+            desc: 'Turmeric blessings, flowers, folk music, and festive morning sweets with both families.',
+            mapSource: 'wedding',
+            customMapUrl: ''
+          },
+          {
+            id: 'e2',
+            title: 'Subho Drishti & Wedding Ceremony',
+            date: '2027-01-29',
+            time: '6:30 PM',
+            hall: 'Main Mandap Hall',
+            desc: 'Join us for Saat Paak, Mala Badal, and Sindoor Daan followed by a traditional wedding feast.',
+            mapSource: 'wedding',
+            customMapUrl: ''
+          },
+          {
+            id: 'e3',
+            title: 'Boubhat & Grand Reception',
+            date: '2027-01-31',
+            time: '7:00 PM',
+            hall: 'Grand Ballroom',
+            desc: 'An evening of music, warmth, heartfelt toasts, and celebratory Bengali dining.',
+            mapSource: 'reception',
+            customMapUrl: ''
+          }
+        ],
+        galleryHeading: 'Gallery Preview',
+        gallery: [
+          { id: 'g1', title: 'Alpana & Morning Grace', caption: 'Hand-drawn lotus motifs welcoming the celebration.', style: 'alpana', imageUrl: '', uploadedData: '' },
+          { id: 'g2', title: 'Prodip & Evening Glow', caption: 'Warm lamps lighting the courtyard at dusk.', style: 'prodip', imageUrl: '', uploadedData: '' },
+          { id: 'g3', title: 'Subho Mangal Ghat', caption: 'Auspicious vessel adorned with mango leaves and blessings.', style: 'ghat', imageUrl: '', uploadedData: '' },
+          { id: 'g4', title: 'Paan Pata & Padma', caption: 'Timeless tokens of warmth, grace, and togetherness.', style: 'lotus', imageUrl: '', uploadedData: '' },
+          { id: 'g5', title: 'Sound of the Shankha', caption: 'Conch shells echoing the beginning of our new journey.', style: 'shankha', imageUrl: '', uploadedData: '' },
+          { id: 'g6', title: 'Shiuli Blossoms', caption: 'Soft white petals and golden zari welcoming our guests.', style: 'shiuli', imageUrl: '', uploadedData: '' }
+        ],
+        faqs: [
+          {
+            q: 'Are the wedding and reception at the same location?',
+            a: 'No — the wedding ceremony and reception are hosted at two different venues. Use the switcher in the Invitation Letter or Venue section to view each address and Google Maps pin.'
+          },
+          {
+            q: 'How can I save the dates to my calendar?',
+            a: 'Tap "Add to Google Calendar" or "Download .ics" in the Countdown or Invitation Letter section to save whichever event is currently selected.'
+          },
+          {
+            q: 'When should guests arrive?',
+            a: 'We recommend arriving 20–30 minutes before the listed ceremony time so everyone can settle in comfortably and enjoy the rituals.'
+          }
+        ]
+      };
+
+      /* ======================================================================
+         2. Helpers & Safe Storage / Baked Config Loading
+         ====================================================================== */
+      const $ = (id) => document.getElementById(id);
+
+      function clone(obj) {
+        return JSON.parse(JSON.stringify(obj));
+      }
+
+      function escapeHtml(value) {
+        return String(value ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function escapeIcsText(value) {
+        return String(value ?? '')
+          .replace(/\\/g, '\\\\')
+          .replace(/;/g, '\\;')
+          .replace(/,/g, '\\,')
+          .replace(/\r?\n/g, '\\n');
+      }
+
+      function uid(prefix) {
+        return `${prefix}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`;
+      }
+
+      function getBaseConfig() {
+        const baked = window.__BAKED_WEDDING_CONFIG__;
+        return baked && typeof baked === 'object' ? sanitizeConfig(baked, DEFAULT_CONFIG) : clone(DEFAULT_CONFIG);
+      }
+
+      function sanitizeConfig(raw, fallbackSource) {
+        const base = clone(fallbackSource || DEFAULT_CONFIG);
+        if (!raw || typeof raw !== 'object') return base;
+
+        const merged = {
+          ...base,
+          ...raw,
+          reception: { ...base.reception, ...(raw.reception || {}) },
+          wedding: { ...base.wedding, ...(raw.wedding || {}) }
+        };
+
+        if (merged.theme !== 'custom' && !THEMES[merged.theme]) merged.theme = 'purple';
+        if (!['grand', 'classic', 'minimal'].includes(merged.bgStyle)) merged.bgStyle = 'grand';
+        if (!['wedding', 'reception'].includes(merged.activeLetter)) merged.activeLetter = 'wedding';
+        merged.publicUrl = typeof merged.publicUrl === 'string' ? merged.publicUrl : '';
+        if (!/^#[0-9a-fA-F]{6}$/.test(merged.customAccent || '')) merged.customAccent = '#6D4696';
+        if (!Array.isArray(merged.story) || merged.story.length === 0) merged.story = clone(base.story);
+        if (!Array.isArray(merged.events) || merged.events.length === 0) merged.events = clone(base.events);
+        if (!Array.isArray(merged.gallery) || merged.gallery.length === 0) merged.gallery = clone(base.gallery);
+        if (!Array.isArray(merged.faqs) || merged.faqs.length === 0) merged.faqs = clone(base.faqs);
+        // Strip legacy dress code FAQ and subtitle from previously saved browser configs
+        merged.faqs = merged.faqs.filter((f) => !(f && /^What is the suggested dress code\?$/i.test(String(f.q || '').trim())));
+        if (merged.faqs.length === 0) merged.faqs = clone(base.faqs);
+        if (String(merged.eventsSubtitle || '').trim() === 'Tap any ceremony to view dress code, venue details, and directions.') {
+          merged.eventsSubtitle = base.eventsSubtitle;
+        }
+        return merged;
+      }
+
+      function loadConfig() {
+        const base = getBaseConfig();
+        try {
+          const text = localStorage.getItem(STORAGE_KEY);
+          if (!text) return base;
+          const parsed = JSON.parse(text);
+          const cfg = sanitizeConfig(parsed, base);
+          // One-time migration so previously saved sessions open with Wedding Invitation first
+          // without clearing saved venues, map links, theme, story, events, or photos.
+          if (!parsed || parsed.defaultLetterVersion !== 2) {
+            cfg.activeLetter = 'wedding';
+            cfg.defaultLetterVersion = 2;
+            try {
+              localStorage.setItem(STORAGE_KEY, JSON.stringify(cfg));
+            } catch (writeErr) {
+              // Ignore storage quota errors during migration
+            }
+          }
+          return cfg;
+        } catch (err) {
+          return base;
+        }
+      }
+
+      function saveConfig() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(config));
+        } catch (err) {
+          showToast('Saved for this session (browser storage is full).');
+        }
+      }
+
+      function parseLocalDateTime(dateStr, timeStr) {
+        const [y, m, d] = String(dateStr || '2027-01-31').split('-').map(Number);
+        const [hh, mm] = String(timeStr || '19:00').split(':').map(Number);
+        const dt = new Date(y || 2027, (m || 1) - 1, d || 1, hh || 0, mm || 0, 0);
+        return isNaN(dt.getTime()) ? new Date(2027, 0, 31, 19, 0, 0) : dt;
+      }
+
+      function ordinal(day) {
+        if (day > 3 && day < 21) return `${day}th`;
+        switch (day % 10) {
+          case 1: return `${day}st`;
+          case 2: return `${day}nd`;
+          case 3: return `${day}rd`;
+          default: return `${day}th`;
+        }
+      }
+
+      function formatOrdinalFullDate(dateStr) {
+        const dt = parseLocalDateTime(dateStr, '12:00');
+        const weekday = dt.toLocaleDateString('en-US', { weekday: 'long' });
+        const month = dt.toLocaleDateString('en-US', { month: 'long' });
+        return `${weekday}, ${ordinal(dt.getDate())} ${month} ${dt.getFullYear()}`;
+      }
+
+      function formatShortMonthDay(dateStr) {
+        const dt = parseLocalDateTime(dateStr, '12:00');
+        return dt.toLocaleDateString('en-US', { day: 'numeric', month: 'short', year: 'numeric' });
+      }
+
+      function formatTabDate(dateStr) {
+        if (!dateStr) return 'Date TBD';
+        const dt = parseLocalDateTime(dateStr, '12:00');
+        return dt.toLocaleDateString('en-US', { weekday: 'short', day: 'numeric', month: 'short' });
+      }
+
+      function formatTime12(timeStr) {
+        const dt = parseLocalDateTime('2027-01-01', timeStr);
+        return dt.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', hour12: true });
+      }
+
+      function toIcsUtc(dt) {
+        const pad = (n) => String(n).padStart(2, '0');
+        return (
+          dt.getUTCFullYear() +
+          pad(dt.getUTCMonth() + 1) +
+          pad(dt.getUTCDate()) +
+          'T' +
+          pad(dt.getUTCHours()) +
+          pad(dt.getUTCMinutes()) +
+          '00Z'
+        );
+      }
+
+      /* Extract & validate a Google Maps URL even from pasted phone share text */
+      function normalizeMapUrl(rawInput) {
+        const text = String(rawInput || '').trim();
+        if (!text) return '';
+
+        const match = text.match(/https?:\/\/[^\s<>"')]+/i);
+        if (match) {
+          const cleaned = match[0].replace(/[.,);\]>"']+$/, '');
+          try {
+            const parsed = new URL(cleaned);
+            if (parsed.protocol === 'https:' || parsed.protocol === 'http:') return parsed.href;
+          } catch (err) {
+            return '';
+          }
+        }
+
+        if (/^(maps\.app\.goo\.gl|goo\.gl\/maps|maps\.google\.|www\.google\.[^/]+\/maps|google\.[^/]+\/maps)/i.test(text)) {
+          const cleaned = `https://${text.split(/\s/)[0].replace(/[.,);\]>"']+$/, '')}`;
+          try {
+            const parsed = new URL(cleaned);
+            return parsed.href;
+          } catch (err) {
+            return '';
+          }
+        }
+        return '';
+      }
+
+      function normalizeImageUrl(rawUrl) {
+        const text = String(rawUrl || '').trim();
+        if (!text) return '';
+        if (text.startsWith('data:image/')) return text;
+        try {
+          const parsed = new URL(text);
+          if (parsed.protocol === 'https:' || parsed.protocol === 'http:') return parsed.href;
+        } catch (err) {
+          return '';
+        }
+        return '';
+      }
+
+      /* Normalize & validate a user-entered hosted public URL */
+      function normalizePublicUrl(rawInput) {
+        const text = String(rawInput || '').trim();
+        if (!text) return '';
+        let candidate = text;
+        if (!/^https?:\/\//i.test(candidate)) {
+          if (/^[a-z0-9-]+(\.[a-z0-9-]+)+([/:?#]|$)/i.test(candidate)) {
+            candidate = `https://${candidate}`;
+          } else {
+            return '';
+          }
+        }
+        try {
+          const parsed = new URL(candidate);
+          if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return '';
+          return parsed.href;
+        } catch (err) {
+          return '';
+        }
+      }
+
+      /* Detect non-shareable local, sandbox, or private preview URLs that cause 404s */
+      function isLikelyPrivateOrPreviewUrl(rawUrl) {
+        if (!rawUrl) return true;
+        let parsed;
+        try {
+          parsed = new URL(rawUrl);
+        } catch (err) {
+          return true;
+        }
+        if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return true;
+        const host = parsed.hostname.toLowerCase();
+        return (
+          host === 'localhost' ||
+          host === '127.0.0.1' ||
+          host === '0.0.0.0' ||
+          host === '[::1]' ||
+          host.endsWith('.local') ||
+          host.endsWith('.localhost') ||
+          /^10\.\d+\.\d+\.\d+$/.test(host) ||
+          /^192\.168\.\d+\.\d+$/.test(host) ||
+          /^172\.(1[6-9]|2\d|3[0-1])\.\d+\.\d+$/.test(host) ||
+          /(^|\.)(googleusercontent\.com|usercontent\.goog|webcontainer\.io|codesandbox\.io|stackblitz\.io|githubpreview\.dev|ngrok\.io|ngrok-free\.app)$/i.test(host)
+        );
+      }
+
+      function isInsideIframe() {
+        try {
+          return window.self !== window.top;
+        } catch (err) {
+          return true;
+        }
+      }
+
+      function getShareStatus() {
+        const customUrl = normalizePublicUrl(config.publicUrl);
+        if (customUrl) {
+          return {
+            hasPublicUrl: true,
+            url: customUrl,
+            source: 'custom',
+            isPreviewWarning: isLikelyPrivateOrPreviewUrl(customUrl)
+          };
+        }
+
+        const currentHref = window.location.href || '';
+        const framed = isInsideIframe();
+        const privateUrl = isLikelyPrivateOrPreviewUrl(currentHref);
+        if (!framed && !privateUrl) {
+          return {
+            hasPublicUrl: true,
+            url: currentHref,
+            source: 'current',
+            isPreviewWarning: false
+          };
+        }
+
+        return {
+          hasPublicUrl: false,
+          url: '',
+          source: framed ? 'iframe' : 'local',
+          isPreviewWarning: true
+        };
+      }
+
+      function buildShareMessage(includeUrl) {
+        const info = getVenueDetails(config.activeLetter);
+        const typeLabel = config.activeLetter === 'wedding' ? 'Wedding Ceremony (Subho Bibaho)' : 'Wedding Reception (Boubhat)';
+        const status = getShareStatus();
+        const lines = [
+          `You are warmly invited to celebrate ${coupleDisplayName()}!`,
+          '',
+          typeLabel,
+          `Date: ${formatOrdinalFullDate(info.date)}`,
+          `Time: ${formatTime12(info.time)} onwards`,
+          `Venue: ${info.venueName}`,
+          `Address: ${info.venueAddress}`,
+          `Google Maps: ${info.mapsUrl}`
+        ];
+        if (includeUrl && status.hasPublicUrl && status.url) {
+          lines.push('', `Open Invitation Website: ${status.url}`);
+        }
+        return lines.join('\n');
+      }
+
+      function updatePublicUrlHint() {
+        const hint = $('publicUrlHint');
+        const modalHint = $('sharePublicUrlHint');
+        const raw = (config.publicUrl || '').trim();
+        const normalized = normalizePublicUrl(raw);
+        let msg = '';
+
+        if (normalized && isLikelyPrivateOrPreviewUrl(normalized)) {
+          msg = 'Warning: this looks like a private/local link and may show 404 to guests.';
+        } else if (normalized) {
+          msg = 'Valid public website link saved and included when sharing.';
+        } else if (raw) {
+          msg = 'Enter a full web address (e.g., https://your-site.netlify.app).';
+        } else {
+          msg = 'Paste your hosted URL once published so guests receive a working web link.';
+        }
+
+        if (hint) hint.textContent = msg;
+        if (modalHint) modalHint.textContent = msg;
+      }
+
+      function updateShareModalUI(skipUrlInputSync) {
+        const modal = $('shareModal');
+        if (!modal) return;
+
+        const status = getShareStatus();
+        const statusBox = $('shareStatusBox');
+        const urlInput = $('sharePublicUrlInput');
+        const preview = $('shareMessagePreview');
+        const activeLabel = $('shareActiveLabel');
+        const copyLinkBtn = $('shareCopyLinkBtn');
+        const waBtn = $('shareWhatsappBtn');
+
+        if (!skipUrlInputSync && urlInput) {
+          urlInput.value = config.publicUrl || '';
+        }
+
+        const msg = buildShareMessage(true);
+        if (preview) preview.value = msg;
+        if (activeLabel) {
+          activeLabel.textContent = config.activeLetter === 'wedding' ? '(Wedding details)' : '(Reception details)';
+        }
+        if (waBtn) {
+          waBtn.href = `https://api.whatsapp.com/send?text=${encodeURIComponent(msg)}`;
+        }
+        if (copyLinkBtn) {
+          copyLinkBtn.disabled = !status.hasPublicUrl;
+        }
+
+        if (statusBox) {
+          if (status.hasPublicUrl && !status.isPreviewWarning) {
+            statusBox.className = 'rounded-2xl border border-sage/35 bg-sage-soft/75 p-3.5 text-xs sm:text-sm leading-relaxed text-charcoal';
+            statusBox.innerHTML = `<strong class="text-sage">Ready to share:</strong> Your invitation link is live and included in the message below.`;
+          } else if (status.hasPublicUrl && status.isPreviewWarning) {
+            statusBox.className = 'rounded-2xl border border-rose/50 bg-rose-soft/85 p-3.5 text-xs sm:text-sm leading-relaxed text-charcoal';
+            statusBox.innerHTML = `<strong class="text-gold-dark">Check this link:</strong> It looks like a local or private preview address, which often shows a <strong>404 error</strong> on other phones.`;
+          } else {
+            statusBox.className = 'rounded-2xl border border-rose/50 bg-rose-soft/85 p-3.5 text-xs sm:text-sm leading-relaxed text-charcoal';
+            statusBox.innerHTML = `<strong class="text-gold-dark">Why the old link showed 404:</strong> This invite is currently open inside a private preview frame or local file, so its browser link won't open for guests. Your message below safely leaves out the broken link and includes your <strong>Google Maps pin</strong> instead.`;
+          }
+        }
+
+        updatePublicUrlHint();
+      }
+
+      function openShareModal() {
+        updateShareModalUI(false);
+        $('shareModal').classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeShareModal() {
+        $('shareModal').classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
+      /* Export a clean, standalone HTML file with all current edits baked in */
+      function downloadBakedHtml() {
+        try {
+          const cloneRoot = document.documentElement.cloneNode(true);
+          cloneRoot.classList.remove('reveal-ready');
+          cloneRoot.querySelectorAll('.reveal').forEach((el) => el.classList.remove('is-visible'));
+
+          const cloneBody = cloneRoot.querySelector('body');
+          if (cloneBody) cloneBody.removeAttribute('style');
+
+          ['shareModal', 'lightboxModal', 'drawerBackdrop', 'mobileNavDrawer'].forEach((id) => {
+            const el = cloneRoot.querySelector(`#${id}`);
+            if (el) el.classList.add('hidden');
+          });
+          const drawer = cloneRoot.querySelector('#customizeDrawer');
+          if (drawer) drawer.classList.add('translate-x-full');
+
+          const menuBtn = cloneRoot.querySelector('#mobileMenuBtn');
+          if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
+
+          const toast = cloneRoot.querySelector('#toast');
+          if (toast) {
+            toast.classList.add('opacity-0', 'translate-y-4');
+            toast.classList.remove('opacity-100', 'translate-y-0');
+            toast.textContent = '';
+          }
+
+          const petals = cloneRoot.querySelector('#bengaliPetalsLayer');
+          if (petals) {
+            petals.innerHTML = '';
+            petals.removeAttribute('data-ready');
+          }
+
+          [
+            'themePresetsGrid',
+            'storyGrid',
+            'eventDayTabs',
+            'eventsAccordion',
+            'galleryGrid',
+            'faqAccordion',
+            'storyEditorList',
+            'eventsEditorList',
+            'galleryEditorList'
+          ].forEach((id) => {
+            const el = cloneRoot.querySelector(`#${id}`);
+            if (el) el.innerHTML = '';
+          });
+
+          const bakedScript = cloneRoot.querySelector('#bakedWeddingConfig');
+          if (bakedScript) {
+            const safeJson = JSON.stringify(config)
+              .replace(/</g, '\\u003c')
+              .replace(/\u2028/g, '\\u2028')
+              .replace(/\u2029/g, '\\u2029');
+            bakedScript.textContent = `window.__BAKED_WEDDING_CONFIG__ = ${safeJson};`;
+          }
+
+          const htmlOutput = `<!DOCTYPE html>\n${cloneRoot.outerHTML}`;
+          // Always name the export index.html so static hosts serve it at root without 404 errors
+          const filename = 'index.html';
+
+          const blob = new Blob([htmlOutput], { type: 'text/html;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(() => URL.revokeObjectURL(url), 1500);
+          showToast(`Downloaded ${filename}! Upload it to Netlify Drop or GitHub Pages for a live link.`);
+        } catch (err) {
+          showToast('Could not export the HTML file in this browser.');
+        }
+      }
+
+      function getVenueDetails(type) {
+        const key = type === 'reception' ? 'reception' : 'wedding';
+        const src = config[key] || DEFAULT_CONFIG[key];
+        const fallback = DEFAULT_CONFIG[key];
+        const venueName = (src.venueName || '').trim() || fallback.venueName;
+        const venueAddress = (src.venueAddress || '').trim() || fallback.venueAddress;
+        const customMap = normalizeMapUrl(src.mapUrl);
+        const mapsUrl = customMap || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${venueName}, ${venueAddress}`)}`;
+        return {
+          key,
+          date: src.date || fallback.date,
+          time: src.time || fallback.time,
+          venueName,
+          venueAddress,
+          message: (src.message || '').trim() || fallback.message,
+          customMap,
+          mapsUrl
+        };
+      }
+
+      function coupleDisplayName() {
+        const b = (config.bride || '').trim() || 'Aparna';
+        const g = (config.groom || '').trim() || 'Suman';
+        return `${b} & ${g}`;
+      }
+
+      /* iFrame-safe Clipboard Copy using document.execCommand('copy') */
+      function copyText(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        ta.style.top = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        let ok = false;
+        try {
+          ok = document.execCommand('copy');
+        } catch (err) {
+          ok = false;
+        }
+        document.body.removeChild(ta);
+        showToast(ok ? successMsg : 'Select and copy the link manually.');
+      }
+
+      let toastTimer = null;
+      function showToast(message) {
+        const el = $('toast');
+        if (!el) return;
+        el.textContent = message;
+        el.classList.remove('opacity-0', 'translate-y-4');
+        el.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          el.classList.add('opacity-0', 'translate-y-4');
+          el.classList.remove('opacity-100', 'translate-y-0');
+        }, 2800);
+      }
+
+      /* ======================================================================
+         3. Theme Engine (Presets + Dynamic HSL Custom Accent Generator)
+         ====================================================================== */
+      function hexToHsl(hex) {
+        const clean = hex.replace('#', '');
+        const r = parseInt(clean.slice(0, 2), 16) / 255;
+        const g = parseInt(clean.slice(2, 4), 16) / 255;
+        const b = parseInt(clean.slice(4, 6), 16) / 255;
+        const max = Math.max(r, g, b);
+        const min = Math.min(r, g, b);
+        let h = 0;
+        let s = 0;
+        const l = (max + min) / 2;
+        if (max !== min) {
+          const d = max - min;
+          s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+          if (max === r) h = ((g - b) / d + (g < b ? 6 : 0)) / 6;
+          else if (max === g) h = ((b - r) / d + 2) / 6;
+          else h = ((r - g) / d + 4) / 6;
+        }
+        return [Math.round(h * 360), Math.round(s * 100), Math.round(l * 100)];
+      }
+
+      function hslToRgbTriplet(h, s, l) {
+        const hue = ((h % 360) + 360) % 360;
+        const sat = Math.max(0, Math.min(100, s)) / 100;
+        const lig = Math.max(0, Math.min(100, l)) / 100;
+        const c = (1 - Math.abs(2 * lig - 1)) * sat;
+        const x = c * (1 - Math.abs(((hue / 60) % 2) - 1));
+        const m = lig - c / 2;
+        let r = 0, g = 0, b = 0;
+        if (hue < 60) { r = c; g = x; }
+        else if (hue < 120) { r = x; g = c; }
+        else if (hue < 180) { g = c; b = x; }
+        else if (hue < 240) { g = x; b = c; }
+        else if (hue < 300) { r = x; b = c; }
+        else { r = c; b = x; }
+        return `${Math.round((r + m) * 255)} ${Math.round((g + m) * 255)} ${Math.round((b + m) * 255)}`;
+      }
+
+      function buildCustomThemeVars(hex) {
+        const [h, s] = hexToHsl(hex);
+        const sat = Math.max(24, Math.min(72, s));
+        return {
+          '--c-ivory': hslToRgbTriplet(h, Math.min(35, sat * 0.45), 98),
+          '--c-champagne': hslToRgbTriplet(h, Math.min(42, sat * 0.55), 94),
+          '--c-champagne-deep': hslToRgbTriplet(h, Math.min(40, sat * 0.52), 89),
+          '--c-gold': hslToRgbTriplet(h, Math.min(54, sat * 0.78), 58),
+          '--c-gold-light': hslToRgbTriplet(h, Math.min(48, sat * 0.7), 72),
+          '--c-gold-dark': hslToRgbTriplet(h, Math.min(62, sat * 0.9), 36),
+          '--c-sage': hslToRgbTriplet(h + 24, Math.min(52, sat * 0.75), 29),
+          '--c-sage-soft': hslToRgbTriplet(h + 20, Math.min(34, sat * 0.45), 92),
+          '--c-rose': hslToRgbTriplet(h - 28, Math.min(48, sat * 0.72), 62),
+          '--c-rose-soft': hslToRgbTriplet(h - 28, Math.min(40, sat * 0.5), 94),
+          '--c-charcoal': hslToRgbTriplet(h, Math.min(28, sat * 0.42), 15),
+          '--c-charcoal-soft': hslToRgbTriplet(h, Math.min(20, sat * 0.32), 34),
+          '--c-charcoal-muted': hslToRgbTriplet(h, Math.min(18, sat * 0.25), 48)
+        };
+      }
+
+      let themePatternToggle = false;
+      function refreshSvgPatterns() {
+        themePatternToggle = !themePatternToggle;
+        const nudge = themePatternToggle ? 'scale(1)' : 'scale(1.00001)';
+        ['bengaliJamdaniTile', 'parLeftDesk', 'parRightDesk', 'parLeftMob', 'parRightMob'].forEach((id) => {
+          const pat = $(id);
+          if (pat) pat.setAttribute('patternTransform', nudge);
+        });
+      }
+
+      function renderThemePresets() {
+        const grid = $('themePresetsGrid');
+        if (!grid) return;
+        grid.innerHTML = '';
+        Object.entries(THEMES).forEach(([key, theme]) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.dataset.themeKey = key;
+          btn.className = 'theme-preset-btn flex items-center gap-2 rounded-xl border border-gold/30 bg-champagne/40 px-2.5 py-2 text-left text-xs font-semibold text-charcoal hover:bg-ivory transition';
+          btn.innerHTML = `
+            <span class="w-4 h-4 rounded-full border border-black/10 shrink-0" style="background-color: ${theme.swatch};"></span>
+            <span class="truncate">${escapeHtml(theme.label)}</span>
+          `;
+          btn.addEventListener('click', () => {
+            config.theme = key;
+            config.customAccent = theme.swatch;
+            const picker = $('customAccentInput');
+            if (picker) picker.value = theme.swatch;
+            saveConfig();
+            applyTheme();
+          });
+          grid.appendChild(btn);
+        });
+      }
+
+      function applyTheme() {
+        const root = document.documentElement;
+        const vars = config.theme === 'custom'
+          ? buildCustomThemeVars(config.customAccent)
+          : (THEMES[config.theme] || THEMES.purple).vars;
+
+        Object.entries(vars).forEach(([prop, val]) => {
+          root.style.setProperty(prop, val);
+        });
+        root.style.backgroundColor = `rgb(${vars['--c-ivory']})`;
+
+        document.querySelectorAll('.theme-preset-btn').forEach((btn) => {
+          const active = btn.dataset.themeKey === config.theme;
+          btn.classList.toggle('ring-2', active);
+          btn.classList.toggle('ring-gold-dark', active);
+          btn.classList.toggle('bg-ivory', active);
+        });
+
+        const picker = $('customAccentInput');
+        if (picker && /^#[0-9a-fA-F]{6}$/.test(config.customAccent || '')) {
+          picker.value = config.customAccent;
+        }
+
+        refreshSvgPatterns();
+      }
+
+      function applyBgStyle() {
+        document.body.dataset.bgStyle = config.bgStyle || 'grand';
+        document.querySelectorAll('.bg-style-btn').forEach((btn) => {
+          const active = btn.dataset.bgOption === config.bgStyle;
+          btn.classList.toggle('bg-gold-dark', active);
+          btn.classList.toggle('text-white', active);
+          btn.classList.toggle('border-gold-dark', active);
+          btn.classList.toggle('bg-ivory', !active);
+          btn.classList.toggle('text-charcoal', !active);
+        });
+      }
+
+      /* Drifting Shiuli Blossoms & Zari Sparkles */
+      function initBengaliPetals() {
+        const layer = $('bengaliPetalsLayer');
+        if (!layer || layer.dataset.ready === 'true') return;
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        layer.dataset.ready = 'true';
+
+        const count = window.innerWidth < 640 ? 9 : 14;
+        for (let i = 0; i < count; i++) {
+          const wrap = document.createElement('div');
+          wrap.className = 'bengali-petal';
+          wrap.style.left = `${(i * 100) / count + (Math.random() * 5 - 2)}%`;
+          wrap.style.setProperty('--fall-dur', `${15 + Math.random() * 11}s`);
+          wrap.style.setProperty('--fall-delay', `${-Math.random() * 20}s`);
+          wrap.style.setProperty('--drift-x', `${Math.round(Math.random() * 70 - 35)}px`);
+
+          const inner = document.createElement('span');
+          inner.className = 'bengali-petal-inner';
+          inner.style.setProperty('--spin-dur', `${5.5 + Math.random() * 4.5}s`);
+
+          const kind = i % 5;
+          if (kind === 0 || kind === 1) {
+            const size = 18 + Math.round(Math.random() * 7);
+            wrap.style.setProperty('--p-opacity', '0.72');
+            inner.innerHTML = `<svg class="block" width="${size}" height="${size}" viewBox="0 0 64 64" aria-hidden="true"><use href="#shiuliFlower" width="64" height="64" /></svg>`;
+          } else if (kind === 2 || kind === 3) {
+            const size = 13 + Math.round(Math.random() * 6);
+            wrap.style.setProperty('--p-opacity', '0.45');
+            inner.innerHTML = `<svg class="block" width="${size}" height="${size}" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 C18 8 19 16 12 22 C5 16 6 8 12 2 Z" style="fill: rgb(var(--c-rose)); stroke: rgb(var(--c-gold));" stroke-width="0.8" /></svg>`;
+          } else {
+            const size = 9 + Math.round(Math.random() * 5);
+            wrap.style.setProperty('--p-opacity', '0.58');
+            inner.innerHTML = `<svg class="block" width="${size}" height="${size}" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1 L12 8 L19 10 L12 12 L10 19 L8 12 L1 10 L8 8 Z" style="fill: rgb(var(--c-gold));" /></svg>`;
+          }
+
+          wrap.appendChild(inner);
+          layer.appendChild(wrap);
+        }
+      }
+
+      /* ======================================================================
+         4. Calendar Links & .ics Export
+         ====================================================================== */
+      function buildCalendarUrls(type) {
+        const info = getVenueDetails(type);
+        const start = parseLocalDateTime(info.date, info.time);
+        const end = new Date(start.getTime() + 3.5 * 60 * 60 * 1000);
+        const label = type === 'wedding' ? 'Wedding Ceremony' : 'Wedding Reception';
+        const title = `${coupleDisplayName()} — ${label}`;
+        const details = `Directions: ${info.mapsUrl}`;
+        const location = `${info.venueName}, ${info.venueAddress}`;
+
+        const gcal = `https://calendar.google.com/calendar/render?${new URLSearchParams({
+          action: 'TEMPLATE',
+          text: title,
+          dates: `${toIcsUtc(start)}/${toIcsUtc(end)}`,
+          details,
+          location
+        }).toString()}`;
+
+        const ics = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Aparna & Suman Wedding Microsite//EN',
+          'BEGIN:VEVENT',
+          `UID:${Date.now()}-${type}@wedding-microsite`,
+          `DTSTAMP:${toIcsUtc(new Date())}`,
+          `DTSTART:${toIcsUtc(start)}`,
+          `DTEND:${toIcsUtc(end)}`,
+          `SUMMARY:${escapeIcsText(title)}`,
+          `DESCRIPTION:${escapeIcsText(details)}`,
+          `LOCATION:${escapeIcsText(location)}`,
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        return { gcal, ics, filename: `${type}-invitation.ics` };
+      }
+
+      function triggerIcsDownload(type) {
+        const { ics, filename } = buildCalendarUrls(type);
+        const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+        showToast(`Downloaded ${filename}!`);
+      }
+
+      /* ======================================================================
+         5. State & Main DOM Rendering
+         ====================================================================== */
+      let config = loadConfig();
+      let activeEventDay = 'all';
+      let expandedEventId = null;
+      let activeLightboxIdx = -1;
+      let resetArmTimer = null;
+
+      function updateMapHints() {
+        const recHint = $('recMapHint');
+        const wedHint = $('wedMapHint');
+        if (recHint) {
+          const valid = normalizeMapUrl(config.reception.mapUrl);
+          recHint.textContent = valid
+            ? 'Custom Reception pin linked.'
+            : (config.reception.mapUrl || '').trim()
+              ? 'Invalid URL — falling back to address search.'
+              : 'Optional — blank searches Reception venue address.';
+        }
+        if (wedHint) {
+          const valid = normalizeMapUrl(config.wedding.mapUrl);
+          wedHint.textContent = valid
+            ? 'Custom Wedding pin linked.'
+            : (config.wedding.mapUrl || '').trim()
+              ? 'Invalid URL — falling back to address search.'
+              : 'Optional — blank searches Wedding venue address.';
+        }
+        updatePublicUrlHint();
+      }
+
+      function applyMainTextDOM() {
+        const names = coupleDisplayName();
+        document.title = `${names} — Wedding Celebration`;
+        $('heroCoupleNames').textContent = names;
+        $('letterCoupleNames').textContent = names;
+        $('footerCoupleNames').textContent = names;
+        $('heroTagline').textContent = (config.tagline || '').trim() || DEFAULT_CONFIG.tagline;
+
+        const wedDateShort = formatShortMonthDay(config.wedding.date);
+        const recDateShort = formatShortMonthDay(config.reception.date);
+        $('heroMetaLine').innerHTML = `Wedding &bull; ${escapeHtml(wedDateShort)} &nbsp;|&nbsp; Reception &bull; ${escapeHtml(recDateShort)}`;
+        $('footerMetaLine').innerHTML = `Wedding &bull; ${escapeHtml(wedDateShort)} &nbsp;|&nbsp; Reception &bull; ${escapeHtml(recDateShort)}`;
+      }
+
+      function syncLetterAndVenueUI() {
+        const isWedding = config.activeLetter === 'wedding';
+        const info = getVenueDetails(config.activeLetter);
+        const cal = buildCalendarUrls(config.activeLetter);
+
+        // Toggle pill states (synced in both Letter & Venue sections)
+        document.querySelectorAll('.letter-switch-btn').forEach((btn) => {
+          const active = btn.dataset.letterBtn === config.activeLetter;
+          btn.setAttribute('aria-selected', String(active));
+          btn.classList.toggle('bg-gold-dark', active);
+          btn.classList.toggle('text-white', active);
+          btn.classList.toggle('shadow-sm', active);
+          btn.classList.toggle('text-charcoal-soft', !active);
+          btn.classList.toggle('hover:text-charcoal', !active);
+        });
+
+        // Invitation Letter fields
+        $('letterPill').textContent = isWedding ? 'Wedding Invitation' : 'Reception Invitation';
+        $('letterHeading').textContent = isWedding ? 'Request the Honor of Your Presence' : 'Cordially Inviting You';
+        $('letterSalutation').textContent = (config.salutation || '').trim() || DEFAULT_CONFIG.salutation;
+        $('letterMessage').textContent = info.message;
+        $('letterDateText').textContent = formatOrdinalFullDate(info.date);
+        $('letterTimeText').textContent = `${formatTime12(info.time)} onwards`;
+        $('letterVenueName').textContent = info.venueName;
+        $('letterVenueAddress').textContent = info.venueAddress;
+        $('letterHosts').textContent = (config.hosts || '').trim() || DEFAULT_CONFIG.hosts;
+        $('letterMapsBtn').href = info.mapsUrl;
+        $('letterGcalBtn').href = cal.gcal;
+
+        // Countdown card sync
+        $('countdownHeading').textContent = isWedding ? 'Until the Wedding' : 'Until the Reception';
+        $('countdownDateLabel').textContent = `${formatOrdinalFullDate(info.date)} \u2022 ${formatTime12(info.time)}`;
+        $('cdGcalBtn').href = cal.gcal;
+
+        // Venue section sync
+        $('venueBadge').textContent = isWedding ? 'Wedding Venue' : 'Reception Venue';
+        $('venueNameDisplay').textContent = info.venueName;
+        $('venueAddressDisplay').textContent = info.venueAddress;
+        $('venueDateTimeDisplay').textContent = `${formatOrdinalFullDate(info.date)} \u2022 ${formatTime12(info.time)}`;
+        $('venueMapsBtn').href = info.mapsUrl;
+
+        const cfgSelect = $('cfgActiveLetter');
+        if (cfgSelect) cfgSelect.value = config.activeLetter;
+
+        updateCountdown();
+        updateMapHints();
+        updateShareModalUI(false);
+      }
+
+      function setActiveLetter(type) {
+        config.activeLetter = type === 'reception' ? 'reception' : 'wedding';
+        saveConfig();
+        syncLetterAndVenueUI();
+      }
+
+      function updateCountdown() {
+        const info = getVenueDetails(config.activeLetter);
+        const target = parseLocalDateTime(info.date, info.time).getTime();
+        const diff = target - Date.now();
+        const grid = $('countdownGrid');
+        const done = $('countdownDone');
+
+        if (diff <= 0) {
+          grid.classList.add('hidden');
+          done.classList.remove('hidden');
+          done.textContent = config.activeLetter === 'wedding' ? 'Subho Bibaho — Happy Wedding Day!' : 'Celebrate the Reception Evening!';
+          return;
+        }
+        grid.classList.remove('hidden');
+        done.classList.add('hidden');
+
+        const days = Math.floor(diff / 86400000);
+        const hours = Math.floor((diff % 86400000) / 3600000);
+        const mins = Math.floor((diff % 3600000) / 60000);
+        const secs = Math.floor((diff % 60000) / 1000);
+
+        $('cdDays').textContent = String(days).padStart(2, '0');
+        $('cdHours').textContent = String(hours).padStart(2, '0');
+        $('cdMinutes').textContent = String(mins).padStart(2, '0');
+        $('cdSeconds').textContent = String(secs).padStart(2, '0');
+      }
+
+      /* ======================================================================
+         6. Story Section Renderer
+         ====================================================================== */
+      function renderStorySection() {
+        $('storyEyebrow').textContent = (config.storyEyebrow || '').trim() || DEFAULT_CONFIG.storyEyebrow;
+        $('storyHeading').textContent = (config.storyHeading || '').trim() || DEFAULT_CONFIG.storyHeading;
+
+        const grid = $('storyGrid');
+        const count = config.story.length;
+        grid.className = count === 1
+          ? 'grid grid-cols-1 max-w-xl mx-auto gap-5'
+          : count === 2
+            ? 'grid grid-cols-1 md:grid-cols-2 max-w-4xl mx-auto gap-5'
+            : 'grid grid-cols-1 md:grid-cols-3 gap-5';
+
+        grid.innerHTML = '';
+        config.story.forEach((item) => {
+          const card = document.createElement('article');
+          card.className = 'rounded-[24px] border border-gold/30 frosted-card editorial-shadow p-6 text-center hover:-translate-y-0.5 transition';
+          card.innerHTML = `
+            <span class="inline-block rounded-full bg-champagne border border-gold/30 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-dark mb-3">
+              ${escapeHtml(item.badge || 'Milestone')}
+            </span>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal">${escapeHtml(item.title || 'Chapter')}</h3>
+            <p class="text-sm leading-relaxed text-charcoal-soft mt-2.5">${escapeHtml(item.text || '')}</p>
+          `;
+          grid.appendChild(card);
+        });
+      }
+
+      /* ======================================================================
+         7. Events / Itinerary Section Renderer
+         ====================================================================== */
+      function resolveEventMapUrl(ev) {
+        if (ev.mapSource === 'none') return '';
+        if (ev.mapSource === 'custom') return normalizeMapUrl(ev.customMapUrl);
+        if (ev.mapSource === 'reception') return getVenueDetails('reception').mapsUrl;
+        return getVenueDetails('wedding').mapsUrl;
+      }
+
+      function renderEventsSection() {
+        $('eventsHeading').textContent = (config.eventsHeading || '').trim() || DEFAULT_CONFIG.eventsHeading;
+        $('eventsSubtitle').textContent = (config.eventsSubtitle || '').trim() || DEFAULT_CONFIG.eventsSubtitle;
+
+        // Unique sorted dates for tabs
+        const dates = Array.from(new Set(config.events.map((e) => e.date).filter(Boolean))).sort();
+        if (activeEventDay !== 'all' && !dates.includes(activeEventDay)) {
+          activeEventDay = 'all';
+        }
+
+        const tabsWrap = $('eventDayTabs');
+        tabsWrap.innerHTML = '';
+        const tabEntries = [{ key: 'all', label: 'All Days' }, ...dates.map((d) => ({ key: d, label: formatTabDate(d) }))];
+
+        tabEntries.forEach((entry) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('role', 'tab');
+          const active = activeEventDay === entry.key;
+          btn.setAttribute('aria-selected', String(active));
+          btn.className = active
+            ? 'rounded-full bg-gold-dark px-4 py-2 text-xs font-semibold text-white shadow-sm transition'
+            : 'rounded-full border border-gold/40 bg-ivory px-4 py-2 text-xs font-semibold text-charcoal-soft hover:bg-champagne transition';
+          btn.textContent = entry.label;
+          btn.addEventListener('click', () => {
+            activeEventDay = entry.key;
+            renderEventsSection();
+          });
+          tabsWrap.appendChild(btn);
+        });
+
+        const visible = activeEventDay === 'all'
+          ? config.events
+          : config.events.filter((e) => e.date === activeEventDay);
+
+        const list = $('eventsAccordion');
+        list.innerHTML = '';
+
+        visible.forEach((ev, idx) => {
+          const isOpen = expandedEventId === ev.id || (expandedEventId === null && idx === 0);
+          const mapUrl = resolveEventMapUrl(ev);
+          const mapLabel = ev.mapSource === 'reception' ? 'Reception Map' : ev.mapSource === 'wedding' ? 'Wedding Map' : 'Directions';
+          const card = document.createElement('div');
+          card.className = 'rounded-[22px] border border-gold/30 frosted-card overflow-hidden transition';
+
+          card.innerHTML = `
+            <button
+              type="button"
+              class="event-toggle w-full px-5 sm:px-6 py-4 flex items-center justify-between gap-4 text-left hover:bg-champagne/40 transition"
+              aria-expanded="${isOpen}"
+            >
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-gold-dark">
+                  ${escapeHtml(formatTabDate(ev.date))} &bull; ${escapeHtml(ev.time || '')}
+                </p>
+                <h3 class="font-serif text-xl sm:text-2xl font-semibold text-charcoal mt-0.5">${escapeHtml(ev.title || 'Ceremony')}</h3>
+              </div>
+              <span class="event-chevron w-8 h-8 rounded-full bg-champagne border border-gold/30 flex items-center justify-center text-gold-dark shrink-0 transition-transform ${isOpen ? 'rotate-180' : ''}" aria-hidden="true">
+                &#9662;
+              </span>
+            </button>
+            <div class="event-body ${isOpen ? '' : 'hidden'} px-5 sm:px-6 pb-5 pt-1 border-t border-gold/20 space-y-3">
+              <p class="text-sm text-charcoal-soft leading-relaxed">${escapeHtml(ev.desc || '')}</p>
+              <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
+                ${ev.hall ? `<span class="rounded-full bg-champagne px-3 py-1 text-charcoal">${escapeHtml(ev.hall)}</span>` : ''}
+                ${mapUrl ? `<a href="${escapeHtml(mapUrl)}" target="_blank" rel="noopener noreferrer" class="rounded-full bg-gold-dark px-3.5 py-1 text-white hover:bg-sage transition">${escapeHtml(mapLabel)} &rarr;</a>` : ''}
+              </div>
+            </div>
+          `;
+
+          card.querySelector('.event-toggle').addEventListener('click', () => {
+            expandedEventId = isOpen ? '__none__' : ev.id;
+            renderEventsSection();
+          });
+
+          list.appendChild(card);
+        });
+      }
+
+      /* ======================================================================
+         8. Gallery Artwork, Grid & Lightbox
+         ====================================================================== */
+      function buildGallerySvg(styleKey) {
+        const map = {
+          alpana: { id: 'alpanaMandala', vb: '0 0 320 320', cls: 'w-44 h-44 opacity-85' },
+          prodip: { id: 'prodipLamp', vb: '0 0 88 88', cls: 'w-28 h-28' },
+          ghat: { id: 'mangalGhat', vb: '0 0 180 210', cls: 'w-28 h-32 opacity-90' },
+          lotus: { id: 'paanPataCrest', vb: '0 0 120 88', cls: 'w-32 h-24 opacity-90' },
+          shankha: { id: 'subhoShankha', vb: '0 0 180 120', cls: 'w-36 h-24 opacity-90' },
+          shiuli: { id: 'shiuliFlower', vb: '0 0 64 64', cls: 'w-24 h-24 opacity-95' }
+        };
+        const spec = map[styleKey] || map.alpana;
+        return `
+          <div class="w-full h-full flex items-center justify-center p-6" style="background: radial-gradient(circle at center, rgb(var(--c-ivory)) 0%, rgb(var(--c-champagne)) 72%, rgb(var(--c-champagne-deep)) 100%);">
+            <svg class="${spec.cls}" viewBox="${spec.vb}" aria-hidden="true">
+              <use href="#${spec.id}" width="${spec.vb.split(' ')[2]}" height="${spec.vb.split(' ')[3]}" />
+            </svg>
+          </div>
+        `;
+      }
+
+      function getGalleryImageSrc(item) {
+        if (item.uploadedData && item.uploadedData.startsWith('data:image/')) return item.uploadedData;
+        return normalizeImageUrl(item.imageUrl);
+      }
+
+      function createMediaElement(item) {
+        const container = document.createElement('div');
+        container.className = 'w-full h-full';
+        const src = getGalleryImageSrc(item);
+        if (src) {
+          const img = document.createElement('img');
+          img.src = src;
+          img.alt = item.title || 'Wedding gallery photo';
+          img.className = 'w-full h-full object-cover';
+          img.onerror = () => {
+            container.innerHTML = buildGallerySvg(item.style);
+          };
+          container.appendChild(img);
+        } else {
+          container.innerHTML = buildGallerySvg(item.style);
+        }
+        return container;
+      }
+
+      function renderGallerySection() {
+        $('galleryHeading').textContent = (config.galleryHeading || '').trim() || DEFAULT_CONFIG.galleryHeading;
+        const grid = $('galleryGrid');
+        grid.innerHTML = '';
+
+        config.gallery.forEach((item, idx) => {
+          const card = document.createElement('button');
+          card.type = 'button';
+          card.className = 'group rounded-[24px] border border-gold/30 frosted-card editorial-shadow overflow-hidden text-left hover:-translate-y-1 transition focus:outline-none focus:ring-2 focus:ring-gold';
+
+          const mediaWrap = document.createElement('div');
+          mediaWrap.className = 'aspect-[4/3] w-full overflow-hidden border-b border-gold/20';
+          mediaWrap.appendChild(createMediaElement(item));
+
+          const textWrap = document.createElement('div');
+          textWrap.className = 'p-4';
+          textWrap.innerHTML = `
+            <h3 class="font-serif text-xl font-semibold text-charcoal group-hover:text-gold-dark transition">${escapeHtml(item.title || 'Moment')}</h3>
+            <p class="text-xs text-charcoal-soft mt-1 line-clamp-2">${escapeHtml(item.caption || '')}</p>
+          `;
+
+          card.appendChild(mediaWrap);
+          card.appendChild(textWrap);
+          card.addEventListener('click', () => openLightbox(idx));
+          grid.appendChild(card);
+        });
+      }
+
+      function updateLightboxView() {
+        if (activeLightboxIdx < 0 || activeLightboxIdx >= config.gallery.length) {
+          closeLightbox();
+          return;
+        }
+        const item = config.gallery[activeLightboxIdx];
+        const stage = $('lbMediaStage');
+        stage.innerHTML = '';
+        stage.appendChild(createMediaElement(item));
+        $('lbTitle').textContent = item.title || 'Moment';
+        $('lbCaption').textContent = item.caption || '';
+
+        const hasCustom = Boolean(getGalleryImageSrc(item));
+        $('lbResetPhotoBtn').classList.toggle('hidden', !hasCustom);
+      }
+
+      function openLightbox(idx) {
+        activeLightboxIdx = idx;
+        updateLightboxView();
+        $('lightboxModal').classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        activeLightboxIdx = -1;
+        $('lightboxModal').classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
+      /* Compress uploaded photos via canvas so they save comfortably in localStorage */
+      function handlePhotoUpload(file, galleryIndex) {
+        if (!file || !file.type.startsWith('image/')) {
+          showToast('Please select a valid image file.');
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = () => {
+          const img = new Image();
+          img.onload = () => {
+            const maxDim = 920;
+            let w = img.width;
+            let h = img.height;
+            if (w > maxDim || h > maxDim) {
+              const scale = maxDim / Math.max(w, h);
+              w = Math.round(w * scale);
+              h = Math.round(h * scale);
+            }
+            const canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            canvas.getContext('2d').drawImage(img, 0, 0, w, h);
+            const dataUrl = canvas.toDataURL('image/jpeg', 0.78);
+            if (config.gallery[galleryIndex]) {
+              config.gallery[galleryIndex].uploadedData = dataUrl;
+              saveConfig();
+              renderGallerySection();
+              if (activeLightboxIdx === galleryIndex) updateLightboxView();
+              renderGalleryEditorList();
+              showToast('Photo updated in preview!');
+            }
+          };
+          img.onerror = () => showToast('Could not read that image.');
+          img.src = reader.result;
+        };
+        reader.onerror = () => showToast('Unable to load that file.');
+        reader.readAsDataURL(file);
+      }
+
+      /* ======================================================================
+         9. FAQs Section
+         ====================================================================== */
+      function renderFaqs() {
+        const list = $('faqAccordion');
+        list.innerHTML = '';
+        config.faqs.forEach((item, idx) => {
+          const open = idx === 0;
+          const wrap = document.createElement('div');
+          wrap.className = 'rounded-2xl border border-gold/30 frosted-card overflow-hidden';
+          wrap.innerHTML = `
+            <button type="button" class="faq-btn w-full px-5 py-4 flex items-center justify-between gap-3 text-left hover:bg-champagne/40 transition" aria-expanded="${open}">
+              <span class="font-serif text-lg sm:text-xl font-semibold text-charcoal">${escapeHtml(item.q)}</span>
+              <span class="faq-chev text-gold-dark shrink-0 transition-transform ${open ? 'rotate-180' : ''}" aria-hidden="true">&#9662;</span>
+            </button>
+            <div class="faq-body ${open ? '' : 'hidden'} px-5 pb-4 text-sm text-charcoal-soft leading-relaxed border-t border-gold/15 pt-3">
+              ${escapeHtml(item.a)}
+            </div>
+          `;
+          const btn = wrap.querySelector('.faq-btn');
+          const body = wrap.querySelector('.faq-body');
+          const chev = wrap.querySelector('.faq-chev');
+          btn.addEventListener('click', () => {
+            const expanded = btn.getAttribute('aria-expanded') === 'true';
+            btn.setAttribute('aria-expanded', String(!expanded));
+            body.classList.toggle('hidden', expanded);
+            chev.classList.toggle('rotate-180', !expanded);
+          });
+          list.appendChild(wrap);
+        });
+      }
+
+      /* ======================================================================
+         10. Tabbed Customize Drawer Editors (Preserve Typing Focus!)
+         ====================================================================== */
+      function openDrawer() {
+        populateGeneralInputs();
+        renderStoryEditorList();
+        renderEventsEditorList();
+        renderGalleryEditorList();
+        $('drawerBackdrop').classList.remove('hidden');
+        $('customizeDrawer').classList.remove('translate-x-full');
+      }
+
+      function closeDrawer() {
+        $('drawerBackdrop').classList.add('hidden');
+        $('customizeDrawer').classList.add('translate-x-full');
+      }
+
+      function switchDrawerTab(tabKey) {
+        document.querySelectorAll('.drawer-tab-btn').forEach((btn) => {
+          const active = btn.dataset.drawerTab === tabKey;
+          btn.classList.toggle('border-gold-dark', active);
+          btn.classList.toggle('text-gold-dark', active);
+          btn.classList.toggle('bg-ivory', active);
+          btn.classList.toggle('border-transparent', !active);
+          btn.classList.toggle('text-charcoal-soft', !active);
+        });
+        document.querySelectorAll('.drawer-panel').forEach((panel) => {
+          panel.classList.toggle('hidden', panel.id !== `tabPanel-${tabKey}`);
+        });
+      }
+
+      function populateGeneralInputs() {
+        $('cfgBride').value = config.bride;
+        $('cfgGroom').value = config.groom;
+        $('cfgTagline').value = config.tagline;
+        $('cfgActiveLetter').value = config.activeLetter;
+        $('cfgPublicUrl').value = config.publicUrl || '';
+        $('cfgRecDate').value = config.reception.date;
+        $('cfgRecTime').value = config.reception.time;
+        $('cfgRecVenue').value = config.reception.venueName;
+        $('cfgRecAddress').value = config.reception.venueAddress;
+        $('cfgRecMapUrl').value = config.reception.mapUrl;
+        $('cfgRecMessage').value = config.reception.message;
+
+        $('cfgWedDate').value = config.wedding.date;
+        $('cfgWedTime').value = config.wedding.time;
+        $('cfgWedVenue').value = config.wedding.venueName;
+        $('cfgWedAddress').value = config.wedding.venueAddress;
+        $('cfgWedMapUrl').value = config.wedding.mapUrl;
+        $('cfgWedMessage').value = config.wedding.message;
+
+        $('cfgSalutation').value = config.salutation;
+        $('cfgHosts').value = config.hosts;
+
+        $('cfgStoryEyebrow').value = config.storyEyebrow;
+        $('cfgStoryHeading').value = config.storyHeading;
+        $('cfgEventsHeading').value = config.eventsHeading;
+        $('cfgEventsSubtitle').value = config.eventsSubtitle;
+        $('cfgGalleryHeading').value = config.galleryHeading;
+
+        updateMapHints();
+      }
+
+      function bindLiveGeneralInputs() {
+        const bind = (id, setter) => {
+          const el = $(id);
+          if (!el) return;
+          el.addEventListener('input', () => {
+            setter(el.value);
+            saveConfig();
+            applyMainTextDOM();
+            syncLetterAndVenueUI();
+            renderEventsSection();
+          });
+        };
+
+        bind('cfgBride', (v) => { config.bride = v; });
+        bind('cfgGroom', (v) => { config.groom = v; });
+        bind('cfgTagline', (v) => { config.tagline = v; });
+        bind('cfgPublicUrl', (v) => { config.publicUrl = v; });
+        bind('cfgSalutation', (v) => { config.salutation = v; });
+        bind('cfgHosts', (v) => { config.hosts = v; });
+
+        bind('cfgRecDate', (v) => { config.reception.date = v; });
+        bind('cfgRecTime', (v) => { config.reception.time = v; });
+        bind('cfgRecVenue', (v) => { config.reception.venueName = v; });
+        bind('cfgRecAddress', (v) => { config.reception.venueAddress = v; });
+        bind('cfgRecMapUrl', (v) => { config.reception.mapUrl = v; });
+        bind('cfgRecMessage', (v) => { config.reception.message = v; });
+
+        bind('cfgWedDate', (v) => { config.wedding.date = v; });
+        bind('cfgWedTime', (v) => { config.wedding.time = v; });
+        bind('cfgWedVenue', (v) => { config.wedding.venueName = v; });
+        bind('cfgWedAddress', (v) => { config.wedding.venueAddress = v; });
+        bind('cfgWedMapUrl', (v) => { config.wedding.mapUrl = v; });
+        bind('cfgWedMessage', (v) => { config.wedding.message = v; });
+
+        $('cfgActiveLetter').addEventListener('change', (e) => {
+          setActiveLetter(e.target.value);
+        });
+
+        $('customAccentInput').addEventListener('input', (e) => {
+          config.theme = 'custom';
+          config.customAccent = e.target.value;
+          saveConfig();
+          applyTheme();
+        });
+
+        document.querySelectorAll('.bg-style-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            config.bgStyle = btn.dataset.bgOption;
+            saveConfig();
+            applyBgStyle();
+          });
+        });
+
+        $('cfgStoryEyebrow').addEventListener('input', (e) => {
+          config.storyEyebrow = e.target.value;
+          saveConfig();
+          renderStorySection();
+        });
+        $('cfgStoryHeading').addEventListener('input', (e) => {
+          config.storyHeading = e.target.value;
+          saveConfig();
+          renderStorySection();
+        });
+        $('cfgEventsHeading').addEventListener('input', (e) => {
+          config.eventsHeading = e.target.value;
+          saveConfig();
+          renderEventsSection();
+        });
+        $('cfgEventsSubtitle').addEventListener('input', (e) => {
+          config.eventsSubtitle = e.target.value;
+          saveConfig();
+          renderEventsSection();
+        });
+        $('cfgGalleryHeading').addEventListener('input', (e) => {
+          config.galleryHeading = e.target.value;
+          saveConfig();
+          renderGallerySection();
+        });
+      }
+
+      /* Story Editor List */
+      function renderStoryEditorList() {
+        const container = $('storyEditorList');
+        container.innerHTML = '';
+        config.story.forEach((item, idx) => {
+          const box = document.createElement('div');
+          box.className = 'rounded-2xl border border-gold/30 bg-champagne/45 p-3.5 space-y-2.5';
+          box.innerHTML = `
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-gold-dark">Milestone ${idx + 1}</span>
+              <div class="flex items-center gap-1">
+                <button type="button" class="move-up w-7 h-7 rounded-lg border border-gold/35 bg-ivory text-xs font-bold hover:bg-champagne disabled:opacity-40 disabled:cursor-not-allowed" ${idx === 0 ? 'disabled' : ''} aria-label="Move up">&uarr;</button>
+                <button type="button" class="move-dn w-7 h-7 rounded-lg border border-gold/35 bg-ivory text-xs font-bold hover:bg-champagne disabled:opacity-40 disabled:cursor-not-allowed" ${idx === config.story.length - 1 ? 'disabled' : ''} aria-label="Move down">&darr;</button>
+                <button type="button" class="del-item px-2 h-7 rounded-lg border border-rose/50 bg-rose-soft text-[11px] font-semibold text-charcoal hover:opacity-80 disabled:opacity-40 disabled:cursor-not-allowed" ${config.story.length <= 1 ? 'disabled' : ''}>Remove</button>
+              </div>
+            </div>
+            <input type="text" data-f="badge" value="${escapeHtml(item.badge)}" placeholder="Date badge (e.g., Autumn 2022)" class="w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm text-charcoal" />
+            <input type="text" data-f="title" value="${escapeHtml(item.title)}" placeholder="Milestone title" class="w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm text-charcoal" />
+            <textarea rows="2" data-f="text" placeholder="Short story description" class="w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm text-charcoal">${escapeHtml(item.text)}</textarea>
+          `;
+
+          box.querySelectorAll('[data-f]').forEach((input) => {
+            input.addEventListener('input', () => {
+              item[input.dataset.f] = input.value;
+              saveConfig();
+              renderStorySection();
+            });
+          });
+          box.querySelector('.move-up').addEventListener('click', () => {
+            if (idx === 0) return;
+            [config.story[idx - 1], config.story[idx]] = [config.story[idx], config.story[idx - 1]];
+            saveConfig();
+            renderStorySection();
+            renderStoryEditorList();
+          });
+          box.querySelector('.move-dn').addEventListener('click', () => {
+            if (idx === config.story.length - 1) return;
+            [config.story[idx + 1], config.story[idx]] = [config.story[idx], config.story[idx + 1]];
+            saveConfig();
+            renderStorySection();
+            renderStoryEditorList();
+          });
+          box.querySelector('.del-item').addEventListener('click', () => {
+            if (config.story.length <= 1) return;
+            config.story.splice(idx, 1);
+            saveConfig();
+            renderStorySection();
+            renderStoryEditorList();
+          });
+
+          container.appendChild(box);
+        });
+      }
+
+      /* Events Editor List */
+      function renderEventsEditorList() {
+        const container = $('eventsEditorList');
+        container.innerHTML = '';
+        config.events.forEach((ev, idx) => {
+          const box = document.createElement('div');
+          box.className = 'rounded-2xl border border-gold/30 bg-champagne/45 p-3.5 space-y-2.5';
+          box.innerHTML = `
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-gold-dark">Event ${idx + 1}</span>
+              <div class="flex items-center gap-1">
+                <button type="button" class="move-up w-7 h-7 rounded-lg border border-gold/35 bg-ivory text-xs font-bold hover:bg-champagne disabled:opacity-40 disabled:cursor-not-allowed" ${idx === 0 ? 'disabled' : ''} aria-label="Move up">&uarr;</button>
+                <button type="button" class="move-dn w-7 h-7 rounded-lg border border-gold/35 bg-ivory text-xs font-bold hover:bg-champagne disabled:opacity-40 disabled:cursor-not-allowed" ${idx === config.events.length - 1 ? 'disabled' : ''} aria-label="Move down">&darr;</button>
+                <button type="button" class="del-item px-2 h-7 rounded-lg border border-rose/50 bg-rose-soft text-[11px] font-semibold text-charcoal hover:opacity-80 disabled:opacity-40 disabled:cursor-not-allowed" ${config.events.length <= 1 ? 'disabled' : ''}>Remove</button>
+              </div>
+            </div>
+            <input type="text" data-f="title" value="${escapeHtml(ev.title)}" placeholder="Event title" class="w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm text-charcoal" />
+            <div class="grid grid-cols-2 gap-2">
+              <input type="date" data-f="date" value="${escapeHtml(ev.date)}" class="w-full rounded-xl border border-gold/35 bg-white px-2.5 py-1.5 text-sm text-charcoal" />
+              <input type="text" data-f="time" value="${escapeHtml(ev.time)}" placeholder="e.g., 6:30 PM" class="w-full rounded-xl border border-gold/35 bg-white px-2.5 py-1.5 text-sm text-charcoal" />
+            </div>
+            <input type="text" data-f="hall" value="${escapeHtml(ev.hall)}" placeholder="Hall / spot" class="w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm text-charcoal" />
+            <textarea rows="2" data-f="desc" placeholder="Event description" class="w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm text-charcoal">${escapeHtml(ev.desc)}</textarea>
+            <select data-f="mapSource" class="w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm text-charcoal">
+              <option value="wedding" ${ev.mapSource === 'wedding' ? 'selected' : ''}>Directions: Wedding Venue</option>
+              <option value="reception" ${ev.mapSource === 'reception' ? 'selected' : ''}>Directions: Reception Venue</option>
+              <option value="custom" ${ev.mapSource === 'custom' ? 'selected' : ''}>Directions: Custom Map Link</option>
+              <option value="none" ${ev.mapSource === 'none' ? 'selected' : ''}>Directions: Hidden</option>
+            </select>
+            <input type="text" data-f="customMapUrl" value="${escapeHtml(ev.customMapUrl || '')}" placeholder="Custom Google Maps link" class="custom-map-field ${ev.mapSource === 'custom' ? '' : 'hidden'} w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm text-charcoal" />
+          `;
+
+          box.querySelectorAll('[data-f]').forEach((input) => {
+            const eventName = input.tagName === 'SELECT' ? 'change' : 'input';
+            input.addEventListener(eventName, () => {
+              ev[input.dataset.f] = input.value;
+              if (input.dataset.f === 'mapSource') {
+                box.querySelector('.custom-map-field').classList.toggle('hidden', input.value !== 'custom');
+              }
+              saveConfig();
+              renderEventsSection();
+            });
+          });
+          box.querySelector('.move-up').addEventListener('click', () => {
+            if (idx === 0) return;
+            [config.events[idx - 1], config.events[idx]] = [config.events[idx], config.events[idx - 1]];
+            saveConfig();
+            renderEventsSection();
+            renderEventsEditorList();
+          });
+          box.querySelector('.move-dn').addEventListener('click', () => {
+            if (idx === config.events.length - 1) return;
+            [config.events[idx + 1], config.events[idx]] = [config.events[idx], config.events[idx + 1]];
+            saveConfig();
+            renderEventsSection();
+            renderEventsEditorList();
+          });
+          box.querySelector('.del-item').addEventListener('click', () => {
+            if (config.events.length <= 1) return;
+            config.events.splice(idx, 1);
+            saveConfig();
+            renderEventsSection();
+            renderEventsEditorList();
+          });
+
+          container.appendChild(box);
+        });
+      }
+
+      /* Gallery Editor List */
+      function renderGalleryEditorList() {
+        const container = $('galleryEditorList');
+        container.innerHTML = '';
+        config.gallery.forEach((item, idx) => {
+          const box = document.createElement('div');
+          box.className = 'rounded-2xl border border-gold/30 bg-champagne/45 p-3.5 space-y-2.5';
+          const hasUpload = Boolean(item.uploadedData);
+          box.innerHTML = `
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-gold-dark">Frame ${idx + 1}</span>
+              <div class="flex items-center gap-1">
+                <button type="button" class="move-up w-7 h-7 rounded-lg border border-gold/35 bg-ivory text-xs font-bold hover:bg-champagne disabled:opacity-40 disabled:cursor-not-allowed" ${idx === 0 ? 'disabled' : ''} aria-label="Move up">&uarr;</button>
+                <button type="button" class="move-dn w-7 h-7 rounded-lg border border-gold/35 bg-ivory text-xs font-bold hover:bg-champagne disabled:opacity-40 disabled:cursor-not-allowed" ${idx === config.gallery.length - 1 ? 'disabled' : ''} aria-label="Move down">&darr;</button>
+                <button type="button" class="del-item px-2 h-7 rounded-lg border border-rose/50 bg-rose-soft text-[11px] font-semibold text-charcoal hover:opacity-80 disabled:opacity-40 disabled:cursor-not-allowed" ${config.gallery.length <= 1 ? 'disabled' : ''}>Remove</button>
+              </div>
+            </div>
+            <input type="text" data-f="title" value="${escapeHtml(item.title)}" placeholder="Title" class="w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm text-charcoal" />
+            <input type="text" data-f="caption" value="${escapeHtml(item.caption)}" placeholder="Caption" class="w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm text-charcoal" />
+            <select data-f="style" class="w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm text-charcoal">
+              ${GALLERY_STYLES.map((s) => `<option value="${s.key}" ${item.style === s.key ? 'selected' : ''}>Illustration: ${escapeHtml(s.label)}</option>`).join('')}
+            </select>
+            <input type="url" data-f="imageUrl" value="${escapeHtml(item.imageUrl || '')}" placeholder="Optional direct image URL (https://...)" class="w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm text-charcoal" />
+            ${hasUpload ? `<p class="text-[11px] text-sage font-medium">Uploaded device photo overrides the URL above.</p>` : ''}
+            <div class="flex flex-wrap items-center gap-2">
+              <label class="cursor-pointer inline-flex items-center rounded-full bg-gold-dark px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-sage transition">
+                <span>Upload Photo</span>
+                <input type="file" accept="image/*" class="sr-only file-upload-input" />
+              </label>
+              ${(hasUpload || item.imageUrl) ? `<button type="button" class="clear-photo rounded-full border border-gold/45 bg-ivory px-3 py-1.5 text-xs font-semibold text-charcoal hover:bg-champagne">Reset to Art</button>` : ''}
+            </div>
+          `;
+
+          box.querySelectorAll('[data-f]').forEach((input) => {
+            const eventName = input.tagName === 'SELECT' ? 'change' : 'input';
+            input.addEventListener(eventName, () => {
+              item[input.dataset.f] = input.value;
+              saveConfig();
+              renderGallerySection();
+              if (activeLightboxIdx === idx) updateLightboxView();
+            });
+          });
+          box.querySelector('.file-upload-input').addEventListener('change', (e) => {
+            const file = e.target.files && e.target.files[0];
+            if (file) handlePhotoUpload(file, idx);
+            e.target.value = '';
+          });
+          const clearBtn = box.querySelector('.clear-photo');
+          if (clearBtn) {
+            clearBtn.addEventListener('click', () => {
+              item.uploadedData = '';
+              item.imageUrl = '';
+              saveConfig();
+              renderGallerySection();
+              renderGalleryEditorList();
+              if (activeLightboxIdx === idx) updateLightboxView();
+            });
+          }
+          box.querySelector('.move-up').addEventListener('click', () => {
+            if (idx === 0) return;
+            [config.gallery[idx - 1], config.gallery[idx]] = [config.gallery[idx], config.gallery[idx - 1]];
+            saveConfig();
+            renderGallerySection();
+            renderGalleryEditorList();
+          });
+          box.querySelector('.move-dn').addEventListener('click', () => {
+            if (idx === config.gallery.length - 1) return;
+            [config.gallery[idx + 1], config.gallery[idx]] = [config.gallery[idx], config.gallery[idx + 1]];
+            saveConfig();
+            renderGallerySection();
+            renderGalleryEditorList();
+          });
+          box.querySelector('.del-item').addEventListener('click', () => {
+            if (config.gallery.length <= 1) return;
+            config.gallery.splice(idx, 1);
+            if (activeLightboxIdx === idx) closeLightbox();
+            else if (activeLightboxIdx > idx) activeLightboxIdx -= 1;
+            saveConfig();
+            renderGallerySection();
+            renderGalleryEditorList();
+          });
+
+          container.appendChild(box);
+        });
+      }
+
+      /* ======================================================================
+         11. Scroll Reveal (Progressive Enhancement + Safety Fallback)
+         ====================================================================== */
+      function initScrollReveal() {
+        const els = Array.from(document.querySelectorAll('.reveal'));
+        if (!els.length) return;
+
+        const revealInView = () => {
+          const vh = window.innerHeight || document.documentElement.clientHeight;
+          els.forEach((el) => {
+            if (el.getBoundingClientRect().top < vh * 1.05) {
+              el.classList.add('is-visible');
+            }
+          });
+        };
+
+        if ('IntersectionObserver' in window) {
+          document.documentElement.classList.add('reveal-ready');
+          const io = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-visible');
+                  io.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.04, rootMargin: '0px 0px -20px 0px' }
+          );
+          els.forEach((el) => io.observe(el));
+          revealInView();
+          window.addEventListener('scroll', revealInView, { passive: true });
+          // Hard fallback so no section can ever remain stuck hidden
+          setTimeout(() => els.forEach((el) => el.classList.add('is-visible')), 1400);
+        } else {
+          els.forEach((el) => el.classList.add('is-visible'));
+        }
+      }
+
+      /* ======================================================================
+         12. Event Listeners & Boot
+         ====================================================================== */
+      function init() {
+        renderThemePresets();
+        applyTheme();
+        applyBgStyle();
+        applyMainTextDOM();
+        syncLetterAndVenueUI();
+        renderStorySection();
+        renderEventsSection();
+        renderGallerySection();
+        renderFaqs();
+        bindLiveGeneralInputs();
+        switchDrawerTab('general');
+        initBengaliPetals();
+        initScrollReveal();
+        setInterval(updateCountdown, 1000);
+
+        // Mobile navigation drawer toggle
+        const mobileMenuBtn = $('mobileMenuBtn');
+        const mobileNavDrawer = $('mobileNavDrawer');
+        const closeMobileNav = () => {
+          mobileNavDrawer.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        };
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileNavDrawer.classList.contains('hidden');
+          mobileNavDrawer.classList.toggle('hidden', !isHidden);
+          mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', closeMobileNav);
+        });
+
+        // Share button opens the smart Share Modal (avoids 404 preview links)
+        $('shareBtn').addEventListener('click', openShareModal);
+        $('shareCloseBtn').addEventListener('click', closeShareModal);
+        $('shareModal').addEventListener('click', (e) => {
+          if (e.target === $('shareModal')) closeShareModal();
+        });
+        $('sharePublicUrlInput').addEventListener('input', (e) => {
+          config.publicUrl = e.target.value;
+          const cfgUrl = $('cfgPublicUrl');
+          if (cfgUrl) cfgUrl.value = config.publicUrl;
+          saveConfig();
+          updateShareModalUI(true);
+        });
+        $('shareCopyMsgBtn').addEventListener('click', () => {
+          copyText(buildShareMessage(true), 'Invite message copied!');
+        });
+        $('shareCopyLinkBtn').addEventListener('click', () => {
+          const status = getShareStatus();
+          if (!status.hasPublicUrl) {
+            showToast('Add a public hosted link first, or copy the invite message instead.');
+            return;
+          }
+          copyText(status.url, 'Public website link copied!');
+        });
+        $('shareNativeBtn').addEventListener('click', () => {
+          const status = getShareStatus();
+          const msg = buildShareMessage(false);
+          if (navigator.share) {
+            const payload = { title: document.title, text: msg };
+            if (status.hasPublicUrl && status.url) payload.url = status.url;
+            navigator.share(payload).catch((err) => {
+              if (!err || err.name !== 'AbortError') copyText(buildShareMessage(true), 'Invite message copied!');
+            });
+          } else {
+            copyText(buildShareMessage(true), 'Invite message copied!');
+          }
+        });
+        $('downloadSiteBtn').addEventListener('click', downloadBakedHtml);
+
+        // Reception / Wedding Invitation Switchers
+        document.querySelectorAll('.letter-switch-btn').forEach((btn) => {
+          btn.addEventListener('click', () => setActiveLetter(btn.dataset.letterBtn));
+        });
+
+        // .ics downloads
+        $('cdIcsBtn').addEventListener('click', () => triggerIcsDownload(config.activeLetter));
+        $('letterIcsBtn').addEventListener('click', () => triggerIcsDownload(config.activeLetter));
+
+        // Lightbox controls
+        $('lbCloseBtn').addEventListener('click', closeLightbox);
+        $('lightboxModal').addEventListener('click', (e) => {
+          if (e.target === $('lightboxModal')) closeLightbox();
+        });
+        $('lbPrevBtn').addEventListener('click', () => {
+          activeLightboxIdx = (activeLightboxIdx - 1 + config.gallery.length) % config.gallery.length;
+          updateLightboxView();
+        });
+        $('lbNextBtn').addEventListener('click', () => {
+          activeLightboxIdx = (activeLightboxIdx + 1) % config.gallery.length;
+          updateLightboxView();
+        });
+        $('lbFileInput').addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (file && activeLightboxIdx >= 0) handlePhotoUpload(file, activeLightboxIdx);
+          e.target.value = '';
+        });
+        $('lbResetPhotoBtn').addEventListener('click', () => {
+          if (activeLightboxIdx < 0) return;
+          config.gallery[activeLightboxIdx].uploadedData = '';
+          config.gallery[activeLightboxIdx].imageUrl = '';
+          saveConfig();
+          renderGallerySection();
+          renderGalleryEditorList();
+          updateLightboxView();
+          showToast('Reset to Bengali illustration.');
+        });
+
+        // Customize drawer controls
+        $('openCustomizeBtn').addEventListener('click', openDrawer);
+        $('closeCustomizeBtn').addEventListener('click', closeDrawer);
+        $('doneCustomizeBtn').addEventListener('click', closeDrawer);
+        $('drawerBackdrop').addEventListener('click', closeDrawer);
+
+        document.querySelectorAll('.drawer-tab-btn').forEach((btn) => {
+          btn.addEventListener('click', () => switchDrawerTab(btn.dataset.drawerTab));
+        });
+
+        // Add Story / Event / Gallery buttons
+        $('addStoryBtn').addEventListener('click', () => {
+          config.story.push({ id: uid('s'), badge: 'New Chapter', title: 'Memorable Moment', text: 'Describe this special milestone.' });
+          saveConfig();
+          renderStorySection();
+          renderStoryEditorList();
+        });
+        $('addEventBtn').addEventListener('click', () => {
+          config.events.push({
+            id: uid('e'),
+            title: 'New Celebration',
+            date: config.wedding.date,
+            time: '5:00 PM',
+            hall: 'Main Hall',
+            desc: 'Share timing and details for guests.',
+            mapSource: 'wedding',
+            customMapUrl: ''
+          });
+          saveConfig();
+          renderEventsSection();
+          renderEventsEditorList();
+        });
+        $('syncEventDatesBtn').addEventListener('click', () => {
+          config.events.forEach((ev) => {
+            ev.date = ev.mapSource === 'reception' ? config.reception.date : config.wedding.date;
+          });
+          saveConfig();
+          renderEventsSection();
+          renderEventsEditorList();
+          showToast('Event dates synced!');
+        });
+        $('addGalleryBtn').addEventListener('click', () => {
+          config.gallery.push({
+            id: uid('g'),
+            title: 'New Memory',
+            caption: 'Add a caption or upload a photo.',
+            style: GALLERY_STYLES[config.gallery.length % GALLERY_STYLES.length].key,
+            imageUrl: '',
+            uploadedData: ''
+          });
+          saveConfig();
+          renderGallerySection();
+          renderGalleryEditorList();
+        });
+
+        // Inline two-tap Reset Sample (zero confirm() dialogs)
+        const resetBtn = $('resetAllBtn');
+        resetBtn.addEventListener('click', () => {
+          if (resetBtn.dataset.armed !== 'true') {
+            resetBtn.dataset.armed = 'true';
+            resetBtn.textContent = 'Tap again to reset';
+            clearTimeout(resetArmTimer);
+            resetArmTimer = setTimeout(() => {
+              resetBtn.dataset.armed = 'false';
+              resetBtn.textContent = 'Reset Sample';
+            }, 3500);
+            return;
+          }
+          clearTimeout(resetArmTimer);
+          resetBtn.dataset.armed = 'false';
+          resetBtn.textContent = 'Reset Sample';
+          config = getBaseConfig();
+          activeEventDay = 'all';
+          expandedEventId = null;
+          if (activeLightboxIdx >= 0) closeLightbox();
+          saveConfig();
+          applyTheme();
+          applyBgStyle();
+          applyMainTextDOM();
+          syncLetterAndVenueUI();
+          renderStorySection();
+          renderEventsSection();
+          renderGallerySection();
+          populateGeneralInputs();
+          renderStoryEditorList();
+          renderEventsEditorList();
+          renderGalleryEditorList();
+          showToast('Reset to Aparna & Suman defaults.');
+        });
+
+        // Global keyboard navigation (Escape / Lightbox arrows)
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            if (!$('shareModal').classList.contains('hidden')) closeShareModal();
+            else if (!$('lightboxModal').classList.contains('hidden')) closeLightbox();
+            else if (!$('customizeDrawer').classList.contains('translate-x-full')) closeDrawer();
+            else if (!mobileNavDrawer.classList.contains('hidden')) closeMobileNav();
+          } else if (!$('lightboxModal').classList.contains('hidden')) {
+            if (e.key === 'ArrowLeft') $('lbPrevBtn').click();
+            if (e.key === 'ArrowRight') $('lbNextBtn').click();
+          }
+        });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
