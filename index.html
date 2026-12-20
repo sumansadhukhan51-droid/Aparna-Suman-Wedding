@@ -1,5 +1,8 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth" style="color-scheme: light; --c-ivory: 253 249 245; --c-champagne: 248 238 232; --c-champagne-deep: 238 220 210; --c-gold: 196 150 74; --c-gold-light: 224 188 124; --c-gold-dark: 161 38 50; --c-accent: 120 26 36; --c-rose: 205 110 92; --c-charcoal: 52 28 28; --c-charcoal-soft: 98 66 64; --c-charcoal-muted: 136 102 98;"><head><script>(function(){
+/* Preview-frame helper only. On the real site (not inside an iframe) it must do nothing,
+   otherwise it cancels every Google Maps / Calendar / WhatsApp link click. */
+if(window.self===window.top){return;}
 function slug(s){
   try{return s.trim().toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu,'').replace(/\s+/g,'-');}
   catch(e){return s.trim().toLowerCase().replace(/[^a-z0-9\s_-]/g,'').replace(/\s+/g,'-');}
@@ -99,7 +102,12 @@ document.addEventListener('click',function(event){
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Aparna &amp; Suman — Wedding Celebration</title>
-
+  <meta name="description" content="Aparna &amp; Suman joyfully invite you to celebrate their wedding &amp; reception.">
+  <meta name="theme-color" content="#A12632">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aparna &amp; Suman — Wedding Celebration">
+  <meta property="og:description" content="Aparna &amp; Suman joyfully invite you to celebrate their wedding &amp; reception.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%AA%94%3C/text%3E%3C/svg%3E">
   <!-- Permanent Baked Configuration (Updated automatically when exporting index.html) -->
   <script id="baked-wedding-config" type="application/json">{
   "version": 4,
@@ -208,12 +216,10 @@ document.addEventListener('click',function(event){
     }
   ]
 }</script>
-
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Noto+Serif+Bengali:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -243,7 +249,6 @@ document.addEventListener('click',function(event){
       }
     };
   </script>
-
   <!-- Core Application Styles (Preserved during export via data-app-style="true") -->
   <style data-app-style="true">
     :root {
@@ -260,14 +265,12 @@ document.addEventListener('click',function(event){
       --c-charcoal-soft: 86 70 104;
       --c-charcoal-muted: 124 108 142;
     }
-
     html {
       background-color: rgb(var(--c-ivory));
       color: rgb(var(--c-charcoal));
       overflow-x: clip;
       -webkit-tap-highlight-color: transparent;
     }
-
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: rgb(var(--c-ivory));
@@ -276,25 +279,21 @@ document.addEventListener('click',function(event){
       overflow-x: clip;
       margin: 0;
     }
-
     .couple-script {
       font-family: 'Alex Brush', cursive;
       font-weight: 400;
       line-height: 1.08;
     }
-
     .frosted-card {
       background-color: rgb(var(--c-ivory) / 0.9);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
     }
-
     .editorial-shadow {
       box-shadow:
         0 16px 40px -20px rgb(var(--c-charcoal) / 0.16),
         0 4px 14px -4px rgb(var(--c-gold-dark) / 0.12);
     }
-
     /* Bengali Background Density Modes */
     body[data-bg-style="classic"] .bg-grand-only {
       display: none !important;
@@ -312,7 +311,6 @@ document.addEventListener('click',function(event){
     body[data-bg-style="classic"] .flower-grand-only {
       display: none !important;
     }
-
     /* Moving Geometric Structures */
     @keyframes alpanaSpin {
       from { transform: rotate(0deg); }
@@ -337,7 +335,6 @@ document.addEventListener('click',function(event){
       50% { transform: rotate(180deg) scale(1.05); }
       100% { transform: rotate(360deg) scale(0.96); }
     }
-
     /* Falling Flowers */
     @keyframes flowerFall {
       0% {
@@ -359,7 +356,6 @@ document.addEventListener('click',function(event){
       0%, 100% { transform: translateX(0px) rotate(-12deg) scale(var(--f-scale, 1)); }
       50% { transform: translateX(var(--f-sway, 22px)) rotate(14deg) scale(var(--f-scale, 1)); }
     }
-
     /* Diya Flame & Glow Animations */
     @keyframes diyaFlameFlicker {
       0%, 100% { transform: scaleY(1) scaleX(1) skewX(0deg); opacity: 0.98; }
@@ -376,7 +372,6 @@ document.addEventListener('click',function(event){
       30% { opacity: 0.9; }
       100% { transform: translateY(-22px) scale(0.2); opacity: 0; }
     }
-
     .alpana-spin {
       animation: alpanaSpin 115s linear infinite;
       transform-origin: center;
@@ -436,7 +431,6 @@ document.addEventListener('click',function(event){
     .diya-spark {
       animation: diyaSparkRise 2.6s ease-out infinite;
     }
-
     .drawer-scroll::-webkit-scrollbar {
       width: 6px;
     }
@@ -444,7 +438,6 @@ document.addEventListener('click',function(event){
       background-color: rgb(var(--c-gold) / 0.45);
       border-radius: 999px;
     }
-
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation-duration: 0.01ms !important;
@@ -456,7 +449,6 @@ document.addEventListener('click',function(event){
   </style>
 </head>
 <body data-bg-style="grand" class="antialiased selection:bg-gold/25 selection:text-charcoal">
-
   <!-- =========================================================================
        0. Creative Animated Bengali Geometric Background Layer
        ========================================================================= -->
@@ -467,7 +459,6 @@ document.addEventListener('click',function(event){
         radial-gradient(circle at 88% 18%, rgb(var(--c-rose) / 0.16) 0%, transparent 42%),
         radial-gradient(circle at 20% 84%, rgb(var(--c-accent) / 0.13) 0%, transparent 45%),
         radial-gradient(circle at 85% 88%, rgb(var(--c-gold-dark) / 0.13) 0%, transparent 46%);"></div>
-
     <!-- Rich Multi-Layer Jamdani Sacred Geometric Lattice + Reusable Symbols -->
     <svg class="jamdani-pattern block w-full h-full opacity-95" xmlns="http://www.w3.org/2000/svg">
       <defs>
@@ -515,29 +506,24 @@ document.addEventListener('click',function(event){
             <circle r="2" style="fill: rgb(var(--c-gold-dark));" fill-opacity="0.4"></circle>
           </g>
         </pattern>
-
         <!-- Intricate Multi-Tiered Sacred Blooming Lotus (Padma) -->
         <symbol id="detailedPadmaLotus" viewBox="0 0 280 230">
           <g fill="none" stroke-linecap="round" stroke-linejoin="round">
             <!-- Ornate Dotted Alpana Halo Behind Bloom -->
             <circle cx="140" cy="116" r="96" style="stroke: rgb(var(--c-gold));" stroke-width="0.9" stroke-dasharray="2 6" stroke-opacity="0.55"></circle>
             <circle cx="140" cy="116" r="82" style="stroke: rgb(var(--c-gold-dark));" stroke-width="0.7" stroke-opacity="0.35"></circle>
-
             <!-- Rippling Water Rings Beneath -->
             <ellipse cx="140" cy="186" rx="108" ry="15" style="stroke: rgb(var(--c-gold));" stroke-width="1" stroke-dasharray="8 6" stroke-opacity="0.48"></ellipse>
             <ellipse cx="140" cy="186" rx="76" ry="9" style="stroke: rgb(var(--c-gold-dark));" stroke-width="0.9" stroke-opacity="0.4"></ellipse>
-
             <!-- Left & Right Detailed Veined Padma Leaves -->
             <g style="fill: rgb(var(--c-accent)); stroke: rgb(var(--c-accent));" fill-opacity="0.16" stroke-width="1.2" stroke-opacity="0.65">
               <path d="M126 174 C82 184 30 174 20 144 C48 134 94 144 126 174 Z"></path>
               <path d="M122 172 C88 164 56 156 26 146" fill="none" stroke-width="0.9"></path>
               <path d="M88 165 C76 156 68 148 60 142 M66 159 C56 164 46 167 36 164" fill="none" stroke-width="0.7" stroke-opacity="0.55"></path>
-
               <path d="M154 174 C198 184 250 174 260 144 C232 134 186 144 154 174 Z"></path>
               <path d="M158 172 C192 164 224 156 254 146" fill="none" stroke-width="0.9"></path>
               <path d="M192 165 C204 156 212 148 220 142 M214 159 C224 164 234 167 244 164" fill="none" stroke-width="0.7" stroke-opacity="0.55"></path>
             </g>
-
             <!-- Tier 1: Wide Spreading Outer Lotus Petals (Back Layer) -->
             <g style="fill: rgb(var(--c-gold)); stroke: rgb(var(--c-gold-dark));" fill-opacity="0.16" stroke-width="1.25">
               <!-- Far Left & Far Right Petals -->
@@ -550,7 +536,6 @@ document.addEventListener('click',function(event){
               <path d="M126 164 C92 150 62 132 38 114 M154 164 C188 150 218 132 242 114" fill="none" stroke-width="0.8" stroke-opacity="0.55"></path>
               <path d="M130 160 C102 130 80 102 62 76 M150 160 C178 130 200 102 218 76" fill="none" stroke-width="0.8" stroke-opacity="0.55"></path>
             </g>
-
             <!-- Tier 2: Sculpted Middle Blooming Petals (Rich Rose-Tinted Layer) -->
             <g style="fill: rgb(var(--c-rose)); stroke: rgb(var(--c-gold-dark));" fill-opacity="0.24" stroke-width="1.35">
               <!-- Left & Right Lower Arching Petals -->
@@ -563,7 +548,6 @@ document.addEventListener('click',function(event){
               <path d="M132 158 C108 128 98 92 100 54 M148 158 C172 128 182 92 180 54" fill="none" stroke-width="0.85" stroke-opacity="0.6"></path>
               <path d="M130 162 C102 148 80 128 66 104 M150 162 C178 148 200 128 214 104" fill="none" stroke-width="0.8" stroke-opacity="0.55"></path>
             </g>
-
             <!-- Tier 3: Center Sovereign Petal & Inner Cupped Crown -->
             <g style="stroke: rgb(var(--c-gold-dark));" stroke-width="1.45">
               <!-- Center Tall Sacred Petal -->
@@ -576,7 +560,6 @@ document.addEventListener('click',function(event){
               <path d="M138 170 C112 154 100 124 110 92 C128 108 138 138 138 170 Z" style="fill: rgb(var(--c-ivory));" fill-opacity="0.72" stroke-width="1.25"></path>
               <path d="M142 170 C168 154 180 124 170 92 C152 108 142 138 142 170 Z" style="fill: rgb(var(--c-ivory));" fill-opacity="0.72" stroke-width="1.25"></path>
             </g>
-
             <!-- Radiant Golden Stamen & Seed Pod Crown (Karnika) -->
             <g style="stroke: rgb(var(--c-gold-dark)); fill: rgb(var(--c-gold-dark));">
               <path d="M122 162 Q140 150 158 162 Q140 176 122 162 Z" style="fill: rgb(var(--c-gold));" fill-opacity="0.45" stroke-width="1.2"></path>
@@ -591,7 +574,6 @@ document.addEventListener('click',function(event){
               <circle cx="140" cy="164" r="1.8" stroke="none"></circle>
               <circle cx="146" cy="162" r="1.6" stroke="none"></circle>
             </g>
-
             <!-- Bengali Alpana Pearl Accents Along Tips -->
             <g style="fill: rgb(var(--c-gold-dark));" fill-opacity="0.72">
               <circle cx="140" cy="16" r="2.4"></circle>
@@ -604,7 +586,6 @@ document.addEventListener('click',function(event){
             </g>
           </g>
         </symbol>
-
         <!-- Richly Detailed Rotating Alpana Lotus Mandala -->
         <symbol id="alpanaMandala" viewBox="0 0 320 320">
           <g transform="translate(160 160)" fill="none" style="stroke: rgb(var(--c-gold-dark));">
@@ -654,7 +635,6 @@ document.addEventListener('click',function(event){
             </g>
           </g>
         </symbol>
-
         <!-- Sacred Interlocking Octagram Geometric Star -->
         <symbol id="sacredOctagram" viewBox="0 0 260 260">
           <g transform="translate(130 130)" fill="none" style="stroke: rgb(var(--c-gold-dark));">
@@ -670,7 +650,6 @@ document.addEventListener('click',function(event){
             <circle r="5" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle>
           </g>
         </symbol>
-
         <!-- Floating Geometric Diamond Prism Constellation -->
         <symbol id="geoPrismCluster" viewBox="0 0 180 180">
           <g transform="translate(90 90)" fill="none" style="stroke: rgb(var(--c-gold-dark));">
@@ -687,7 +666,6 @@ document.addEventListener('click',function(event){
             <circle cx="0" cy="0" r="4" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle>
           </g>
         </symbol>
-
         <!-- Ornate Multi-Petal Paan Pata & Padma Lotus Crest -->
         <symbol id="paanLotusCrest" viewBox="0 0 120 84">
           <g fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -714,7 +692,6 @@ document.addEventListener('click',function(event){
             <circle cx="60" cy="4" r="1.6" style="fill: rgb(var(--c-gold-dark));"></circle>
           </g>
         </symbol>
-
         <symbol id="prodipMotif" viewBox="0 0 88 88">
           <circle cx="44" cy="36" r="28" fill="#F2B866" fill-opacity="0.15"></circle>
           <circle cx="44" cy="36" r="18" fill="#F7C974" fill-opacity="0.24"></circle>
@@ -726,7 +703,6 @@ document.addEventListener('click',function(event){
       </defs>
       <rect width="100%" height="100%" fill="url(#jamdaniWeave)"></rect>
     </svg>
-
     <!-- Left & Right Ornate Vertical Geometric Mandir-Par Saree Borders -->
     <svg class="bg-classic-up absolute top-0 left-0 h-full w-4 sm:w-8 opacity-45" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
@@ -750,51 +726,40 @@ document.addEventListener('click',function(event){
       </defs>
       <rect width="100%" height="100%" fill="url(#borderStripRight)"></rect>
     </svg>
-
     <!-- Moving Geometric Structures (Alpana Mandalas, Sacred Octagrams & Floating Prisms) -->
     <svg class="bg-classic-up absolute -top-28 -left-28 sm:-top-36 sm:-left-36 w-[280px] h-[280px] sm:w-[430px] sm:h-[430px] opacity-[0.22] alpana-spin" viewBox="0 0 320 320">
       <use href="#alpanaMandala" width="320" height="320"></use>
     </svg>
-
     <svg class="bg-classic-up absolute -top-16 -right-20 sm:-top-24 sm:-right-24 w-[220px] h-[220px] sm:w-[340px] sm:h-[340px] opacity-[0.22] geo-breathe-spin" viewBox="0 0 260 260">
       <use href="#sacredOctagram" width="260" height="260"></use>
     </svg>
-
     <svg class="bg-grand-only absolute top-[34%] -left-10 sm:left-6 w-[140px] h-[140px] sm:w-[200px] sm:h-[200px] opacity-[0.22] geo-float-a" viewBox="0 0 180 180">
       <use href="#geoPrismCluster" width="180" height="180"></use>
     </svg>
-
     <svg class="bg-grand-only absolute top-[54%] -right-10 sm:right-6 w-[150px] h-[150px] sm:w-[215px] sm:h-[215px] opacity-[0.22] geo-float-b" viewBox="0 0 180 180">
       <use href="#geoPrismCluster" width="180" height="180"></use>
     </svg>
-
     <svg class="bg-grand-only absolute -bottom-24 -left-20 sm:-bottom-28 sm:-left-24 w-[230px] h-[230px] sm:w-[320px] sm:h-[320px] opacity-[0.20] alpana-spin" viewBox="0 0 260 260">
       <use href="#sacredOctagram" width="260" height="260"></use>
     </svg>
-
     <svg class="bg-grand-only absolute -bottom-32 -right-32 sm:-bottom-40 sm:-right-40 w-[300px] h-[300px] sm:w-[440px] sm:h-[440px] opacity-[0.22] alpana-spin-reverse" viewBox="0 0 320 320">
       <use href="#alpanaMandala" width="320" height="320"></use>
     </svg>
-
     <!-- Prominent Detailed Blooming Padma Lotuses in Background -->
     <svg class="bg-classic-up absolute top-[14%] -left-14 sm:left-4 w-[180px] sm:w-[250px] h-auto opacity-[0.30] lotus-float-a" viewBox="0 0 280 230">
       <use href="#detailedPadmaLotus" width="280" height="230"></use>
     </svg>
-
     <svg class="bg-classic-up absolute top-[40%] -right-14 sm:right-4 w-[190px] sm:w-[265px] h-auto opacity-[0.30] lotus-float-b" viewBox="0 0 280 230">
       <use href="#detailedPadmaLotus" width="280" height="230"></use>
     </svg>
-
     <svg class="bg-grand-only absolute bottom-[12%] left-[8%] w-[165px] sm:w-[235px] h-auto opacity-[0.25] lotus-float-b" viewBox="0 0 280 230">
       <use href="#detailedPadmaLotus" width="280" height="230"></use>
     </svg>
   </div>
-
   <!-- =========================================================================
        0B. Dropping Flowers Layer (Shiuli Blossoms, Petals & Marigolds)
        ========================================================================= -->
   <div id="fallingFlowersLayer" class="fixed inset-0 z-[5] pointer-events-none select-none overflow-hidden" aria-hidden="true"></div>
-
   <!-- =========================================================================
        0C. 2 Glowing Traditional Diyas (🪔) Placed Symmetrically
        ========================================================================= -->
@@ -822,7 +787,6 @@ document.addEventListener('click',function(event){
       <circle cx="78" cy="87" r="2" fill="#FDE68A"></circle>
     </svg>
   </div>
-
   <div class="fixed bottom-2.5 right-2.5 sm:bottom-5 sm:right-6 z-20 pointer-events-none select-none" aria-hidden="true">
     <svg class="w-16 h-16 sm:w-24 sm:h-24 drop-shadow-md" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
       <circle class="diya-aura" cx="60" cy="48" r="46" fill="#F59E0B" fill-opacity="0.16" style="animation-delay: -1.1s;"></circle>
@@ -847,7 +811,6 @@ document.addEventListener('click',function(event){
       <circle cx="78" cy="87" r="2" fill="#FDE68A"></circle>
     </svg>
   </div>
-
   <!-- =========================================================================
        1. Host Mode Toolbar (STRICTLY HIDDEN in Guest Mode)
        ========================================================================= -->
@@ -866,7 +829,6 @@ document.addEventListener('click',function(event){
           Preview as Guest
         </button>
       </div>
-
       <div class="flex items-center gap-2">
         <button id="openCustomizeBtn" type="button" class="rounded-full bg-ivory text-charcoal px-3.5 py-1.5 text-xs font-bold hover:bg-champagne transition">
           Customize
@@ -879,13 +841,11 @@ document.addEventListener('click',function(event){
         </button>
       </div>
     </div>
-
     <!-- Prominent Unsaved Changes Banner -->
     <div id="unsavedBanner" class="bg-amber-500 text-slate-950 px-4 py-2 text-xs font-semibold text-center border-t border-amber-600/40 hidden">
       Unsaved changes on this device — Export &amp; upload index.html to GitHub so guests see them.
       <button id="bannerExportBtn" type="button" class="ml-2 underline font-bold hover:opacity-80">Export Now</button>
     </div>
-
     <!-- Legacy LocalStorage Recovery Banner -->
     <div id="legacyImportBanner" class="hidden bg-emerald-700 text-white px-4 py-2 text-xs font-medium text-center border-t border-emerald-500/40 flex flex-wrap items-center justify-center gap-2">
       <span>Found saved wedding customizations from an earlier version on this device.</span>
@@ -895,19 +855,16 @@ document.addEventListener('click',function(event){
       <button id="legacyDismissBtn" type="button" class="text-white/80 hover:text-white text-[11px] underline">Dismiss</button>
     </div>
   </div>
-
   <!-- Floating Return Button when Host uses "Preview as Guest" -->
   <button id="exitGuestPreviewBtn" type="button" class="hidden fixed bottom-20 sm:bottom-28 right-4 z-50 rounded-full bg-charcoal text-ivory border border-gold/50 px-4 py-2.5 text-xs font-bold shadow-xl hover:bg-gold-dark transition">
     Exit Guest Preview
   </button>
-
   <!-- =========================================================================
        2. Sticky Navigation Header
        ========================================================================= -->
   <header id="mainHeader" class="sticky top-0 z-30 bg-ivory/90 backdrop-blur-md border-b border-gold/25">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-2">
       <a href="#top" id="headerBengaliBrand" class="font-bengali text-sm font-medium text-gold-dark tracking-wide hover:opacity-80 transition shrink-0">শুভ বিবাহ</a>
-
       <nav class="hidden md:flex items-center gap-6 text-xs font-semibold tracking-wider uppercase text-charcoal-soft" aria-label="Main navigation">
         <a href="#invitation" class="hover:text-gold-dark transition">Invitation</a>
         <a href="#story" class="hover:text-gold-dark transition">Story</a>
@@ -915,7 +872,6 @@ document.addEventListener('click',function(event){
         <a href="#gallery" class="hover:text-gold-dark transition">Gallery</a>
         <a href="#venue" class="hover:text-gold-dark transition">Venue</a>
       </nav>
-
       <button id="mobileMenuBtn" type="button" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-gold/35 bg-ivory text-charcoal hover:bg-champagne transition" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation">
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
           <line x1="4" y1="7" x2="20" y2="7"></line>
@@ -924,7 +880,6 @@ document.addEventListener('click',function(event){
         </svg>
       </button>
     </div>
-
     <nav id="mobileNav" class="hidden md:hidden border-t border-gold/20 bg-ivory/95 px-4 py-3" aria-label="Mobile navigation">
       <div class="grid grid-cols-3 gap-2 text-center text-xs font-semibold uppercase tracking-wider text-charcoal-soft">
         <a href="#invitation" class="mobile-nav-link py-2 rounded-xl hover:bg-champagne">Invitation</a>
@@ -935,7 +890,6 @@ document.addEventListener('click',function(event){
       </div>
     </nav>
   </header>
-
   <main id="top" class="relative z-10">
     <!-- =======================================================================
          3. Hero Section + Live Countdown
@@ -945,30 +899,23 @@ document.addEventListener('click',function(event){
         <div class="flex justify-center mb-3" aria-hidden="true">
           <svg class="w-24 sm:w-28 h-auto" viewBox="0 0 120 84"><use href="#paanLotusCrest" width="120" height="84"></use></svg>
         </div>
-
         <p id="heroBengaliAccent" class="font-bengali text-base sm:text-lg text-gold-dark font-medium mb-1">শুভ বিবাহ</p>
         <p class="text-[11px] sm:text-xs font-semibold tracking-[0.24em] uppercase text-charcoal-muted mb-2">
           Together with their families
         </p>
-
         <h1 id="heroCoupleNames" class="couple-script text-[3.4rem] sm:text-[5rem] md:text-[5.6rem] text-charcoal">Aparna &amp; Suman</h1>
-
         <p id="heroTagline" class="font-serif italic text-xl sm:text-2xl text-charcoal-soft mt-2 max-w-xl mx-auto">Joyfully invite you to celebrate their wedding &amp; reception</p>
-
         <div class="flex items-center justify-center gap-3 my-5 max-w-xs mx-auto" aria-hidden="true">
           <span class="h-px flex-1 bg-gradient-to-r from-transparent to-gold"></span>
           <span class="w-2 h-2 rotate-45 bg-gold"></span>
           <span class="h-px flex-1 bg-gradient-to-l from-transparent to-gold"></span>
         </div>
-
         <p id="heroDateSummary" class="text-sm sm:text-base font-medium text-charcoal-soft tracking-wide">Wedding • 29 Jan 2027  |  Reception • 31 Jan 2027</p>
-
         <!-- Live Countdown Card -->
         <div class="mt-8 rounded-[28px] border border-gold/35 frosted-card editorial-shadow p-5 sm:p-7 max-w-2xl mx-auto">
           <p class="text-[11px] font-semibold tracking-[0.22em] uppercase text-gold-dark">Counting Down</p>
           <h2 id="countdownHeading" class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal mt-1">Until the Wedding</h2>
           <p id="countdownDateLabel" class="text-xs sm:text-sm text-charcoal-muted mt-1">Friday, 29th January 2027 • 6:30 PM</p>
-
           <div id="countdownGrid" class="grid grid-cols-4 gap-2 sm:gap-4 mt-5 max-w-md mx-auto">
             <div class="rounded-2xl bg-champagne/80 border border-gold/25 py-3 px-1">
               <div id="cdDays" class="font-serif text-3xl sm:text-4xl font-bold text-gold-dark leading-none">40</div>
@@ -987,11 +934,9 @@ document.addEventListener('click',function(event){
               <div class="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-charcoal-muted mt-1.5">Secs</div>
             </div>
           </div>
-
           <div id="countdownDone" class="hidden mt-5 rounded-2xl border border-gold/45 bg-champagne/70 py-3.5 px-4 font-serif text-2xl font-semibold text-gold-dark">
             The celebration is here!
           </div>
-
           <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5">
             <a href="#invitation" class="rounded-full bg-gold-dark px-5 py-2.5 text-xs sm:text-sm font-semibold text-white hover:bg-accent transition">
               Read Invitation
@@ -1003,7 +948,6 @@ document.addEventListener('click',function(event){
         </div>
       </div>
     </section>
-
     <!-- =======================================================================
          4. Formal Invitation Letter Section (Wedding First, Reception Second)
          ======================================================================= -->
@@ -1021,27 +965,20 @@ document.addEventListener('click',function(event){
             </button>
           </div>
         </div>
-
         <article class="relative rounded-[28px] border border-gold/50 bg-ivory editorial-shadow p-3 sm:p-4 overflow-hidden">
           <div class="relative rounded-[20px] border border-gold/30 px-5 sm:px-10 py-10 sm:py-12 text-center overflow-hidden">
             <svg class="pointer-events-none select-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 sm:w-80 h-64 sm:h-80 opacity-[0.07]" viewBox="0 0 320 320" aria-hidden="true">
               <use href="#alpanaMandala" width="320" height="320"></use>
             </svg>
-
             <div class="relative z-10">
               <p id="letterBengaliTitle" class="font-bengali text-lg text-gold-dark font-medium mb-1">শুভ বিবাহ</p>
               <span id="letterPill" class="inline-block rounded-full bg-champagne border border-gold/35 px-4 py-1 text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-dark mb-3">Wedding Invitation</span>
-
               <h2 id="letterHeading" class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal">
                 Request the Honor of Your Presence
               </h2>
-
               <p id="letterCoupleNames" class="couple-script text-[2.9rem] sm:text-[4.2rem] text-gold-dark mt-2">Aparna &amp; Suman</p>
-
               <p id="letterSalutation" class="font-serif italic text-lg sm:text-xl text-charcoal-soft mt-5">Dear Family &amp; Friends,</p>
-
               <p id="letterMessage" class="mt-3 text-sm sm:text-base leading-relaxed text-charcoal-soft max-w-xl mx-auto">Together with our families, we joyfully invite you to witness our Subho Bibaho ceremony as we exchange vows and begin a new chapter surrounded by the people we love most.</p>
-
               <div class="my-7 rounded-2xl bg-champagne/65 border border-gold/30 p-5 sm:p-6 max-w-md mx-auto space-y-3">
                 <div>
                   <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-gold-dark">Date &amp; Time</p>
@@ -1055,10 +992,8 @@ document.addEventListener('click',function(event){
                   <p id="letterVenueAddress" class="text-sm text-charcoal-soft">14 Ballygunge Circular Road, Kolkata</p>
                 </div>
               </div>
-
               <p class="text-sm text-charcoal-soft">With warmth and gratitude,</p>
               <p id="letterHosts" class="font-serif text-xl sm:text-2xl font-semibold text-charcoal mt-1">Aparna, Suman &amp; Their Families</p>
-
               <div class="mt-7 flex flex-wrap items-center justify-center gap-2.5">
                 <a id="letterMapsBtn" href="https://www.google.com/maps/search/?api=1&amp;query=Heritage%20Courtyard%20Conservatory%2C%2014%20Ballygunge%20Circular%20Road%2C%20Kolkata" target="_blank" rel="noopener noreferrer" class="rounded-full bg-gold-dark px-5 py-2.5 text-xs sm:text-sm font-semibold text-white hover:bg-accent transition">
                   Open in Google Maps
@@ -1075,7 +1010,6 @@ document.addEventListener('click',function(event){
         </article>
       </div>
     </section>
-
     <!-- =======================================================================
          5. Our Story Timeline
          ======================================================================= -->
@@ -1121,7 +1055,6 @@ document.addEventListener('click',function(event){
           </article></div>
       </div>
     </section>
-
     <!-- =======================================================================
          6. Event Schedule Section
          ======================================================================= -->
@@ -1167,7 +1100,6 @@ document.addEventListener('click',function(event){
           </article></div>
       </div>
     </section>
-
     <!-- =======================================================================
          7. Photo Gallery Section
          ======================================================================= -->
@@ -1204,7 +1136,6 @@ document.addEventListener('click',function(event){
           </button></div>
       </div>
     </section>
-
     <!-- =======================================================================
          8. Venue & Directions Section (No Parking / No Accessibility)
          ======================================================================= -->
@@ -1214,7 +1145,6 @@ document.addEventListener('click',function(event){
           <p class="text-[11px] font-semibold tracking-[0.22em] uppercase text-gold-dark">Where to Join Us</p>
           <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-charcoal mt-1">Venue &amp; Directions</h2>
         </div>
-
         <div id="venueSwitcherWrap" class="flex justify-center mb-7">
           <div class="inline-flex rounded-full bg-ivory border border-gold/35 p-1" role="tablist" aria-label="Venue switcher">
             <button type="button" data-event-tab="wedding" role="tab" class="event-tab-btn rounded-full px-5 py-2 text-xs sm:text-sm font-semibold transition bg-gold-dark text-white shadow-sm" aria-selected="true">
@@ -1225,7 +1155,6 @@ document.addEventListener('click',function(event){
             </button>
           </div>
         </div>
-
         <div class="rounded-[28px] border border-gold/35 frosted-card editorial-shadow overflow-hidden grid md:grid-cols-2">
           <div class="bg-champagne/65 min-h-[210px] flex items-center justify-center p-6 border-b md:border-b-0 md:border-r border-gold/25">
             <svg class="w-full max-w-[270px] h-auto" viewBox="0 0 320 220" fill="none" aria-hidden="true">
@@ -1241,7 +1170,6 @@ document.addEventListener('click',function(event){
               </g>
             </svg>
           </div>
-
           <div class="p-6 sm:p-9 flex flex-col justify-center text-center md:text-left">
             <span id="venueBadge" class="inline-block self-center md:self-start rounded-full bg-champagne border border-gold/35 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-gold-dark mb-3">Wedding Venue</span>
             <h3 id="venueNameDisplay" class="font-serif text-3xl font-semibold text-charcoal">Heritage Courtyard Conservatory</h3>
@@ -1260,7 +1188,6 @@ document.addEventListener('click',function(event){
       </div>
     </section>
   </main>
-
   <!-- =========================================================================
        9. Footer (Discreet 5-Tap Host Unlock Trigger on Crest)
        ========================================================================= -->
@@ -1274,7 +1201,6 @@ document.addEventListener('click',function(event){
       <p class="font-bengali text-xs text-gold-dark/85 mt-3">শুভ বিবাহ • With love &amp; gratitude</p>
     </div>
   </footer>
-
   <!-- =========================================================================
        Lightbox Modal
        ========================================================================= -->
@@ -1296,7 +1222,6 @@ document.addEventListener('click',function(event){
       </div>
     </div>
   </div>
-
   <!-- =========================================================================
        Host PIN Unlock Modal
        ========================================================================= -->
@@ -1309,29 +1234,25 @@ document.addEventListener('click',function(event){
         <p class="text-xs text-charcoal-soft mt-1">Enter your 4-digit Host PIN to customize and export.</p>
       </div>
       <input id="pinInput" type="password" inputmode="numeric" maxlength="4" placeholder="••••" class="w-40 mx-auto block text-center tracking-[0.5em] text-2xl font-bold rounded-2xl border border-gold/45 bg-white px-4 py-3 text-charcoal focus:outline-none focus:ring-2 focus:ring-gold">
-      <p id="pinErrorMsg" class="hidden text-xs font-semibold text-rose-700">Incorrect PIN. Please try again.</p>
+      <p id="pinErrorMsg" class="hidden text-xs font-semibold text-red-700">Incorrect PIN. Please try again.</p>
       <button id="pinSubmitBtn" type="button" class="w-full rounded-full bg-gold-dark py-3 text-sm font-semibold text-white hover:bg-accent transition">
         Unlock Host Mode
       </button>
     </div>
   </div>
-
   <!-- =========================================================================
        Invite Guests & Publish to GitHub Modal (Host Only)
        ========================================================================= -->
   <div id="inviteModal" class="fixed inset-0 z-50 bg-charcoal/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4 hidden" role="dialog" aria-modal="true" aria-labelledby="inviteModalTitle">
     <div class="relative w-full max-w-2xl max-h-[92vh] overflow-y-auto drawer-scroll rounded-[28px] bg-ivory border border-gold/45 shadow-2xl p-5 sm:p-7 space-y-6">
       <button id="inviteCloseBtn" type="button" class="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-champagne border border-gold/35 text-charcoal text-lg font-bold" aria-label="Close">×</button>
-
       <div class="pr-8">
         <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold-dark">Host Sharing &amp; Publishing</p>
         <h3 id="inviteModalTitle" class="font-serif text-3xl font-semibold text-charcoal mt-0.5">Invite Guests</h3>
         <p class="text-xs sm:text-sm text-charcoal-soft mt-1">Every link below opens in Strict Guest Mode with zero customization controls.</p>
       </div>
-
       <!-- 3 Ready-to-Share Guest Link Cards + Private Host Link -->
       <div id="guestLinkCards" class="space-y-3"></div>
-
       <!-- Publish to GitHub Section -->
       <div id="exportSection" class="rounded-2xl border border-gold/40 bg-champagne/60 p-4 sm:p-5 space-y-4">
         <div>
@@ -1341,16 +1262,13 @@ document.addEventListener('click',function(event){
             GitHub Pages is static. After editing, export your updated <strong>index.html</strong> and replace the file in your repository so every guest sees your exact details.
           </p>
         </div>
-
         <!-- Live Export Verification Summary -->
         <div id="exportVerifyBox" class="rounded-xl border border-gold/30 bg-ivory p-3.5 text-xs space-y-1.5"></div>
-
         <!-- Preview Sandbox Warning (shown automatically when inside an in-app preview iframe) -->
         <div id="previewDownloadNotice" class="rounded-xl border border-amber-400/60 bg-amber-50 p-3 text-xs text-amber-950 space-y-1 hidden">
           <p class="font-bold">In-app Preview Detected</p>
           <p>Mobile app preview windows block direct file downloads. Use <strong>Copy Full HTML</strong> below to paste straight into GitHub, or open your live link with <strong>?host=1</strong> in Chrome to download directly.</p>
         </div>
-
         <!-- Android-Friendly Export Controls -->
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
           <button id="exportDownloadBtn" type="button" class="rounded-full bg-gold-dark px-4 py-2.5 text-xs font-bold text-white hover:bg-accent transition">
@@ -1366,7 +1284,6 @@ document.addEventListener('click',function(event){
             View / Select Full HTML Code
           </button>
         </div>
-
         <!-- Direct Native Download Link Fallback (stays active for Android Chrome) -->
         <div id="manualDownloadWrap" class="rounded-xl border border-emerald-500/40 bg-emerald-50 p-3 text-xs text-emerald-950 flex flex-wrap items-center justify-between gap-2 hidden">
           <span id="manualDownloadStatus" class="font-medium">Ready (195 KB). If download didn't start automatically:</span>
@@ -1374,7 +1291,6 @@ document.addEventListener('click',function(event){
             Tap to Save index.html
           </a>
         </div>
-
         <div id="exportCodeWrap" class="hidden space-y-2">
           <div class="flex items-center justify-between gap-2">
             <p class="text-[11px] text-charcoal-muted">Select all, copy, and paste into GitHub's <strong>index.html</strong> editor:</p>
@@ -1387,7 +1303,6 @@ document.addEventListener('click',function(event){
       </div>
     </div>
   </div>
-
   <!-- =========================================================================
        Customize Slide-Over Drawer (Host Only)
        ========================================================================= -->
@@ -1400,7 +1315,6 @@ document.addEventListener('click',function(event){
       </div>
       <button id="closeCustomizeBtn" type="button" class="w-9 h-9 rounded-full bg-ivory border border-gold/35 text-charcoal text-lg font-bold" aria-label="Close">×</button>
     </div>
-
     <!-- Mobile-Friendly Tabs -->
     <div class="flex overflow-x-auto border-b border-gold/25 bg-champagne/45 text-[11px] font-bold">
       <button type="button" data-drawer-tab="general" class="drawer-tab-btn shrink-0 px-3.5 py-3 border-b-2 transition border-transparent text-charcoal-muted hover:text-charcoal">General</button>
@@ -1409,7 +1323,6 @@ document.addEventListener('click',function(event){
       <button type="button" data-drawer-tab="gallery" class="drawer-tab-btn shrink-0 px-3.5 py-3 border-b-2 transition border-transparent text-charcoal-muted hover:text-charcoal">Gallery</button>
       <button type="button" data-drawer-tab="backup" class="drawer-tab-btn shrink-0 px-3.5 py-3 border-b-2 transition border-transparent text-charcoal-muted hover:text-charcoal">Backup</button>
     </div>
-
     <div class="flex-1 overflow-y-auto drawer-scroll p-5 space-y-5">
       <!-- TAB 1: GENERAL -->
       <div id="tab-general" class="drawer-panel space-y-4 hidden">
@@ -1448,7 +1361,6 @@ document.addEventListener('click',function(event){
           <input id="inpHostPin" type="text" inputmode="numeric" maxlength="4" class="mt-1 w-32 rounded-xl border border-gold/35 bg-white px-3 py-2 text-sm font-mono tracking-widest">
         </label>
       </div>
-
       <!-- TAB 2: LETTERS & VENUES -->
       <div id="tab-venues" class="drawer-panel space-y-5">
         <div class="rounded-2xl border border-gold/30 bg-champagne/40 p-3.5 space-y-2.5">
@@ -1469,7 +1381,6 @@ document.addEventListener('click',function(event){
           </label>
           <label class="block"><span class="text-xs text-charcoal-soft">Letter Message</span><textarea id="inpWedMsg" rows="3" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm"></textarea></label>
         </div>
-
         <div class="rounded-2xl border border-gold/30 bg-champagne/40 p-3.5 space-y-2.5">
           <p class="text-[11px] font-bold uppercase tracking-wider text-gold-dark">2. Reception Invitation &amp; Venue</p>
           <div class="grid grid-cols-2 gap-2">
@@ -1488,13 +1399,11 @@ document.addEventListener('click',function(event){
           </label>
           <label class="block"><span class="text-xs text-charcoal-soft">Letter Message</span><textarea id="inpRecMsg" rows="3" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm"></textarea></label>
         </div>
-
         <div class="space-y-2.5 pt-2 border-t border-gold/20">
           <label class="block"><span class="text-xs text-charcoal-soft">Salutation</span><input id="inpSalutation" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm"></label>
           <label class="block"><span class="text-xs text-charcoal-soft">Hosts Sign-Off</span><input id="inpHosts" type="text" class="mt-1 w-full rounded-xl border border-gold/35 bg-white px-3 py-1.5 text-sm"></label>
         </div>
       </div>
-
       <!-- TAB 3: STORY & EVENTS -->
       <div id="tab-storyEvents" class="drawer-panel hidden space-y-5">
         <div class="space-y-3">
@@ -1512,7 +1421,6 @@ document.addEventListener('click',function(event){
           <div id="eventsEditorList" class="space-y-3"></div>
         </div>
       </div>
-
       <!-- TAB 4: GALLERY -->
       <div id="tab-gallery" class="drawer-panel hidden space-y-4">
         <p class="text-xs text-charcoal-soft">Uploaded photos are automatically compressed (max 900px JPEG) so your exported <strong>index.html</strong> stays fast and lightweight for GitHub Pages.</p>
@@ -1521,7 +1429,6 @@ document.addEventListener('click',function(event){
           + Add Photo Frame
         </button>
       </div>
-
       <!-- TAB 5: BACKUP / RESTORE JSON -->
       <div id="tab-backup" class="drawer-panel hidden space-y-4">
         <p class="text-xs text-charcoal-soft">Copy or paste your JSON configuration to move edits between devices or keep a backup.</p>
@@ -1534,7 +1441,6 @@ document.addEventListener('click',function(event){
         </button>
       </div>
     </div>
-
     <div class="px-5 py-3.5 bg-champagne border-t border-gold/25 flex items-center gap-2.5">
       <button id="resetDefaultsBtn" type="button" class="flex-1 rounded-full border border-gold/50 bg-ivory py-2.5 text-xs font-semibold text-charcoal">
         Reset Defaults
@@ -1544,7 +1450,6 @@ document.addEventListener('click',function(event){
       </button>
     </div>
   </aside>
-
   <!-- External Link Fallback Modal (Shown when in-app Preview blocks opening Maps / Calendar / WhatsApp) -->
   <div id="externalLinkModal" class="hidden fixed inset-0 z-[55] bg-charcoal/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="extLinkTitle">
     <div class="relative w-full max-w-md rounded-[26px] bg-ivory border border-gold/45 shadow-2xl p-6 space-y-4 text-center">
@@ -1567,19 +1472,15 @@ document.addEventListener('click',function(event){
       </div>
     </div>
   </div>
-
   <!-- Toast Notification -->
   <div id="toast" role="status" aria-live="polite" class="fixed left-1/2 bottom-6 z-[60] -translate-x-1/2 pointer-events-none transition-all duration-300 rounded-full bg-charcoal text-ivory border border-gold/45 px-5 py-2.5 text-xs sm:text-sm font-medium shadow-xl max-w-[90vw] text-center opacity-0 translate-y-4"></div>
-
   <script>
     (function () {
       'use strict';
-
       /* ======================================================================
          1. Themes, Fallback Defaults & Storage Keys
          ====================================================================== */
       const STORAGE_KEY = 'aparna_suman_wedding_v4_draft';
-
       const THEMES = {
         purple: {
           label: 'Royal Purple',
@@ -1667,7 +1568,6 @@ document.addEventListener('click',function(event){
           }
         }
       };
-
       const FALLBACK_DEFAULTS = {
         version: 4,
         exportedAt: 0,
@@ -1718,16 +1618,13 @@ document.addEventListener('click',function(event){
           { id: 'g3', title: 'Paan Pata & Padma', caption: 'Timeless Bengali tokens of warmth, grace, and togetherness.', motif: 'lotus', dataUrl: '' }
         ]
       };
-
       /* ======================================================================
          2. Helpers, Storage & Safe Parsing
          ====================================================================== */
       const $ = (id) => document.getElementById(id);
-
       function clone(obj) {
         return JSON.parse(JSON.stringify(obj));
       }
-
       function escapeHtml(str) {
         return String(str ?? '')
           .replace(/&/g, '&amp;')
@@ -1736,7 +1633,6 @@ document.addEventListener('click',function(event){
           .replace(/"/g, '&quot;')
           .replace(/'/g, '&#39;');
       }
-
       function mergeConfig(raw) {
         const base = clone(FALLBACK_DEFAULTS);
         if (!raw || typeof raw !== 'object') return base;
@@ -1754,7 +1650,6 @@ document.addEventListener('click',function(event){
         if (!Array.isArray(merged.gallery) || !merged.gallery.length) merged.gallery = clone(base.gallery);
         return merged;
       }
-
       function readBakedConfig() {
         try {
           const el = $('baked-wedding-config');
@@ -1766,7 +1661,6 @@ document.addEventListener('click',function(event){
         }
         return clone(FALLBACK_DEFAULTS);
       }
-
       function readLocalDraft() {
         try {
           const raw = localStorage.getItem(STORAGE_KEY);
@@ -1776,7 +1670,6 @@ document.addEventListener('click',function(event){
           return null;
         }
       }
-
       function saveLocalDraft(preserveTimestamp) {
         if (!preserveTimestamp) state.updatedAt = Date.now();
         try {
@@ -1786,7 +1679,6 @@ document.addEventListener('click',function(event){
         }
         updateUnsavedBanner();
       }
-
       function findLegacyConfig() {
         try {
           for (let i = 0; i < localStorage.length; i++) {
@@ -1808,7 +1700,6 @@ document.addEventListener('click',function(event){
         }
         return null;
       }
-
       function isPreviewSandbox() {
         try {
           const proto = window.location.protocol;
@@ -1822,13 +1713,11 @@ document.addEventListener('click',function(event){
         }
         return false;
       }
-
       function isMobileDevice() {
         const ua = navigator.userAgent || '';
         return /Android|iPhone|iPad|iPod|Mobile|Opera Mini|IEMobile/i.test(ua) ||
           (navigator.maxTouchPoints > 1 && window.innerWidth < 1024);
       }
-
       /**
        * On live mobile browsers & in-app WebViews, omitting target="_blank" lets
        * Android App Links / iOS Universal Links launch Google Maps, Calendar, and
@@ -1844,7 +1733,6 @@ document.addEventListener('click',function(event){
           el.setAttribute('rel', 'noopener noreferrer');
         }
       }
-
       /**
        * Bulletproof Google Maps URL normalizer:
        * Handles Google Maps share links, Android multi-line share text, protocol-less links,
@@ -1856,24 +1744,20 @@ document.addEventListener('click',function(event){
           .filter(Boolean)
           .join(', ') || 'Kolkata';
         const fallbackUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fallbackQuery)}`;
-
         const cleaned = String(raw || '')
           .replace(/[\u200B-\u200D\uFEFF]/g, '')
           .trim();
         if (!cleaned) return fallbackUrl;
-
         // Handle geo:lat,lng URIs
         const geoMatch = cleaned.match(/^geo:\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)/i);
         if (geoMatch) {
           return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${geoMatch[1]},${geoMatch[2]}`)}`;
         }
-
         // Handle raw latitude, longitude coordinates (e.g. "22.5324, 88.3639")
         const coordMatch = cleaned.match(/^(-?\d{1,2}\.\d+)\s*,\s*(-?\d{1,3}\.\d+)$/);
         if (coordMatch) {
           return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${coordMatch[1]},${coordMatch[2]}`)}`;
         }
-
         // Extract explicit http(s) URL (works inside multi-line Android share text or <iframe> snippets)
         let url = '';
         const httpMatch = cleaned.match(/https?:\/\/[^\s<>"']+/i);
@@ -1886,10 +1770,8 @@ document.addEventListener('click',function(event){
             url = `https://${bareMatch[0]}`;
           }
         }
-
         if (url) {
           url = url.replace(/[.,;:!?)\]"']+$/g, '');
-
           // Google Maps /maps/embed URLs fail outside an <iframe> — convert cleanly to a direct map link
           if (/\/maps\/embed/i.test(url)) {
             const qParam = url.match(/[?&]q=([^&]+)/i);
@@ -1902,7 +1784,6 @@ document.addEventListener('click',function(event){
             }
             return fallbackUrl;
           }
-
           try {
             const parsed = new URL(url);
             if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
@@ -1913,11 +1794,9 @@ document.addEventListener('click',function(event){
             return fallbackUrl;
           }
         }
-
         // If plain text, Plus Code, or landmark was entered in the Map Link field, search it directly
         return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(cleaned)}`;
       }
-
       function getCleanBaseUrl() {
         const candidate = String(state.publicUrl || '').trim();
         if (candidate) {
@@ -1925,6 +1804,8 @@ document.addEventListener('click',function(event){
             const u = new URL(candidate);
             u.search = '';
             u.hash = '';
+            const last = u.pathname.split('/').pop();
+            if (!u.pathname.endsWith('/') && last.indexOf('.') === -1) u.pathname += '/';
             return u.href;
           } catch (err) {
             // fallback below
@@ -1932,32 +1813,45 @@ document.addEventListener('click',function(event){
         }
         return FALLBACK_DEFAULTS.publicUrl;
       }
-
+      /* Events are held in India. Countdown / calendar files must use the real instant
+         (IST = UTC+05:30, no DST) so guests abroad see the right time, not their own 6:30 PM. */
+      const EVENT_TZ = { name: 'Asia/Kolkata', label: 'IST', offsetMin: 330 };
+      function eventInstant(dateStr, timeStr) {
+        const [y, m, d] = String(dateStr || '2027-01-29').split('-').map(Number);
+        const [hh, mm] = String(timeStr || '18:30').split(':').map(Number);
+        return new Date(Date.UTC(y || 2027, (m || 1) - 1, d || 29, isNaN(hh) ? 18 : hh, (isNaN(mm) ? 30 : mm) - EVENT_TZ.offsetMin, 0));
+      }
+      function fmtUtcStamp(d) {
+        return `${d.getUTCFullYear()}${pad2(d.getUTCMonth() + 1)}${pad2(d.getUTCDate())}T${pad2(d.getUTCHours())}${pad2(d.getUTCMinutes())}${pad2(d.getUTCSeconds())}Z`;
+      }
+      function foldIcsLine(line) {
+        const out = [];
+        let rest = line;
+        while (rest.length > 74) { out.push(rest.slice(0, 74)); rest = ' ' + rest.slice(74); }
+        out.push(rest);
+        return out.join('\r\n');
+      }
       function parseLocalDate(dateStr, timeStr) {
         const [y, m, d] = String(dateStr || '2027-01-29').split('-').map(Number);
         const [hh, mm] = String(timeStr || '18:30').split(':').map(Number);
         return new Date(y || 2027, (m || 1) - 1, d || 29, isNaN(hh) ? 18 : hh, isNaN(mm) ? 30 : mm, 0);
       }
-
       function ordinal(n) {
         const s = ['th', 'st', 'nd', 'rd'];
         const v = n % 100;
         return n + (s[(v - 20) % 10] || s[v] || s[0]);
       }
-
       function formatFullDate(dateStr) {
         const dt = parseLocalDate(dateStr, '12:00');
         const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
         const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
         return `${days[dt.getDay()]}, ${ordinal(dt.getDate())} ${months[dt.getMonth()]} ${dt.getFullYear()}`;
       }
-
       function formatShortDate(dateStr) {
         const dt = parseLocalDate(dateStr, '12:00');
         const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
         return `${dt.getDate()} ${months[dt.getMonth()]} ${dt.getFullYear()}`;
       }
-
       function formatTime12(timeStr) {
         const [hRaw, mRaw] = String(timeStr || '18:30').split(':').map(Number);
         const h = isNaN(hRaw) ? 18 : hRaw;
@@ -1966,11 +1860,9 @@ document.addEventListener('click',function(event){
         const h12 = h % 12 || 12;
         return `${h12}:${String(m).padStart(2, '0')} ${suffix}`;
       }
-
       function pad2(n) {
         return String(Math.max(0, Math.floor(n))).padStart(2, '0');
       }
-
       let toastTimer = null;
       function showToast(msg) {
         const el = $('toast');
@@ -1984,7 +1876,6 @@ document.addEventListener('click',function(event){
           el.classList.remove('opacity-100', 'translate-y-0');
         }, 3200);
       }
-
       function fallbackCopy(text, successMsg) {
         try {
           const ta = document.createElement('textarea');
@@ -2008,7 +1899,6 @@ document.addEventListener('click',function(event){
         showToast('Copy blocked here — use "View / Select Full HTML Code" instead.');
         return false;
       }
-
       function copyText(text, successMsg) {
         if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
           navigator.clipboard.writeText(text).then(
@@ -2019,10 +1909,8 @@ document.addEventListener('click',function(event){
           fallbackCopy(text, successMsg);
         }
       }
-
       let activeExtCopyPayload = '';
       let activeExtCopyLabel = 'Link copied!';
-
       function openExternalLinkModal(url, title, copyPayload, copyLabel) {
         $('extLinkTitle').textContent = title || 'Open External Link';
         $('extLinkUrlBox').textContent = url;
@@ -2032,11 +1920,9 @@ document.addEventListener('click',function(event){
         $('extLinkCopyBtn').textContent = copyPayload && copyPayload !== url ? 'Copy Invite Message' : 'Copy Link';
         $('externalLinkModal').classList.remove('hidden');
       }
-
       function closeExternalLinkModal() {
         $('externalLinkModal').classList.add('hidden');
       }
-
       /**
        * Reliable cross-browser external navigation handler for Google Maps,
        * Google Calendar, and WhatsApp across Chrome, Safari, Android WebViews,
@@ -2047,7 +1933,6 @@ document.addEventListener('click',function(event){
         if (e && e.currentTarget && e.currentTarget.tagName === 'A') {
           e.currentTarget.href = url;
         }
-
         // Inside sandboxed in-app preview iframes (like Gemini Preview), external navigation
         // is often blocked. Try window.open() and show a helpful copy/open fallback if blocked.
         if (inSandbox) {
@@ -2066,12 +1951,10 @@ document.addEventListener('click',function(event){
           }
           return;
         }
-
         // On live browsers (mobile & desktop), let native <a> navigation proceed cleanly:
         // mobile uses top-level navigation (for Android App Links / iOS Universal Links),
         // desktop uses target="_blank".
       }
-
       /* ======================================================================
          3. Application State & Strict Guest vs. Host Initialization
          ====================================================================== */
@@ -2080,7 +1963,6 @@ document.addEventListener('click',function(event){
       const urlInviteLock = ['wedding', 'reception', 'both'].includes(rawInviteParam) ? rawInviteParam : null;
       const requestedHostParam = urlParams.get('host') === '1' || window.location.hash === '#host';
       const inSandbox = isPreviewSandbox();
-
       const bakedConfig = readBakedConfig();
       let state = clone(bakedConfig);
       let isHostMode = false;
@@ -2093,7 +1975,6 @@ document.addEventListener('click',function(event){
       let resetConfirmArmed = false;
       let resetArmTimer = null;
       let activeDownloadBlobUrl = null;
-
       /* ======================================================================
          4. Theme, SVG Pattern Refresh & Dropping Flowers Engine
          ====================================================================== */
@@ -2108,7 +1989,6 @@ document.addEventListener('click',function(event){
         renderThemeSwatches();
         renderBgStyleButtons();
       }
-
       function refreshSvgPatterns() {
         document.querySelectorAll('svg pattern').forEach((pat) => {
           const parent = pat.parentNode;
@@ -2118,16 +1998,13 @@ document.addEventListener('click',function(event){
           parent.insertBefore(pat, next);
         });
       }
-
       function spawnFallingFlowers() {
         const layer = $('fallingFlowersLayer');
         if (!layer) return;
         layer.innerHTML = '';
-
         if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
           return;
         }
-
         const flowers = [
           { type: 'shiuli', left: 5, dur: 15, delay: -2, drift: 28, sway: 18, swayDur: 4.4, spin: 290, scale: 0.95, opacity: 0.88, grandOnly: false },
           { type: 'petal', left: 14, dur: 12.5, delay: -7, drift: -22, sway: 24, swayDur: 3.9, spin: -260, scale: 0.9, opacity: 0.82, grandOnly: false },
@@ -2142,7 +2019,6 @@ document.addEventListener('click',function(event){
           { type: 'petal', left: 93, dur: 13.9, delay: -8.2, drift: -18, sway: 20, swayDur: 4.1, spin: -275, scale: 0.85, opacity: 0.8, grandOnly: true },
           { type: 'shiuli', left: 46, dur: 19, delay: -14.5, drift: 32, sway: 24, swayDur: 5.4, spin: 340, scale: 0.82, opacity: 0.78, grandOnly: true }
         ];
-
         const svgMap = {
           shiuli: `<svg width="24" height="24" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
             <g transform="translate(16 16)">
@@ -2175,7 +2051,6 @@ document.addEventListener('click',function(event){
             </g>
           </svg>`
         };
-
         const frag = document.createDocumentFragment();
         flowers.forEach((f) => {
           const wrap = document.createElement('div');
@@ -2186,20 +2061,17 @@ document.addEventListener('click',function(event){
           wrap.style.setProperty('--f-drift', `${f.drift}px`);
           wrap.style.setProperty('--f-spin', `${f.spin}deg`);
           wrap.style.setProperty('--f-opacity', String(f.opacity));
-
           const inner = document.createElement('span');
           inner.className = 'falling-flower-inner';
           inner.style.setProperty('--f-sway', `${f.sway}px`);
           inner.style.setProperty('--f-sway-dur', `${f.swayDur}s`);
           inner.style.setProperty('--f-scale', String(f.scale));
           inner.innerHTML = svgMap[f.type];
-
           wrap.appendChild(inner);
           frag.appendChild(wrap);
         });
         layer.appendChild(frag);
       }
-
       /* ======================================================================
          5. Event Details, Calendar & Live Countdown
          ====================================================================== */
@@ -2221,12 +2093,10 @@ document.addEventListener('click',function(event){
           mapsUrl
         };
       }
-
       function buildGoogleCalendarUrl(ev) {
-        const start = parseLocalDate(ev.date, ev.time);
+        const start = eventInstant(ev.date, ev.time);
         const end = new Date(start.getTime() + 3.5 * 60 * 60 * 1000);
-        const fmt = (d) =>
-          `${d.getFullYear()}${pad2(d.getMonth() + 1)}${pad2(d.getDate())}T${pad2(d.getHours())}${pad2(d.getMinutes())}00`;
+        const fmt = fmtUtcStamp;
         const title = `${state.bride} & ${state.groom} — ${ev.key === 'reception' ? 'Wedding Reception' : 'Wedding Ceremony'}`;
         const location = `${ev.venueName}, ${ev.venueAddress}`;
         const details = `${ev.message}\n\nGoogle Maps: ${ev.mapsUrl}`;
@@ -2235,17 +2105,16 @@ document.addEventListener('click',function(event){
           text: title,
           dates: `${fmt(start)}/${fmt(end)}`,
           details,
-          location
+          location,
+          ctz: EVENT_TZ.name
         });
         return `https://calendar.google.com/calendar/render?${params.toString()}`;
       }
-
       function downloadActiveIcs() {
         const ev = getEventDetails(activeInviteScope === 'both' ? activeTab : activeInviteScope);
-        const start = parseLocalDate(ev.date, ev.time);
+        const start = eventInstant(ev.date, ev.time);
         const end = new Date(start.getTime() + 3.5 * 60 * 60 * 1000);
-        const fmt = (d) =>
-          `${d.getFullYear()}${pad2(d.getMonth() + 1)}${pad2(d.getDate())}T${pad2(d.getHours())}${pad2(d.getMinutes())}00`;
+        const fmt = fmtUtcStamp;
         const esc = (s) => String(s || '').replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
         const title = `${state.bride} & ${state.groom} - ${ev.key === 'reception' ? 'Reception' : 'Wedding'}`;
         const ics = [
@@ -2253,7 +2122,7 @@ document.addEventListener('click',function(event){
           'VERSION:2.0',
           'PRODID:-//Aparna & Suman Wedding//EN',
           'BEGIN:VEVENT',
-          `UID:${ev.key}-${ev.date}@aparna-suman`,
+          `UID:${ev.key}-${ev.date}-${ev.time}@aparna-suman-wedding`,
           `DTSTAMP:${fmt(new Date())}`,
           `DTSTART:${fmt(start)}`,
           `DTEND:${fmt(end)}`,
@@ -2262,8 +2131,7 @@ document.addEventListener('click',function(event){
           `DESCRIPTION:${esc(`${ev.message}\nMap: ${ev.mapsUrl}`)}`,
           'END:VEVENT',
           'END:VCALENDAR'
-        ].join('\r\n');
-
+        ].map(foldIcsLine).join('\r\n') + '\r\n';
         try {
           const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
           const url = URL.createObjectURL(blob);
@@ -2279,55 +2147,49 @@ document.addEventListener('click',function(event){
           showToast('Use "Add to Google Calendar" if download is blocked here.');
         }
       }
-
       function updateCountdown() {
         const targetKey = activeInviteScope === 'both' ? activeTab : activeInviteScope;
-        const ev = getEventDetails(targetKey);
-        const targetDate = parseLocalDate(ev.date, ev.time);
+        const isRec = targetKey === 'reception';
+        const src = isRec ? state.reception : state.wedding;
+        const targetDate = eventInstant(src.date, src.time);
         const diff = targetDate.getTime() - Date.now();
-
-        $('countdownHeading').textContent = ev.countdownTitle;
-        $('countdownDateLabel').textContent = `${formatFullDate(ev.date)} • ${formatTime12(ev.time)}`;
-
+        $('countdownHeading').textContent = isRec ? 'Until the Reception' : 'Until the Wedding';
+        $('countdownDateLabel').textContent = `${formatFullDate(src.date)} • ${formatTime12(src.time)} ${EVENT_TZ.label}`;
         if (diff <= 0) {
+          const ended = -diff > 4 * 60 * 60 * 1000;
+          $('countdownDone').textContent = ended
+            ? 'Thank you for celebrating with us!'
+            : 'The celebration is here!';
           $('countdownGrid').classList.add('hidden');
           $('countdownDone').classList.remove('hidden');
           return;
         }
-
         $('countdownGrid').classList.remove('hidden');
         $('countdownDone').classList.add('hidden');
-
         const days = Math.floor(diff / 86400000);
         const hours = Math.floor((diff % 86400000) / 3600000);
         const mins = Math.floor((diff % 3600000) / 60000);
         const secs = Math.floor((diff % 60000) / 1000);
-
         $('cdDays').textContent = pad2(days);
         $('cdHours').textContent = pad2(hours);
         $('cdMinutes').textContent = pad2(mins);
         $('cdSeconds').textContent = pad2(secs);
       }
-
       /* ======================================================================
          6. Main Page Rendering (Respects Strict Guest Scope)
          ====================================================================== */
       function renderAll() {
         applyThemeAndBg();
-
         const coupleTitle = `${state.bride} & ${state.groom}`;
         document.title = `${coupleTitle} — Wedding Celebration`;
-
         const currentEventKey = activeInviteScope === 'both' ? activeTab : activeInviteScope;
         const ev = getEventDetails(currentEventKey);
-
         // Header & Hero
         $('headerBengaliBrand').textContent = ev.bengaliTitle;
         $('heroBengaliAccent').textContent = ev.bengaliTitle;
         $('heroCoupleNames').textContent = coupleTitle;
         $('heroTagline').textContent = state.tagline;
         $('footerCoupleNames').textContent = coupleTitle;
-
         let summaryText = '';
         if (activeInviteScope === 'wedding') {
           summaryText = `Wedding • ${formatShortDate(state.wedding.date)} • ${formatTime12(state.wedding.time)}`;
@@ -2338,12 +2200,10 @@ document.addEventListener('click',function(event){
         }
         $('heroDateSummary').textContent = summaryText;
         $('footerDateSummary').textContent = summaryText;
-
         // Show/hide Wedding/Reception switcher tabs depending on scope
         const showSwitchers = activeInviteScope === 'both';
         $('letterSwitcherWrap').classList.toggle('hidden', !showSwitchers);
         $('venueSwitcherWrap').classList.toggle('hidden', !showSwitchers);
-
         document.querySelectorAll('.event-tab-btn').forEach((btn) => {
           const isActive = btn.dataset.eventTab === currentEventKey;
           btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
@@ -2351,7 +2211,6 @@ document.addEventListener('click',function(event){
             ? 'event-tab-btn rounded-full px-5 py-2 text-xs sm:text-sm font-semibold transition bg-gold-dark text-white shadow-sm'
             : 'event-tab-btn rounded-full px-5 py-2 text-xs sm:text-sm font-semibold transition text-charcoal-soft hover:text-charcoal';
         });
-
         // Invitation Letter Card
         $('letterBengaliTitle').textContent = ev.bengaliTitle;
         $('letterPill').textContent = ev.pillLabel;
@@ -2365,19 +2224,16 @@ document.addEventListener('click',function(event){
         $('letterHosts').textContent = state.hosts;
         $('letterMapsBtn').href = ev.mapsUrl;
         $('letterGcalBtn').href = buildGoogleCalendarUrl(ev);
-
         // Venue & Directions Card
         $('venueBadge').textContent = ev.venueLabel;
         $('venueNameDisplay').textContent = ev.venueName;
         $('venueAddressDisplay').textContent = ev.venueAddress;
         $('venueDateTimeDisplay').textContent = `${formatFullDate(ev.date)} • ${formatTime12(ev.time)}`;
         $('venueMapsBtn').href = ev.mapsUrl;
-
         // Apply mobile-safe / desktop-safe link targets for external app buttons
         ['letterMapsBtn', 'venueMapsBtn', 'letterGcalBtn', 'testWedMapBtn', 'testRecMapBtn'].forEach((id) => {
           applyExternalAnchorTarget($(id));
         });
-
         // Keep Customize drawer live "Test Link" buttons & resolved URL previews synced
         const wedDetails = getEventDetails('wedding');
         const recDetails = getEventDetails('reception');
@@ -2385,19 +2241,16 @@ document.addEventListener('click',function(event){
         $('testRecMapBtn').href = recDetails.mapsUrl;
         if ($('wedMapPreview')) $('wedMapPreview').textContent = `Opens: ${wedDetails.mapsUrl}`;
         if ($('recMapPreview')) $('recMapPreview').textContent = `Opens: ${recDetails.mapsUrl}`;
-
         updateCountdown();
         renderStorySection();
         renderEventsSection();
         renderGallerySection();
         syncHostToolbarUi();
       }
-
       function renderStorySection() {
         $('storyHeading').textContent = state.storyHeading || 'Our Story';
         const grid = $('storyGrid');
         grid.innerHTML = '';
-
         const count = state.story.length;
         grid.className =
           count === 1
@@ -2405,7 +2258,6 @@ document.addEventListener('click',function(event){
             : count === 2
               ? 'grid grid-cols-1 md:grid-cols-2 max-w-3xl mx-auto gap-5'
               : 'grid grid-cols-1 md:grid-cols-3 gap-5';
-
         state.story.forEach((item, idx) => {
           const card = document.createElement('article');
           card.className = 'rounded-[24px] border border-gold/35 frosted-card editorial-shadow p-6 flex flex-col justify-between';
@@ -2415,7 +2267,7 @@ document.addEventListener('click',function(event){
                 <span class="inline-block rounded-full bg-champagne border border-gold/30 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.18em] text-gold-dark">
                   ${escapeHtml(item.badge || `Chapter ${idx + 1}`)}
                 </span>
-                <span class="font-serif text-lg font-semibold text-gold/75">0${idx + 1}</span>
+                <span class="font-serif text-lg font-semibold text-gold/75">${pad2(idx + 1)}</span>
               </div>
               <h3 class="font-serif text-2xl font-semibold text-charcoal">${escapeHtml(item.title)}</h3>
               <p class="mt-2.5 text-sm leading-relaxed text-charcoal-soft">${escapeHtml(item.text)}</p>
@@ -2424,18 +2276,27 @@ document.addEventListener('click',function(event){
           grid.appendChild(card);
         });
       }
-
       function renderEventsSection() {
         $('eventsHeading').textContent = state.eventsHeading || 'Celebration Schedule';
         const list = $('eventsList');
         list.innerHTML = '';
-
-        const visibleEvents = state.events.filter((ev) => {
-          if (activeInviteScope === 'wedding') return ev.category === 'wedding' || ev.category === 'both';
-          if (activeInviteScope === 'reception') return ev.category === 'reception' || ev.category === 'both';
-          return true;
-        });
-
+        const timeToMinutes = (t) => {
+          const m = String(t || '').trim().match(/^(\d{1,2})(?::(\d{2}))?\s*([ap]m)?$/i);
+          if (!m) return 0;
+          let h = Number(m[1]);
+          const mi = Number(m[2] || 0);
+          const ap = (m[3] || '').toLowerCase();
+          if (ap === 'pm' && h < 12) h += 12;
+          if (ap === 'am' && h === 12) h = 0;
+          return h * 60 + mi;
+        };
+        const visibleEvents = state.events
+          .filter((ev) => {
+            if (activeInviteScope === 'wedding') return ev.category === 'wedding' || ev.category === 'both';
+            if (activeInviteScope === 'reception') return ev.category === 'reception' || ev.category === 'both';
+            return true;
+          })
+          .sort((a, b) => String(a.date).localeCompare(String(b.date)) || timeToMinutes(a.time) - timeToMinutes(b.time));
         if (!visibleEvents.length) {
           list.innerHTML = `
             <div class="rounded-[24px] border border-gold/30 frosted-card p-6 text-center text-sm text-charcoal-soft">
@@ -2444,7 +2305,6 @@ document.addEventListener('click',function(event){
           `;
           return;
         }
-
         visibleEvents.forEach((ev) => {
           const badgeText =
             ev.category === 'reception' ? 'Reception' : ev.category === 'both' ? 'All Guests' : 'Wedding';
@@ -2467,7 +2327,6 @@ document.addEventListener('click',function(event){
           list.appendChild(card);
         });
       }
-
       function buildMotifArt(motif) {
         if (motif === 'prodip') {
           return `<svg class="w-32 h-32" viewBox="0 0 88 88" aria-hidden="true"><use href="#prodipMotif" width="88" height="88" /></svg>`;
@@ -2477,12 +2336,10 @@ document.addEventListener('click',function(event){
         }
         return `<svg class="w-36 h-36 opacity-85" viewBox="0 0 320 320" aria-hidden="true"><use href="#alpanaMandala" width="320" height="320" /></svg>`;
       }
-
       function renderGallerySection() {
         $('galleryHeading').textContent = state.galleryHeading || 'Moments & Memories';
         const grid = $('galleryGrid');
         grid.innerHTML = '';
-
         state.gallery.forEach((item, idx) => {
           const card = document.createElement('button');
           card.type = 'button';
@@ -2503,7 +2360,6 @@ document.addEventListener('click',function(event){
           grid.appendChild(card);
         });
       }
-
       /* ======================================================================
          7. Gallery Lightbox
          ====================================================================== */
@@ -2512,25 +2368,20 @@ document.addEventListener('click',function(event){
         const len = state.gallery.length;
         lightboxIndex = ((index % len) + len) % len;
         const item = state.gallery[lightboxIndex];
-
         const stage = $('lbStage');
         stage.innerHTML = item.dataUrl
           ? `<img src="${escapeHtml(item.dataUrl)}" alt="${escapeHtml(item.title)}" class="w-full h-full object-contain bg-charcoal/5" />`
           : `<div class="p-6 flex items-center justify-center">${buildMotifArt(item.motif)}</div>`;
-
         $('lbTitle').textContent = item.title || '';
         $('lbCaption').textContent = item.caption || '';
-
         const showNav = len > 1;
         $('lbPrevBtn').classList.toggle('hidden', !showNav);
         $('lbNextBtn').classList.toggle('hidden', !showNav);
         $('lightboxModal').classList.remove('hidden');
       }
-
       function closeLightbox() {
         $('lightboxModal').classList.add('hidden');
       }
-
       /* ======================================================================
          8. Host Mode, PIN Protection & Sticky Header Sync
          ====================================================================== */
@@ -2546,43 +2397,38 @@ document.addEventListener('click',function(event){
           }
         });
       }
-
       function updateUnsavedBanner() {
         const banner = $('unsavedBanner');
         if (!banner) return;
-        const lastPublished = Math.max(bakedConfig.exportedAt || 0, state.exportedAt || 0);
+        /* Only the file that is actually LIVE (bakedConfig) counts as published.
+           Exporting/copying does not mean it was uploaded, so the banner stays until it is. */
+        const lastPublished = bakedConfig.exportedAt || 0;
         const hasUnsaved = isHostMode && !isGuestPreviewActive && (state.updatedAt || 0) > lastPublished;
         banner.classList.toggle('hidden', !hasUnsaved);
         syncHeaderOffset();
       }
-
       function syncHostToolbarUi() {
         const showToolbar = isHostMode && !isGuestPreviewActive;
         $('hostToolbar').classList.toggle('hidden', !showToolbar);
         $('exitGuestPreviewBtn').classList.toggle('hidden', !(isHostMode && isGuestPreviewActive));
-
         document.querySelectorAll('.host-preview-pill').forEach((pill) => {
           const active = pill.dataset.hostPreview === activeInviteScope;
           pill.className = active
             ? 'host-preview-pill rounded-full px-2.5 py-1 transition bg-ivory text-charcoal font-bold'
             : 'host-preview-pill rounded-full px-2.5 py-1 transition text-ivory/80 hover:text-white';
         });
-
         updateUnsavedBanner();
         syncHeaderOffset();
       }
-
       function openPinModal() {
         $('pinInput').value = '';
         $('pinErrorMsg').classList.add('hidden');
         $('pinModal').classList.remove('hidden');
         setTimeout(() => $('pinInput').focus(), 60);
       }
-
       function closePinModal() {
         $('pinModal').classList.add('hidden');
       }
-
       function submitPin() {
         const entered = $('pinInput').value.trim();
         const expected = String(state.hostPin || bakedConfig.hostPin || '2931');
@@ -2595,11 +2441,9 @@ document.addEventListener('click',function(event){
           $('pinInput').focus();
         }
       }
-
       function unlockHostMode(silent) {
         isHostMode = true;
         isGuestPreviewActive = false;
-
         const draft = readLocalDraft();
         if (draft && (draft.updatedAt || 0) > (bakedConfig.exportedAt || 0)) {
           state = draft;
@@ -2610,13 +2454,11 @@ document.addEventListener('click',function(event){
             $('legacyImportBanner').classList.remove('hidden');
           }
         }
-
         renderAll();
         if (!silent) {
           showToast('Host Mode unlocked.');
         }
       }
-
       function lockHostMode() {
         closeDrawer();
         closeInviteModal();
@@ -2629,7 +2471,6 @@ document.addEventListener('click',function(event){
         renderAll();
         showToast('Locked to Guest Mode.');
       }
-
       /* ======================================================================
          9. Invite Guests Modal & Permanent index.html Exporter
          ====================================================================== */
@@ -2637,7 +2478,6 @@ document.addEventListener('click',function(event){
         const couple = `${state.bride} & ${state.groom}`;
         const wed = getEventDetails('wedding');
         const rec = getEventDetails('reception');
-
         if (scope === 'wedding') {
           return [
             `Subho Bibaho — ${couple}`,
@@ -2651,7 +2491,6 @@ document.addEventListener('click',function(event){
             inviteUrl
           ].join('\n');
         }
-
         if (scope === 'reception') {
           return [
             `Subho Boubhat — ${couple}`,
@@ -2665,7 +2504,6 @@ document.addEventListener('click',function(event){
             inviteUrl
           ].join('\n');
         }
-
         return [
           `Wedding & Reception Invitation — ${couple}`,
           '',
@@ -2676,12 +2514,10 @@ document.addEventListener('click',function(event){
           inviteUrl
         ].join('\n');
       }
-
       function openInviteModal(scrollToExport) {
         const baseUrl = getCleanBaseUrl();
         const cardsWrap = $('guestLinkCards');
         cardsWrap.innerHTML = '';
-
         const guestGroups = [
           {
             scope: 'wedding',
@@ -2702,7 +2538,6 @@ document.addEventListener('click',function(event){
             url: `${baseUrl}?invite=both`
           }
         ];
-
         guestGroups.forEach((group) => {
           const msg = buildGuestInviteMessage(group.scope, group.url);
           const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(msg)}`;
@@ -2730,23 +2565,19 @@ document.addEventListener('click',function(event){
               </button>
             </div>
           `;
-
           card.querySelector('.copy-guest-link').addEventListener('click', () => {
             copyText(group.url, `${group.title} link copied!`);
           });
           card.querySelector('.copy-guest-msg').addEventListener('click', () => {
             copyText(msg, `${group.title} invite message copied!`);
           });
-
           const waAnchor = card.querySelector('.share-guest-wa');
           applyExternalAnchorTarget(waAnchor);
           waAnchor.addEventListener('click', (e) => {
             handleExternalAnchorClick(e, waUrl, `WhatsApp — ${group.title}`, msg, 'Invitation message copied!');
           });
-
           cardsWrap.appendChild(card);
         });
-
         // Private Host Access Card
         const hostUrl = `${baseUrl}?host=1`;
         const hostCard = document.createElement('div');
@@ -2764,7 +2595,6 @@ document.addEventListener('click',function(event){
           copyText(hostUrl, 'Private Host link copied!');
         });
         cardsWrap.appendChild(hostCard);
-
         // Live Export Verification Summary
         const themeLabel = (THEMES[state.theme] || THEMES.purple).label;
         const customPhotoCount = state.gallery.filter((g) => Boolean(g.dataUrl)).length;
@@ -2775,38 +2605,28 @@ document.addEventListener('click',function(event){
           <p><strong>Reception Venue:</strong> ${escapeHtml(state.reception.venueName)}</p>
           <p><strong>Custom Gallery Photos:</strong> ${customPhotoCount} uploaded</p>
         `;
-
         $('previewDownloadNotice').classList.toggle('hidden', !inSandbox);
         $('manualDownloadWrap').classList.add('hidden');
         $('exportCodeWrap').classList.add('hidden');
         $('exportCodeTextarea').value = '';
-
         $('inviteModal').classList.remove('hidden');
-
         if (scrollToExport) {
           setTimeout(() => {
             $('exportSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
           }, 80);
         }
       }
-
       function closeInviteModal() {
         $('inviteModal').classList.add('hidden');
       }
-
       function buildExportedHtml() {
         const now = Date.now();
         const exportState = clone(state);
         exportState.exportedAt = now;
         exportState.updatedAt = now;
-
-        state.exportedAt = now;
         state.updatedAt = now;
-        bakedConfig.exportedAt = now;
         saveLocalDraft(true);
-
         const docClone = document.documentElement.cloneNode(true);
-
         // Preserve active theme CSS vars on cloned <html> so live site loads with zero theme flash
         const themeObj = THEMES[exportState.theme] || THEMES.purple;
         const stylePairs = ['color-scheme: light'];
@@ -2814,30 +2634,31 @@ document.addEventListener('click',function(event){
           stylePairs.push(`${k}: ${v}`);
         });
         docClone.setAttribute('style', stylePairs.join('; ') + ';');
-
         const clonedBody = docClone.querySelector('body');
         if (clonedBody) {
           clonedBody.setAttribute('data-bg-style', exportState.bgStyle || 'grand');
         }
-
         // Remove runtime-injected Tailwind <style> tags (keep core app stylesheet)
         docClone.querySelectorAll('style').forEach((styleEl) => {
           if (styleEl.getAttribute('data-app-style') !== 'true') {
             styleEl.remove();
           }
         });
-
         // Bake updated title & permanent JSON config
         const titleEl = docClone.querySelector('title');
         if (titleEl) {
           titleEl.textContent = `${exportState.bride} & ${exportState.groom} — Wedding Celebration`;
         }
-
+        const metaDesc = `${exportState.bride} & ${exportState.groom} ${exportState.tagline || 'joyfully invite you to celebrate their wedding & reception'}`;
+        const setMeta = (sel, val) => { const m = docClone.querySelector(sel); if (m) m.setAttribute('content', val); };
+        setMeta('meta[name="description"]', metaDesc);
+        setMeta('meta[property="og:title"]', `${exportState.bride} & ${exportState.groom} — Wedding Celebration`);
+        setMeta('meta[property="og:description"]', metaDesc);
+        setMeta('meta[name="theme-color"]', themeObj.swatch);
         const configScript = docClone.querySelector('#baked-wedding-config');
         if (configScript) {
           configScript.textContent = JSON.stringify(exportState, null, 2).replace(/<\//g, '<\\/');
         }
-
         // Reset transient runtime UI elements so exported HTML opens cleanly in Strict Guest Mode
         const hideIds = [
           'hostToolbar',
@@ -2859,7 +2680,6 @@ document.addEventListener('click',function(event){
           const el = docClone.querySelector(`#${id}`);
           if (el) el.classList.add('hidden');
         });
-
         const clearIds = [
           'fallingFlowersLayer',
           'guestLinkCards',
@@ -2875,25 +2695,18 @@ document.addEventListener('click',function(event){
           const el = docClone.querySelector(`#${id}`);
           if (el) el.innerHTML = '';
         });
-
         const clonedDrawer = docClone.querySelector('#customizeDrawer');
         if (clonedDrawer) clonedDrawer.classList.add('translate-x-full');
-
         const clonedHeader = docClone.querySelector('#mainHeader');
         if (clonedHeader) clonedHeader.removeAttribute('style');
-
         const clonedTa = docClone.querySelector('#exportCodeTextarea');
         if (clonedTa) clonedTa.textContent = '';
-
         const clonedRestoreTa = docClone.querySelector('#restoreJsonInput');
         if (clonedRestoreTa) clonedRestoreTa.textContent = '';
-
         const clonedManualLink = docClone.querySelector('#manualDownloadLink');
         if (clonedManualLink) clonedManualLink.setAttribute('href', '#');
-
         return `<!DOCTYPE html>\n${docClone.outerHTML}`;
       }
-
       function prepareDownloadBlob(html) {
         if (activeDownloadBlobUrl) {
           try { URL.revokeObjectURL(activeDownloadBlobUrl); } catch (err) { /* ignore */ }
@@ -2901,16 +2714,13 @@ document.addEventListener('click',function(event){
         const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
         const url = URL.createObjectURL(blob);
         activeDownloadBlobUrl = url;
-
         const sizeKb = Math.max(1, Math.round(blob.size / 1024));
         $('manualDownloadStatus').textContent = `Ready (${sizeKb} KB). If download didn't start automatically:`;
         $('manualDownloadLink').href = url;
         $('manualDownloadLink').download = 'index.html';
         $('manualDownloadWrap').classList.remove('hidden');
-
         return { blob, url };
       }
-
       /* ======================================================================
          10. Customize Drawer Controls & Dynamic Editors
          ====================================================================== */
@@ -2919,12 +2729,10 @@ document.addEventListener('click',function(event){
         $('drawerBackdrop').classList.remove('hidden');
         $('customizeDrawer').classList.remove('translate-x-full');
       }
-
       function closeDrawer() {
         $('drawerBackdrop').classList.add('hidden');
         $('customizeDrawer').classList.add('translate-x-full');
       }
-
       function switchDrawerTab(tab) {
         activeDrawerTab = tab;
         document.querySelectorAll('.drawer-panel').forEach((panel) => {
@@ -2937,7 +2745,6 @@ document.addEventListener('click',function(event){
             : 'drawer-tab-btn shrink-0 px-3.5 py-3 border-b-2 transition border-transparent text-charcoal-muted hover:text-charcoal';
         });
       }
-
       function renderThemeSwatches() {
         const grid = $('themeGrid');
         if (!grid) return;
@@ -2961,7 +2768,6 @@ document.addEventListener('click',function(event){
           grid.appendChild(btn);
         });
       }
-
       function renderBgStyleButtons() {
         document.querySelectorAll('.bg-opt-btn').forEach((btn) => {
           const active = state.bgStyle === btn.dataset.bgBtn;
@@ -2970,31 +2776,26 @@ document.addEventListener('click',function(event){
             : 'bg-opt-btn rounded-xl border border-gold/35 bg-white text-charcoal-soft py-2 text-xs font-semibold hover:bg-champagne/40';
         });
       }
-
       function populateDrawerInputs() {
         $('inpBride').value = state.bride || '';
         $('inpGroom').value = state.groom || '';
         $('inpTagline').value = state.tagline || '';
         $('inpPublicUrl').value = state.publicUrl || '';
         $('inpHostPin').value = state.hostPin || '2931';
-
         $('inpWedDate').value = state.wedding.date || '';
         $('inpWedTime').value = state.wedding.time || '';
         $('inpWedVenue').value = state.wedding.venueName || '';
         $('inpWedAddress').value = state.wedding.venueAddress || '';
         $('inpWedMap').value = state.wedding.mapUrl || '';
         $('inpWedMsg').value = state.wedding.message || '';
-
         $('inpRecDate').value = state.reception.date || '';
         $('inpRecTime').value = state.reception.time || '';
         $('inpRecVenue').value = state.reception.venueName || '';
         $('inpRecAddress').value = state.reception.venueAddress || '';
         $('inpRecMap').value = state.reception.mapUrl || '';
         $('inpRecMsg').value = state.reception.message || '';
-
         $('inpSalutation').value = state.salutation || '';
         $('inpHosts').value = state.hosts || '';
-
         renderThemeSwatches();
         renderBgStyleButtons();
         renderStoryEditor();
@@ -3002,7 +2803,6 @@ document.addEventListener('click',function(event){
         renderGalleryEditor();
         switchDrawerTab(activeDrawerTab);
       }
-
       function renderStoryEditor() {
         const list = $('storyEditorList');
         list.innerHTML = '';
@@ -3012,7 +2812,7 @@ document.addEventListener('click',function(event){
           box.innerHTML = `
             <div class="flex items-center justify-between">
               <span class="text-[11px] font-bold text-gold-dark">Milestone ${idx + 1}</span>
-              ${state.story.length > 1 ? `<button type="button" class="remove-story-btn text-[11px] font-bold text-rose-700 hover:underline">Remove</button>` : ''}
+              ${state.story.length > 1 ? `<button type="button" class="remove-story-btn text-[11px] font-bold text-red-700 hover:underline">Remove</button>` : ''}
             </div>
             <input type="text" data-field="badge" value="${escapeHtml(item.badge)}" placeholder="Season / Year" class="w-full rounded-xl border border-gold/35 bg-white px-2.5 py-1.5 text-xs" />
             <input type="text" data-field="title" value="${escapeHtml(item.title)}" placeholder="Title" class="w-full rounded-xl border border-gold/35 bg-white px-2.5 py-1.5 text-xs font-semibold" />
@@ -3037,7 +2837,6 @@ document.addEventListener('click',function(event){
           list.appendChild(box);
         });
       }
-
       function renderEventsEditor() {
         const list = $('eventsEditorList');
         list.innerHTML = '';
@@ -3053,7 +2852,7 @@ document.addEventListener('click',function(event){
                   <option value="reception" ${item.category === 'reception' ? 'selected' : ''}>Reception Guests</option>
                   <option value="both" ${item.category === 'both' ? 'selected' : ''}>Both</option>
                 </select>
-                ${state.events.length > 1 ? `<button type="button" class="remove-ev-btn text-[11px] font-bold text-rose-700 hover:underline">Remove</button>` : ''}
+                ${state.events.length > 1 ? `<button type="button" class="remove-ev-btn text-[11px] font-bold text-red-700 hover:underline">Remove</button>` : ''}
               </div>
             </div>
             <input type="text" data-field="title" value="${escapeHtml(item.title)}" placeholder="Event Title" class="w-full rounded-xl border border-gold/35 bg-white px-2.5 py-1.5 text-xs font-semibold" />
@@ -3084,7 +2883,6 @@ document.addEventListener('click',function(event){
           list.appendChild(box);
         });
       }
-
       function compressImageFile(file, callback) {
         const reader = new FileReader();
         reader.onload = () => {
@@ -3119,7 +2917,6 @@ document.addEventListener('click',function(event){
         reader.onerror = () => showToast('Could not read file.');
         reader.readAsDataURL(file);
       }
-
       function renderGalleryEditor() {
         const list = $('galleryEditorList');
         list.innerHTML = '';
@@ -3129,7 +2926,7 @@ document.addEventListener('click',function(event){
           box.innerHTML = `
             <div class="flex items-center justify-between gap-2">
               <span class="text-[11px] font-bold text-gold-dark">Photo Frame ${idx + 1}</span>
-              ${state.gallery.length > 1 ? `<button type="button" class="remove-gal-btn text-[11px] font-bold text-rose-700 hover:underline">Remove</button>` : ''}
+              ${state.gallery.length > 1 ? `<button type="button" class="remove-gal-btn text-[11px] font-bold text-red-700 hover:underline">Remove</button>` : ''}
             </div>
             <div class="flex items-center gap-3">
               <div class="w-16 h-12 rounded-lg border border-gold/30 bg-ivory overflow-hidden flex items-center justify-center shrink-0">
@@ -3149,7 +2946,6 @@ document.addEventListener('click',function(event){
             <input type="text" data-field="title" value="${escapeHtml(item.title)}" placeholder="Title" class="w-full rounded-xl border border-gold/35 bg-white px-2.5 py-1.5 text-xs font-semibold" />
             <input type="text" data-field="caption" value="${escapeHtml(item.caption)}" placeholder="Caption" class="w-full rounded-xl border border-gold/35 bg-white px-2.5 py-1.5 text-xs" />
           `;
-
           box.querySelectorAll('input[data-field]').forEach((inp) => {
             inp.addEventListener('input', () => {
               state.gallery[idx][inp.dataset.field] = inp.value;
@@ -3157,7 +2953,6 @@ document.addEventListener('click',function(event){
               renderGallerySection();
             });
           });
-
           const fileInp = box.querySelector('.gal-file-inp');
           fileInp.addEventListener('change', (e) => {
             const file = e.target.files && e.target.files[0];
@@ -3170,7 +2965,6 @@ document.addEventListener('click',function(event){
               showToast('Photo compressed & added!');
             });
           });
-
           const clearBtn = box.querySelector('.clear-photo-btn');
           if (clearBtn) {
             clearBtn.addEventListener('click', () => {
@@ -3180,7 +2974,6 @@ document.addEventListener('click',function(event){
               renderGalleryEditor();
             });
           }
-
           const rmBtn = box.querySelector('.remove-gal-btn');
           if (rmBtn) {
             rmBtn.addEventListener('click', () => {
@@ -3190,11 +2983,9 @@ document.addEventListener('click',function(event){
               renderGalleryEditor();
             });
           }
-
           list.appendChild(box);
         });
       }
-
       /* ======================================================================
          11. Event Binding & Bootstrapping
          ====================================================================== */
@@ -3211,7 +3002,6 @@ document.addEventListener('click',function(event){
             $('mobileMenuBtn').setAttribute('aria-expanded', 'false');
           });
         });
-
         // Wedding / Reception Switcher Tabs (Letter & Venue)
         document.querySelectorAll('.event-tab-btn').forEach((btn) => {
           btn.addEventListener('click', () => {
@@ -3220,10 +3010,8 @@ document.addEventListener('click',function(event){
             renderAll();
           });
         });
-
         // .ics Calendar Download
         $('letterIcsBtn').addEventListener('click', downloadActiveIcs);
-
         // Reliable External Link Handlers for Google Maps, Google Calendar & Test Links
         $('letterMapsBtn').addEventListener('click', (e) => {
           const ev = getEventDetails(activeInviteScope === 'both' ? activeTab : activeInviteScope);
@@ -3246,7 +3034,6 @@ document.addEventListener('click',function(event){
           const url = getEventDetails('reception').mapsUrl;
           handleExternalAnchorClick(e, url, 'Test Reception Google Map', url, 'Reception map link copied!');
         });
-
         // External Link Fallback Modal Controls
         $('extLinkCloseBtn').addEventListener('click', closeExternalLinkModal);
         $('externalLinkModal').addEventListener('click', (e) => {
@@ -3255,13 +3042,11 @@ document.addEventListener('click',function(event){
         $('extLinkCopyBtn').addEventListener('click', () => {
           copyText(activeExtCopyPayload, activeExtCopyLabel);
         });
-
         // Copy Google Maps Link button in Venue card
         $('venueCopyMapBtn').addEventListener('click', () => {
           const ev = getEventDetails(activeInviteScope === 'both' ? activeTab : activeInviteScope);
           copyText(ev.mapsUrl, 'Google Maps link copied!');
         });
-
         // Lightbox Controls
         $('lbCloseBtn').addEventListener('click', closeLightbox);
         $('lbPrevBtn').addEventListener('click', () => openLightbox(lightboxIndex - 1));
@@ -3269,7 +3054,6 @@ document.addEventListener('click',function(event){
         $('lightboxModal').addEventListener('click', (e) => {
           if (e.target === $('lightboxModal')) closeLightbox();
         });
-
         // Global Keyboard Shortcuts
         document.addEventListener('keydown', (e) => {
           if (!$('lightboxModal').classList.contains('hidden')) {
@@ -3286,7 +3070,6 @@ document.addEventListener('click',function(event){
             closeDrawer();
           }
         });
-
         // Discreet 5-Tap Footer Crest Trigger for Host PIN Unlock
         let crestTaps = 0;
         let crestTimer = null;
@@ -3301,7 +3084,6 @@ document.addEventListener('click',function(event){
             crestTimer = setTimeout(() => { crestTaps = 0; }, 1600);
           }
         });
-
         // Host PIN Modal Events
         $('pinCloseBtn').addEventListener('click', closePinModal);
         $('pinSubmitBtn').addEventListener('click', submitPin);
@@ -3314,7 +3096,6 @@ document.addEventListener('click',function(event){
         $('pinInput').addEventListener('keydown', (e) => {
           if (e.key === 'Enter') submitPin();
         });
-
         // Host Toolbar Controls
         document.querySelectorAll('.host-preview-pill').forEach((pill) => {
           pill.addEventListener('click', () => {
@@ -3323,24 +3104,20 @@ document.addEventListener('click',function(event){
             renderAll();
           });
         });
-
         $('hostGuestPreviewBtn').addEventListener('click', () => {
           closeDrawer();
           isGuestPreviewActive = true;
           syncHostToolbarUi();
           showToast('Viewing as a locked Guest.');
         });
-
         $('exitGuestPreviewBtn').addEventListener('click', () => {
           isGuestPreviewActive = false;
           syncHostToolbarUi();
         });
-
         $('openCustomizeBtn').addEventListener('click', openDrawer);
         $('openInviteModalBtn').addEventListener('click', () => openInviteModal(false));
         $('bannerExportBtn').addEventListener('click', () => openInviteModal(true));
         $('lockHostBtn').addEventListener('click', lockHostMode);
-
         // Legacy LocalStorage Recovery Buttons
         $('legacyImportBtn').addEventListener('click', () => {
           if (pendingLegacy && pendingLegacy.data) {
@@ -3356,13 +3133,11 @@ document.addEventListener('click',function(event){
           $('legacyImportBanner').classList.add('hidden');
           syncHeaderOffset();
         });
-
         // Invite Modal Close & Export Buttons
         $('inviteCloseBtn').addEventListener('click', closeInviteModal);
         $('inviteModal').addEventListener('click', (e) => {
           if (e.target === $('inviteModal')) closeInviteModal();
         });
-
         $('exportDownloadBtn').addEventListener('click', () => {
           try {
             const html = buildExportedHtml();
@@ -3373,7 +3148,6 @@ document.addEventListener('click',function(event){
             document.body.appendChild(a);
             a.click();
             document.body.removeChild(a);
-
             if (inSandbox) {
               showToast('Preview windows block downloads — tap "Copy Full HTML" below!');
             } else {
@@ -3383,7 +3157,6 @@ document.addEventListener('click',function(event){
             showToast('Download blocked — use "Copy Full HTML" below instead.');
           }
         });
-
         $('exportShareFileBtn').addEventListener('click', async () => {
           try {
             const html = buildExportedHtml();
@@ -3404,12 +3177,10 @@ document.addEventListener('click',function(event){
             }
           }
         });
-
         $('exportCopyBtn').addEventListener('click', () => {
           const html = buildExportedHtml();
           copyText(html, 'Full index.html copied! Paste it into GitHub.');
         });
-
         $('exportToggleCodeBtn').addEventListener('click', () => {
           const wrap = $('exportCodeWrap');
           const willShow = wrap.classList.contains('hidden');
@@ -3420,23 +3191,19 @@ document.addEventListener('click',function(event){
             wrap.classList.add('hidden');
           }
         });
-
         $('exportSelectAllBtn').addEventListener('click', () => {
           const ta = $('exportCodeTextarea');
           ta.focus();
           ta.select();
           copyText(ta.value, 'Selected & copied full HTML!');
         });
-
         // Customize Drawer Controls
         $('closeCustomizeBtn').addEventListener('click', closeDrawer);
         $('doneCustomizeBtn').addEventListener('click', closeDrawer);
         $('drawerBackdrop').addEventListener('click', closeDrawer);
-
         document.querySelectorAll('.drawer-tab-btn').forEach((btn) => {
           btn.addEventListener('click', () => switchDrawerTab(btn.dataset.drawerTab));
         });
-
         document.querySelectorAll('.bg-opt-btn').forEach((btn) => {
           btn.addEventListener('click', () => {
             state.bgStyle = btn.dataset.bgBtn;
@@ -3444,7 +3211,6 @@ document.addEventListener('click',function(event){
             renderAll();
           });
         });
-
         // General & Venue Inputs
         const bindField = (id, setter) => {
           const el = $(id);
@@ -3455,7 +3221,6 @@ document.addEventListener('click',function(event){
             renderAll();
           });
         };
-
         bindField('inpBride', (v) => { state.bride = v || 'Aparna'; });
         bindField('inpGroom', (v) => { state.groom = v || 'Suman'; });
         bindField('inpTagline', (v) => { state.tagline = v; });
@@ -3468,24 +3233,20 @@ document.addEventListener('click',function(event){
             saveLocalDraft();
           }
         });
-
         bindField('inpWedDate', (v) => { state.wedding.date = v; });
         bindField('inpWedTime', (v) => { state.wedding.time = v; });
         bindField('inpWedVenue', (v) => { state.wedding.venueName = v; });
         bindField('inpWedAddress', (v) => { state.wedding.venueAddress = v; });
         bindField('inpWedMap', (v) => { state.wedding.mapUrl = v; });
         bindField('inpWedMsg', (v) => { state.wedding.message = v; });
-
         bindField('inpRecDate', (v) => { state.reception.date = v; });
         bindField('inpRecTime', (v) => { state.reception.time = v; });
         bindField('inpRecVenue', (v) => { state.reception.venueName = v; });
         bindField('inpRecAddress', (v) => { state.reception.venueAddress = v; });
         bindField('inpRecMap', (v) => { state.reception.mapUrl = v; });
         bindField('inpRecMsg', (v) => { state.reception.message = v; });
-
         bindField('inpSalutation', (v) => { state.salutation = v; });
         bindField('inpHosts', (v) => { state.hosts = v; });
-
         // Story / Events / Gallery Add Buttons
         $('addStoryBtn').addEventListener('click', () => {
           state.story.push({
@@ -3498,7 +3259,6 @@ document.addEventListener('click',function(event){
           renderStorySection();
           renderStoryEditor();
         });
-
         $('addEventBtn').addEventListener('click', () => {
           state.events.push({
             id: `e_${Date.now()}`,
@@ -3513,7 +3273,6 @@ document.addEventListener('click',function(event){
           renderEventsSection();
           renderEventsEditor();
         });
-
         $('addGalleryBtn').addEventListener('click', () => {
           state.gallery.push({
             id: `g_${Date.now()}`,
@@ -3526,12 +3285,10 @@ document.addEventListener('click',function(event){
           renderGallerySection();
           renderGalleryEditor();
         });
-
         // Backup & Restore JSON
         $('copyJsonBtn').addEventListener('click', () => {
           copyText(JSON.stringify(state, null, 2), 'Config JSON copied!');
         });
-
         $('restoreJsonBtn').addEventListener('click', () => {
           const raw = $('restoreJsonInput').value.trim();
           if (!raw) {
@@ -3550,26 +3307,25 @@ document.addEventListener('click',function(event){
             showToast('Invalid JSON format — please check your pasted text.');
           }
         });
-
         // Two-Tap Safe Reset Defaults (No alert/confirm)
         $('resetDefaultsBtn').addEventListener('click', () => {
           const btn = $('resetDefaultsBtn');
           if (!resetConfirmArmed) {
             resetConfirmArmed = true;
             btn.textContent = 'Tap Again to Confirm';
-            btn.classList.add('border-rose-600', 'text-rose-700');
+            btn.classList.add('border-red-600', 'text-red-700');
             clearTimeout(resetArmTimer);
             resetArmTimer = setTimeout(() => {
               resetConfirmArmed = false;
               btn.textContent = 'Reset Defaults';
-              btn.classList.remove('border-rose-600', 'text-rose-700');
+              btn.classList.remove('border-red-600', 'text-red-700');
             }, 3500);
             return;
           }
           resetConfirmArmed = false;
           clearTimeout(resetArmTimer);
           btn.textContent = 'Reset Defaults';
-          btn.classList.remove('border-rose-600', 'text-rose-700');
+          btn.classList.remove('border-red-600', 'text-red-700');
           state = clone(FALLBACK_DEFAULTS);
           try { localStorage.removeItem(STORAGE_KEY); } catch (e) { /* ignore */ }
           saveLocalDraft();
@@ -3577,16 +3333,32 @@ document.addEventListener('click',function(event){
           populateDrawerInputs();
           showToast('Reset to default template.');
         });
-
         window.addEventListener('resize', syncHeaderOffset);
       }
-
+      function setupScrollLockAndSwipe() {
+        const watched = ['lightboxModal', 'pinModal', 'inviteModal', 'externalLinkModal', 'drawerBackdrop'];
+        const sync = () => {
+          const anyOpen = watched.some((id) => $(id) && !$(id).classList.contains('hidden'));
+          document.body.style.overflow = anyOpen ? 'hidden' : '';
+        };
+        const obs = new MutationObserver(sync);
+        watched.forEach((id) => { if ($(id)) obs.observe($(id), { attributes: true, attributeFilter: ['class'] }); });
+        let sx = 0;
+        const stage = $('lbStage');
+        if (stage) {
+          stage.addEventListener('touchstart', (e) => { sx = e.changedTouches[0].clientX; }, { passive: true });
+          stage.addEventListener('touchend', (e) => {
+            const dx = e.changedTouches[0].clientX - sx;
+            if (Math.abs(dx) > 50) openLightbox(lightboxIndex + (dx < 0 ? 1 : -1));
+          }, { passive: true });
+        }
+      }
       function init() {
+        setupScrollLockAndSwipe();
         bindEvents();
         spawnFallingFlowers();
         renderAll();
         setInterval(updateCountdown, 1000);
-
         // Decide Host Mode vs. Strict Guest Mode cleanly
         if (inSandbox) {
           unlockHostMode(true);
@@ -3594,9 +3366,7 @@ document.addEventListener('click',function(event){
           openPinModal();
         }
       }
-
       init();
     })();
   </script>
-
 </body></html>
