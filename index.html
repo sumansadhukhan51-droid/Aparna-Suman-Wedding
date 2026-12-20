@@ -103,8 +103,8 @@ document.addEventListener('click',function(event){
   <!-- Permanent Baked Configuration (Updated automatically when exporting index.html) -->
   <script id="baked-wedding-config" type="application/json">{
   "version": 4,
-  "exportedAt": 1797749766961,
-  "updatedAt": 1797749766961,
+  "exportedAt": 1797750362675,
+  "updatedAt": 1797750362675,
   "bride": "Aparna",
   "groom": "Suman",
   "tagline": "Joyfully invite you to celebrate their wedding & reception",
@@ -397,6 +397,18 @@ document.addEventListener('click',function(event){
       animation: geoBreathingSpin 85s linear infinite;
       transform-origin: center;
     }
+    @keyframes lotusGentleFloat {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(0, -10px, 0) scale(1.03); }
+    }
+    .lotus-float-a {
+      animation: lotusGentleFloat 14s ease-in-out infinite;
+      transform-origin: center;
+    }
+    .lotus-float-b {
+      animation: lotusGentleFloat 17s ease-in-out -6s infinite;
+      transform-origin: center;
+    }
     .falling-flower-wrap {
       position: absolute;
       top: -48px;
@@ -465,52 +477,180 @@ document.addEventListener('click',function(event){
           <!-- Inner Stepped Diamond & Scalloped Arcs -->
           <path d="M18 72 L72 18 L126 72 L72 126 Z" fill="none" style="stroke: rgb(var(--c-gold-dark));" stroke-width="0.6" stroke-dasharray="3 4" stroke-opacity="0.22"></path>
           <path d="M0 0 Q36 36 0 72 M144 0 Q108 36 144 72 M0 72 Q36 108 0 144 M144 72 Q108 108 144 144" fill="none" style="stroke: rgb(var(--c-rose));" stroke-width="0.6" stroke-opacity="0.2"></path>
-          <!-- Corner Rosette Dots -->
-          <circle cx="0" cy="0" r="3" style="fill: rgb(var(--c-gold));" fill-opacity="0.18"></circle>
-          <circle cx="144" cy="0" r="3" style="fill: rgb(var(--c-gold));" fill-opacity="0.18"></circle>
-          <circle cx="0" cy="144" r="3" style="fill: rgb(var(--c-gold));" fill-opacity="0.18"></circle>
-          <circle cx="144" cy="144" r="3" style="fill: rgb(var(--c-gold));" fill-opacity="0.18"></circle>
-          <!-- Central 8-Pointed Geometric Lotus Star -->
+          <!-- Corner Rosette Lotus Buds -->
+          <circle cx="0" cy="0" r="4.5" fill="none" style="stroke: rgb(var(--c-gold));" stroke-width="0.6" stroke-opacity="0.26"></circle>
+          <circle cx="144" cy="0" r="4.5" fill="none" style="stroke: rgb(var(--c-gold));" stroke-width="0.6" stroke-opacity="0.26"></circle>
+          <circle cx="0" cy="144" r="4.5" fill="none" style="stroke: rgb(var(--c-gold));" stroke-width="0.6" stroke-opacity="0.26"></circle>
+          <circle cx="144" cy="144" r="4.5" fill="none" style="stroke: rgb(var(--c-gold));" stroke-width="0.6" stroke-opacity="0.26"></circle>
+          <circle cx="0" cy="0" r="2" style="fill: rgb(var(--c-gold-dark));" fill-opacity="0.25"></circle>
+          <circle cx="144" cy="0" r="2" style="fill: rgb(var(--c-gold-dark));" fill-opacity="0.25"></circle>
+          <circle cx="0" cy="144" r="2" style="fill: rgb(var(--c-gold-dark));" fill-opacity="0.25"></circle>
+          <circle cx="144" cy="144" r="2" style="fill: rgb(var(--c-gold-dark));" fill-opacity="0.25"></circle>
+          <!-- Central Detailed 8-Petal Blooming Lotus Rosette -->
           <g transform="translate(72 72)">
-            <rect x="-14" y="-14" width="28" height="28" fill="none" style="stroke: rgb(var(--c-gold-dark));" stroke-width="0.7" stroke-opacity="0.24"></rect>
-            <rect x="-14" y="-14" width="28" height="28" transform="rotate(45)" fill="none" style="stroke: rgb(var(--c-gold-dark));" stroke-width="0.7" stroke-opacity="0.24"></rect>
-            <path d="M0 -15 C5 -7 5 7 0 15 C-5 7 -5 -7 0 -15 Z" style="fill: rgb(var(--c-gold));" fill-opacity="0.15"></path>
-            <path d="M-15 0 C-7 -5 7 -5 15 0 C7 5 -7 5 -15 0 Z" style="fill: rgb(var(--c-rose));" fill-opacity="0.15"></path>
-            <circle cx="0" cy="0" r="2.6" style="fill: rgb(var(--c-gold-dark));" fill-opacity="0.32"></circle>
+            <circle r="24" fill="none" style="stroke: rgb(var(--c-gold));" stroke-width="0.55" stroke-dasharray="2 3" stroke-opacity="0.26"></circle>
+            <!-- Outer 8 Pointed Petals -->
+            <g style="fill: rgb(var(--c-gold)); stroke: rgb(var(--c-gold-dark));" fill-opacity="0.11" stroke-width="0.6" stroke-opacity="0.28">
+              <path d="M0 -22 C6 -14 5 -5 0 0 C-5 -5 -6 -14 0 -22 Z"></path>
+              <path d="M0 -22 C6 -14 5 -5 0 0 C-5 -5 -6 -14 0 -22 Z" transform="rotate(45)"></path>
+              <path d="M0 -22 C6 -14 5 -5 0 0 C-5 -5 -6 -14 0 -22 Z" transform="rotate(90)"></path>
+              <path d="M0 -22 C6 -14 5 -5 0 0 C-5 -5 -6 -14 0 -22 Z" transform="rotate(135)"></path>
+              <path d="M0 -22 C6 -14 5 -5 0 0 C-5 -5 -6 -14 0 -22 Z" transform="rotate(180)"></path>
+              <path d="M0 -22 C6 -14 5 -5 0 0 C-5 -5 -6 -14 0 -22 Z" transform="rotate(225)"></path>
+              <path d="M0 -22 C6 -14 5 -5 0 0 C-5 -5 -6 -14 0 -22 Z" transform="rotate(270)"></path>
+              <path d="M0 -22 C6 -14 5 -5 0 0 C-5 -5 -6 -14 0 -22 Z" transform="rotate(315)"></path>
+            </g>
+            <!-- Inner 8 Offset Rose-Tinted Petals -->
+            <g style="fill: rgb(var(--c-rose)); stroke: rgb(var(--c-rose));" fill-opacity="0.16" stroke-width="0.5" stroke-opacity="0.3">
+              <path d="M0 -14 C4 -9 3.5 -3 0 0 C-3.5 -3 -4 -9 0 -14 Z" transform="rotate(22.5)"></path>
+              <path d="M0 -14 C4 -9 3.5 -3 0 0 C-3.5 -3 -4 -9 0 -14 Z" transform="rotate(67.5)"></path>
+              <path d="M0 -14 C4 -9 3.5 -3 0 0 C-3.5 -3 -4 -9 0 -14 Z" transform="rotate(112.5)"></path>
+              <path d="M0 -14 C4 -9 3.5 -3 0 0 C-3.5 -3 -4 -9 0 -14 Z" transform="rotate(157.5)"></path>
+              <path d="M0 -14 C4 -9 3.5 -3 0 0 C-3.5 -3 -4 -9 0 -14 Z" transform="rotate(202.5)"></path>
+              <path d="M0 -14 C4 -9 3.5 -3 0 0 C-3.5 -3 -4 -9 0 -14 Z" transform="rotate(247.5)"></path>
+              <path d="M0 -14 C4 -9 3.5 -3 0 0 C-3.5 -3 -4 -9 0 -14 Z" transform="rotate(292.5)"></path>
+              <path d="M0 -14 C4 -9 3.5 -3 0 0 C-3.5 -3 -4 -9 0 -14 Z" transform="rotate(337.5)"></path>
+            </g>
+            <circle r="4.5" style="fill: rgb(var(--c-ivory)); stroke: rgb(var(--c-gold-dark));" stroke-width="0.65" stroke-opacity="0.4"></circle>
+            <circle r="2" style="fill: rgb(var(--c-gold-dark));" fill-opacity="0.4"></circle>
           </g>
         </pattern>
 
+        <!-- Intricate Multi-Tiered Sacred Blooming Lotus (Padma) -->
+        <symbol id="detailedPadmaLotus" viewBox="0 0 280 230">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Ornate Dotted Alpana Halo Behind Bloom -->
+            <circle cx="140" cy="116" r="96" style="stroke: rgb(var(--c-gold));" stroke-width="0.9" stroke-dasharray="2 6" stroke-opacity="0.55"></circle>
+            <circle cx="140" cy="116" r="82" style="stroke: rgb(var(--c-gold-dark));" stroke-width="0.7" stroke-opacity="0.35"></circle>
+
+            <!-- Rippling Water Rings Beneath -->
+            <ellipse cx="140" cy="186" rx="108" ry="15" style="stroke: rgb(var(--c-gold));" stroke-width="1" stroke-dasharray="8 6" stroke-opacity="0.48"></ellipse>
+            <ellipse cx="140" cy="186" rx="76" ry="9" style="stroke: rgb(var(--c-gold-dark));" stroke-width="0.9" stroke-opacity="0.4"></ellipse>
+
+            <!-- Left & Right Detailed Veined Padma Leaves -->
+            <g style="fill: rgb(var(--c-accent)); stroke: rgb(var(--c-accent));" fill-opacity="0.16" stroke-width="1.2" stroke-opacity="0.65">
+              <path d="M126 174 C82 184 30 174 20 144 C48 134 94 144 126 174 Z"></path>
+              <path d="M122 172 C88 164 56 156 26 146" fill="none" stroke-width="0.9"></path>
+              <path d="M88 165 C76 156 68 148 60 142 M66 159 C56 164 46 167 36 164" fill="none" stroke-width="0.7" stroke-opacity="0.55"></path>
+
+              <path d="M154 174 C198 184 250 174 260 144 C232 134 186 144 154 174 Z"></path>
+              <path d="M158 172 C192 164 224 156 254 146" fill="none" stroke-width="0.9"></path>
+              <path d="M192 165 C204 156 212 148 220 142 M214 159 C224 164 234 167 244 164" fill="none" stroke-width="0.7" stroke-opacity="0.55"></path>
+            </g>
+
+            <!-- Tier 1: Wide Spreading Outer Lotus Petals (Back Layer) -->
+            <g style="fill: rgb(var(--c-gold)); stroke: rgb(var(--c-gold-dark));" fill-opacity="0.16" stroke-width="1.25">
+              <!-- Far Left & Far Right Petals -->
+              <path d="M132 170 C90 174 44 150 28 110 C68 104 110 126 132 170 Z"></path>
+              <path d="M148 170 C190 174 236 150 252 110 C212 104 170 126 148 170 Z"></path>
+              <!-- Outer Mid-Left & Mid-Right Petals -->
+              <path d="M134 168 C94 152 60 116 54 68 C94 74 126 112 134 168 Z"></path>
+              <path d="M146 168 C186 152 220 116 226 68 C186 74 154 112 146 168 Z"></path>
+              <!-- Fine Outer Petal Veins -->
+              <path d="M126 164 C92 150 62 132 38 114 M154 164 C188 150 218 132 242 114" fill="none" stroke-width="0.8" stroke-opacity="0.55"></path>
+              <path d="M130 160 C102 130 80 102 62 76 M150 160 C178 130 200 102 218 76" fill="none" stroke-width="0.8" stroke-opacity="0.55"></path>
+            </g>
+
+            <!-- Tier 2: Sculpted Middle Blooming Petals (Rich Rose-Tinted Layer) -->
+            <g style="fill: rgb(var(--c-rose)); stroke: rgb(var(--c-gold-dark));" fill-opacity="0.24" stroke-width="1.35">
+              <!-- Left & Right Lower Arching Petals -->
+              <path d="M134 168 C92 162 60 132 56 96 C92 98 122 126 134 168 Z"></path>
+              <path d="M146 168 C188 162 220 132 224 96 C188 98 158 126 146 168 Z"></path>
+              <!-- Upper Left & Right Upright Petals -->
+              <path d="M136 166 C102 138 86 92 96 42 C126 62 140 112 136 166 Z"></path>
+              <path d="M144 166 C178 138 194 92 184 42 C154 62 140 112 144 166 Z"></path>
+              <!-- Delicate Inner Contour Lines & Veins -->
+              <path d="M132 158 C108 128 98 92 100 54 M148 158 C172 128 182 92 180 54" fill="none" stroke-width="0.85" stroke-opacity="0.6"></path>
+              <path d="M130 162 C102 148 80 128 66 104 M150 162 C178 148 200 128 214 104" fill="none" stroke-width="0.8" stroke-opacity="0.55"></path>
+            </g>
+
+            <!-- Tier 3: Center Sovereign Petal & Inner Cupped Crown -->
+            <g style="stroke: rgb(var(--c-gold-dark));" stroke-width="1.45">
+              <!-- Center Tall Sacred Petal -->
+              <path d="M140 24 C164 60 168 122 140 168 C112 122 116 60 140 24 Z" style="fill: rgb(var(--c-ivory));" fill-opacity="0.82"></path>
+              <path d="M140 24 C164 60 168 122 140 168 C112 122 116 60 140 24 Z" style="fill: rgb(var(--c-rose));" fill-opacity="0.22"></path>
+              <!-- Inner Filigree Arch inside Center Petal -->
+              <path d="M140 38 C154 68 156 114 140 154 C124 114 126 68 140 38 Z" fill="none" stroke-width="0.85" stroke-opacity="0.55"></path>
+              <path d="M140 34 V156" fill="none" stroke-width="0.8" stroke-opacity="0.5"></path>
+              <!-- Foreground Cupped Side Petals -->
+              <path d="M138 170 C112 154 100 124 110 92 C128 108 138 138 138 170 Z" style="fill: rgb(var(--c-ivory));" fill-opacity="0.72" stroke-width="1.25"></path>
+              <path d="M142 170 C168 154 180 124 170 92 C152 108 142 138 142 170 Z" style="fill: rgb(var(--c-ivory));" fill-opacity="0.72" stroke-width="1.25"></path>
+            </g>
+
+            <!-- Radiant Golden Stamen & Seed Pod Crown (Karnika) -->
+            <g style="stroke: rgb(var(--c-gold-dark)); fill: rgb(var(--c-gold-dark));">
+              <path d="M122 162 Q140 150 158 162 Q140 176 122 162 Z" style="fill: rgb(var(--c-gold));" fill-opacity="0.45" stroke-width="1.2"></path>
+              <!-- Radiating Stamen Filaments -->
+              <path d="M140 154 V134 M133 155 L125 138 M147 155 L155 138 M126 158 L115 145 M154 158 L165 145" fill="none" stroke-width="0.95" stroke-opacity="0.8"></path>
+              <circle cx="140" cy="132" r="2.2" stroke="none"></circle>
+              <circle cx="124" cy="136" r="1.9" stroke="none"></circle>
+              <circle cx="156" cy="136" r="1.9" stroke="none"></circle>
+              <circle cx="114" cy="144" r="1.7" stroke="none"></circle>
+              <circle cx="166" cy="144" r="1.7" stroke="none"></circle>
+              <circle cx="134" cy="162" r="1.6" stroke="none"></circle>
+              <circle cx="140" cy="164" r="1.8" stroke="none"></circle>
+              <circle cx="146" cy="162" r="1.6" stroke="none"></circle>
+            </g>
+
+            <!-- Bengali Alpana Pearl Accents Along Tips -->
+            <g style="fill: rgb(var(--c-gold-dark));" fill-opacity="0.72">
+              <circle cx="140" cy="16" r="2.4"></circle>
+              <circle cx="94" cy="34" r="2"></circle>
+              <circle cx="186" cy="34" r="2"></circle>
+              <circle cx="48" cy="62" r="1.8"></circle>
+              <circle cx="232" cy="62" r="1.8"></circle>
+              <circle cx="22" cy="105" r="1.6"></circle>
+              <circle cx="258" cy="105" r="1.6"></circle>
+            </g>
+          </g>
+        </symbol>
+
+        <!-- Richly Detailed Rotating Alpana Lotus Mandala -->
         <symbol id="alpanaMandala" viewBox="0 0 320 320">
           <g transform="translate(160 160)" fill="none" style="stroke: rgb(var(--c-gold-dark));">
-            <circle r="150" stroke-width="1.3" stroke-opacity="0.55"></circle>
-            <circle r="138" stroke-width="1.2" stroke-dasharray="4 6" stroke-opacity="0.6"></circle>
-            <circle r="110" stroke-width="1.3" stroke-opacity="0.65"></circle>
-            <circle r="72" stroke-width="1.2" stroke-opacity="0.65"></circle>
-            <circle r="28" stroke-width="1.3" stroke-opacity="0.75"></circle>
-            <circle r="8" style="fill: rgb(var(--c-gold));" fill-opacity="0.6" stroke="none"></circle>
-            <g stroke-width="1.2" stroke-opacity="0.6">
-              <path d="M0 -110 C20 -126 14 -144 0 -150 C-14 -144 -20 -126 0 -110 Z"></path>
-              <path d="M0 -110 C20 -126 14 -144 0 -150 C-14 -144 -20 -126 0 -110 Z" transform="rotate(30)"></path>
-              <path d="M0 -110 C20 -126 14 -144 0 -150 C-14 -144 -20 -126 0 -110 Z" transform="rotate(60)"></path>
-              <path d="M0 -110 C20 -126 14 -144 0 -150 C-14 -144 -20 -126 0 -110 Z" transform="rotate(90)"></path>
-              <path d="M0 -110 C20 -126 14 -144 0 -150 C-14 -144 -20 -126 0 -110 Z" transform="rotate(120)"></path>
-              <path d="M0 -110 C20 -126 14 -144 0 -150 C-14 -144 -20 -126 0 -110 Z" transform="rotate(150)"></path>
-              <path d="M0 -110 C20 -126 14 -144 0 -150 C-14 -144 -20 -126 0 -110 Z" transform="rotate(180)"></path>
-              <path d="M0 -110 C20 -126 14 -144 0 -150 C-14 -144 -20 -126 0 -110 Z" transform="rotate(210)"></path>
-              <path d="M0 -110 C20 -126 14 -144 0 -150 C-14 -144 -20 -126 0 -110 Z" transform="rotate(240)"></path>
-              <path d="M0 -110 C20 -126 14 -144 0 -150 C-14 -144 -20 -126 0 -110 Z" transform="rotate(270)"></path>
-              <path d="M0 -110 C20 -126 14 -144 0 -150 C-14 -144 -20 -126 0 -110 Z" transform="rotate(300)"></path>
-              <path d="M0 -110 C20 -126 14 -144 0 -150 C-14 -144 -20 -126 0 -110 Z" transform="rotate(330)"></path>
+            <circle r="152" stroke-width="1.3" stroke-opacity="0.55"></circle>
+            <circle r="142" stroke-width="1.3" stroke-dasharray="3 6" stroke-opacity="0.65"></circle>
+            <circle r="114" stroke-width="1.3" stroke-opacity="0.65"></circle>
+            <circle r="74" stroke-width="1.2" stroke-opacity="0.65"></circle>
+            <circle r="38" stroke-width="1.1" stroke-dasharray="2 4" stroke-opacity="0.7"></circle>
+            <circle r="22" stroke-width="1.3" style="fill: rgb(var(--c-gold));" fill-opacity="0.16"></circle>
+            <circle r="7" style="fill: rgb(var(--c-gold-dark));" fill-opacity="0.65" stroke="none"></circle>
+            <!-- Outer 12 Scalloped Lotus Petals with Midribs & Tip Beads -->
+            <g stroke-width="1.2" stroke-opacity="0.65">
+              <g><path d="M0 -114 C22 -128 15 -146 0 -152 C-15 -146 -22 -128 0 -114 Z"></path><path d="M0 -116 V-146" stroke-width="0.75"></path><circle cx="0" cy="-136" r="2" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle></g>
+              <g transform="rotate(30)"><path d="M0 -114 C22 -128 15 -146 0 -152 C-15 -146 -22 -128 0 -114 Z"></path><path d="M0 -116 V-146" stroke-width="0.75"></path><circle cx="0" cy="-136" r="2" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle></g>
+              <g transform="rotate(60)"><path d="M0 -114 C22 -128 15 -146 0 -152 C-15 -146 -22 -128 0 -114 Z"></path><path d="M0 -116 V-146" stroke-width="0.75"></path><circle cx="0" cy="-136" r="2" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle></g>
+              <g transform="rotate(90)"><path d="M0 -114 C22 -128 15 -146 0 -152 C-15 -146 -22 -128 0 -114 Z"></path><path d="M0 -116 V-146" stroke-width="0.75"></path><circle cx="0" cy="-136" r="2" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle></g>
+              <g transform="rotate(120)"><path d="M0 -114 C22 -128 15 -146 0 -152 C-15 -146 -22 -128 0 -114 Z"></path><path d="M0 -116 V-146" stroke-width="0.75"></path><circle cx="0" cy="-136" r="2" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle></g>
+              <g transform="rotate(150)"><path d="M0 -114 C22 -128 15 -146 0 -152 C-15 -146 -22 -128 0 -114 Z"></path><path d="M0 -116 V-146" stroke-width="0.75"></path><circle cx="0" cy="-136" r="2" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle></g>
+              <g transform="rotate(180)"><path d="M0 -114 C22 -128 15 -146 0 -152 C-15 -146 -22 -128 0 -114 Z"></path><path d="M0 -116 V-146" stroke-width="0.75"></path><circle cx="0" cy="-136" r="2" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle></g>
+              <g transform="rotate(210)"><path d="M0 -114 C22 -128 15 -146 0 -152 C-15 -146 -22 -128 0 -114 Z"></path><path d="M0 -116 V-146" stroke-width="0.75"></path><circle cx="0" cy="-136" r="2" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle></g>
+              <g transform="rotate(240)"><path d="M0 -114 C22 -128 15 -146 0 -152 C-15 -146 -22 -128 0 -114 Z"></path><path d="M0 -116 V-146" stroke-width="0.75"></path><circle cx="0" cy="-136" r="2" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle></g>
+              <g transform="rotate(270)"><path d="M0 -114 C22 -128 15 -146 0 -152 C-15 -146 -22 -128 0 -114 Z"></path><path d="M0 -116 V-146" stroke-width="0.75"></path><circle cx="0" cy="-136" r="2" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle></g>
+              <g transform="rotate(300)"><path d="M0 -114 C22 -128 15 -146 0 -152 C-15 -146 -22 -128 0 -114 Z"></path><path d="M0 -116 V-146" stroke-width="0.75"></path><circle cx="0" cy="-136" r="2" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle></g>
+              <g transform="rotate(330)"><path d="M0 -114 C22 -128 15 -146 0 -152 C-15 -146 -22 -128 0 -114 Z"></path><path d="M0 -116 V-146" stroke-width="0.75"></path><circle cx="0" cy="-136" r="2" style="fill: rgb(var(--c-gold-dark));" stroke="none"></circle></g>
             </g>
-            <g stroke-width="1.2" style="fill: rgb(var(--c-rose));" fill-opacity="0.16">
-              <path d="M0 -36 C18 -58 16 -86 0 -104 C-16 -86 -18 -58 0 -36 Z"></path>
-              <path d="M0 -36 C18 -58 16 -86 0 -104 C-16 -86 -18 -58 0 -36 Z" transform="rotate(45)"></path>
-              <path d="M0 -36 C18 -58 16 -86 0 -104 C-16 -86 -18 -58 0 -36 Z" transform="rotate(90)"></path>
-              <path d="M0 -36 C18 -58 16 -86 0 -104 C-16 -86 -18 -58 0 -36 Z" transform="rotate(135)"></path>
-              <path d="M0 -36 C18 -58 16 -86 0 -104 C-16 -86 -18 -58 0 -36 Z" transform="rotate(180)"></path>
-              <path d="M0 -36 C18 -58 16 -86 0 -104 C-16 -86 -18 -58 0 -36 Z" transform="rotate(225)"></path>
-              <path d="M0 -36 C18 -58 16 -86 0 -104 C-16 -86 -18 -58 0 -36 Z" transform="rotate(270)"></path>
-              <path d="M0 -36 C18 -58 16 -86 0 -104 C-16 -86 -18 -58 0 -36 Z" transform="rotate(315)"></path>
+            <!-- Middle 8 Double-Lined Padma Lotus Petals -->
+            <g stroke-width="1.25" style="fill: rgb(var(--c-rose));" fill-opacity="0.18">
+              <g><path d="M0 -34 C22 -58 20 -88 0 -108 C-20 -88 -22 -58 0 -34 Z"></path><path d="M0 -46 C12 -64 10 -84 0 -98 C-10 -84 -12 -64 0 -46 Z" fill="none" stroke-width="0.85"></path></g>
+              <g transform="rotate(45)"><path d="M0 -34 C22 -58 20 -88 0 -108 C-20 -88 -22 -58 0 -34 Z"></path><path d="M0 -46 C12 -64 10 -84 0 -98 C-10 -84 -12 -64 0 -46 Z" fill="none" stroke-width="0.85"></path></g>
+              <g transform="rotate(90)"><path d="M0 -34 C22 -58 20 -88 0 -108 C-20 -88 -22 -58 0 -34 Z"></path><path d="M0 -46 C12 -64 10 -84 0 -98 C-10 -84 -12 -64 0 -46 Z" fill="none" stroke-width="0.85"></path></g>
+              <g transform="rotate(135)"><path d="M0 -34 C22 -58 20 -88 0 -108 C-20 -88 -22 -58 0 -34 Z"></path><path d="M0 -46 C12 -64 10 -84 0 -98 C-10 -84 -12 -64 0 -46 Z" fill="none" stroke-width="0.85"></path></g>
+              <g transform="rotate(180)"><path d="M0 -34 C22 -58 20 -88 0 -108 C-20 -88 -22 -58 0 -34 Z"></path><path d="M0 -46 C12 -64 10 -84 0 -98 C-10 -84 -12 -64 0 -46 Z" fill="none" stroke-width="0.85"></path></g>
+              <g transform="rotate(225)"><path d="M0 -34 C22 -58 20 -88 0 -108 C-20 -88 -22 -58 0 -34 Z"></path><path d="M0 -46 C12 -64 10 -84 0 -98 C-10 -84 -12 -64 0 -46 Z" fill="none" stroke-width="0.85"></path></g>
+              <g transform="rotate(270)"><path d="M0 -34 C22 -58 20 -88 0 -108 C-20 -88 -22 -58 0 -34 Z"></path><path d="M0 -46 C12 -64 10 -84 0 -98 C-10 -84 -12 -64 0 -46 Z" fill="none" stroke-width="0.85"></path></g>
+              <g transform="rotate(315)"><path d="M0 -34 C22 -58 20 -88 0 -108 C-20 -88 -22 -58 0 -34 Z"></path><path d="M0 -46 C12 -64 10 -84 0 -98 C-10 -84 -12 -64 0 -46 Z" fill="none" stroke-width="0.85"></path></g>
+            </g>
+            <!-- Inner 8 Offset Gold Lotus Petals -->
+            <g stroke-width="1" style="fill: rgb(var(--c-gold));" fill-opacity="0.16" transform="rotate(22.5)">
+              <path d="M0 -22 C11 -38 10 -56 0 -70 C-10 -56 -11 -38 0 -22 Z"></path>
+              <path d="M0 -22 C11 -38 10 -56 0 -70 C-10 -56 -11 -38 0 -22 Z" transform="rotate(45)"></path>
+              <path d="M0 -22 C11 -38 10 -56 0 -70 C-10 -56 -11 -38 0 -22 Z" transform="rotate(90)"></path>
+              <path d="M0 -22 C11 -38 10 -56 0 -70 C-10 -56 -11 -38 0 -22 Z" transform="rotate(135)"></path>
+              <path d="M0 -22 C11 -38 10 -56 0 -70 C-10 -56 -11 -38 0 -22 Z" transform="rotate(180)"></path>
+              <path d="M0 -22 C11 -38 10 -56 0 -70 C-10 -56 -11 -38 0 -22 Z" transform="rotate(225)"></path>
+              <path d="M0 -22 C11 -38 10 -56 0 -70 C-10 -56 -11 -38 0 -22 Z" transform="rotate(270)"></path>
+              <path d="M0 -22 C11 -38 10 -56 0 -70 C-10 -56 -11 -38 0 -22 Z" transform="rotate(315)"></path>
             </g>
           </g>
         </symbol>
@@ -548,13 +688,30 @@ document.addEventListener('click',function(event){
           </g>
         </symbol>
 
+        <!-- Ornate Multi-Petal Paan Pata & Padma Lotus Crest -->
         <symbol id="paanLotusCrest" viewBox="0 0 120 84">
           <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M56 62 C26 60 12 38 16 18 C36 20 52 36 56 62 Z" style="fill: rgb(var(--c-accent)); stroke: rgb(var(--c-accent));" fill-opacity="0.16" stroke-width="1.2" stroke-opacity="0.6"></path>
-            <path d="M64 62 C94 60 108 38 104 18 C84 20 68 36 64 62 Z" style="fill: rgb(var(--c-accent)); stroke: rgb(var(--c-accent));" fill-opacity="0.16" stroke-width="1.2" stroke-opacity="0.6"></path>
-            <path d="M60 12 C72 26 74 48 60 64 C46 48 48 26 60 12 Z" style="fill: rgb(var(--c-rose)); stroke: rgb(var(--c-gold-dark));" fill-opacity="0.32" stroke-width="1.3"></path>
-            <path d="M24 70 H96" style="stroke: rgb(var(--c-gold));" stroke-width="1.1" stroke-opacity="0.65"></path>
-            <circle cx="60" cy="70" r="2.8" style="fill: rgb(var(--c-gold-dark));"></circle>
+            <!-- Veined Paan Pata Leaves -->
+            <path d="M54 64 C24 66 8 46 12 24 C34 26 48 42 54 64 Z" style="fill: rgb(var(--c-accent)); stroke: rgb(var(--c-accent));" fill-opacity="0.16" stroke-width="1.15" stroke-opacity="0.65"></path>
+            <path d="M50 61 C36 50 24 38 15 27" style="stroke: rgb(var(--c-accent));" stroke-width="0.7" stroke-opacity="0.5"></path>
+            <path d="M66 64 C96 66 112 46 108 24 C86 26 72 42 66 64 Z" style="fill: rgb(var(--c-accent)); stroke: rgb(var(--c-accent));" fill-opacity="0.16" stroke-width="1.15" stroke-opacity="0.65"></path>
+            <path d="M70 61 C84 50 96 38 105 27" style="stroke: rgb(var(--c-accent));" stroke-width="0.7" stroke-opacity="0.5"></path>
+            <!-- Outer Spreading Lotus Petals -->
+            <path d="M57 62 C38 52 28 36 32 18 C46 24 56 40 57 62 Z" style="fill: rgb(var(--c-gold)); stroke: rgb(var(--c-gold-dark));" fill-opacity="0.22" stroke-width="1.1"></path>
+            <path d="M63 62 C82 52 92 36 88 18 C74 24 64 40 63 62 Z" style="fill: rgb(var(--c-gold)); stroke: rgb(var(--c-gold-dark));" fill-opacity="0.22" stroke-width="1.1"></path>
+            <!-- Inner Curved Lotus Petals -->
+            <path d="M58 63 C44 48 42 28 48 13 C58 24 62 42 58 63 Z" style="fill: rgb(var(--c-rose)); stroke: rgb(var(--c-gold-dark));" fill-opacity="0.32" stroke-width="1.15"></path>
+            <path d="M62 63 C76 48 78 28 72 13 C62 24 58 42 62 63 Z" style="fill: rgb(var(--c-rose)); stroke: rgb(var(--c-gold-dark));" fill-opacity="0.32" stroke-width="1.15"></path>
+            <!-- Sovereign Center Petal -->
+            <path d="M60 8 C70 24 72 48 60 64 C48 48 50 24 60 8 Z" style="fill: rgb(var(--c-ivory)); stroke: rgb(var(--c-gold-dark));" fill-opacity="0.88" stroke-width="1.25"></path>
+            <path d="M60 8 C70 24 72 48 60 64 C48 48 50 24 60 8 Z" style="fill: rgb(var(--c-rose));" fill-opacity="0.28" stroke="none"></path>
+            <path d="M60 15 V58" style="stroke: rgb(var(--c-gold-dark));" stroke-width="0.7" stroke-opacity="0.55"></path>
+            <!-- Decorative Base Line & Alpana Pearls -->
+            <path d="M22 72 H98" style="stroke: rgb(var(--c-gold));" stroke-width="1.1" stroke-opacity="0.65"></path>
+            <circle cx="60" cy="72" r="2.8" style="fill: rgb(var(--c-gold-dark));"></circle>
+            <circle cx="48" cy="72" r="1.5" style="fill: rgb(var(--c-gold));"></circle>
+            <circle cx="72" cy="72" r="1.5" style="fill: rgb(var(--c-gold));"></circle>
+            <circle cx="60" cy="4" r="1.6" style="fill: rgb(var(--c-gold-dark));"></circle>
           </g>
         </symbol>
 
@@ -617,6 +774,19 @@ document.addEventListener('click',function(event){
 
     <svg class="bg-grand-only absolute -bottom-32 -right-32 sm:-bottom-40 sm:-right-40 w-[300px] h-[300px] sm:w-[440px] sm:h-[440px] opacity-[0.22] alpana-spin-reverse" viewBox="0 0 320 320">
       <use href="#alpanaMandala" width="320" height="320"></use>
+    </svg>
+
+    <!-- Prominent Detailed Blooming Padma Lotuses in Background -->
+    <svg class="bg-classic-up absolute top-[14%] -left-14 sm:left-4 w-[180px] sm:w-[250px] h-auto opacity-[0.30] lotus-float-a" viewBox="0 0 280 230">
+      <use href="#detailedPadmaLotus" width="280" height="230"></use>
+    </svg>
+
+    <svg class="bg-classic-up absolute top-[40%] -right-14 sm:right-4 w-[190px] sm:w-[265px] h-auto opacity-[0.30] lotus-float-b" viewBox="0 0 280 230">
+      <use href="#detailedPadmaLotus" width="280" height="230"></use>
+    </svg>
+
+    <svg class="bg-grand-only absolute bottom-[12%] left-[8%] w-[165px] sm:w-[235px] h-auto opacity-[0.25] lotus-float-b" viewBox="0 0 280 230">
+      <use href="#detailedPadmaLotus" width="280" height="230"></use>
     </svg>
   </div>
 
@@ -746,7 +916,7 @@ document.addEventListener('click',function(event){
         <a href="#venue" class="hover:text-gold-dark transition">Venue</a>
       </nav>
 
-      <button id="mobileMenuBtn" type="button" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-gold/35 bg-ivory text-charcoal hover:bg-champagne transition" aria-expanded="true" aria-controls="mobileNav" aria-label="Toggle navigation">
+      <button id="mobileMenuBtn" type="button" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-gold/35 bg-ivory text-charcoal hover:bg-champagne transition" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation">
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
           <line x1="4" y1="7" x2="20" y2="7"></line>
           <line x1="4" y1="12" x2="20" y2="12"></line>
@@ -755,7 +925,7 @@ document.addEventListener('click',function(event){
       </button>
     </div>
 
-    <nav id="mobileNav" class="md:hidden border-t border-gold/20 bg-ivory/95 px-4 py-3 hidden" aria-label="Mobile navigation">
+    <nav id="mobileNav" class="hidden md:hidden border-t border-gold/20 bg-ivory/95 px-4 py-3" aria-label="Mobile navigation">
       <div class="grid grid-cols-3 gap-2 text-center text-xs font-semibold uppercase tracking-wider text-charcoal-soft">
         <a href="#invitation" class="mobile-nav-link py-2 rounded-xl hover:bg-champagne">Invitation</a>
         <a href="#story" class="mobile-nav-link py-2 rounded-xl hover:bg-champagne">Story</a>
@@ -805,15 +975,15 @@ document.addEventListener('click',function(event){
               <div class="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-charcoal-muted mt-1.5">Days</div>
             </div>
             <div class="rounded-2xl bg-champagne/80 border border-gold/25 py-3 px-1">
-              <div id="cdHours" class="font-serif text-3xl sm:text-4xl font-bold text-gold-dark leading-none">06</div>
+              <div id="cdHours" class="font-serif text-3xl sm:text-4xl font-bold text-gold-dark leading-none">05</div>
               <div class="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-charcoal-muted mt-1.5">Hours</div>
             </div>
             <div class="rounded-2xl bg-champagne/80 border border-gold/25 py-3 px-1">
-              <div id="cdMinutes" class="font-serif text-3xl sm:text-4xl font-bold text-gold-dark leading-none">03</div>
+              <div id="cdMinutes" class="font-serif text-3xl sm:text-4xl font-bold text-gold-dark leading-none">53</div>
               <div class="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-charcoal-muted mt-1.5">Mins</div>
             </div>
             <div class="rounded-2xl bg-champagne/80 border border-gold/25 py-3 px-1">
-              <div id="cdSeconds" class="font-serif text-3xl sm:text-4xl font-bold text-gold-dark leading-none">53</div>
+              <div id="cdSeconds" class="font-serif text-3xl sm:text-4xl font-bold text-gold-dark leading-none">57</div>
               <div class="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-charcoal-muted mt-1.5">Secs</div>
             </div>
           </div>
@@ -890,7 +1060,7 @@ document.addEventListener('click',function(event){
               <p id="letterHosts" class="font-serif text-xl sm:text-2xl font-semibold text-charcoal mt-1">Aparna, Suman &amp; Their Families</p>
 
               <div class="mt-7 flex flex-wrap items-center justify-center gap-2.5">
-                <a id="letterMapsBtn" href="https://www.google.com/maps/search/?api=1&amp;query=Heritage%20Courtyard%20Conservatory%2C%2014%20Ballygunge%20Circular%20Road%2C%20Kolkata" rel="noopener" class="rounded-full bg-gold-dark px-5 py-2.5 text-xs sm:text-sm font-semibold text-white hover:bg-accent transition">
+                <a id="letterMapsBtn" href="https://www.google.com/maps/search/?api=1&amp;query=Heritage%20Courtyard%20Conservatory%2C%2014%20Ballygunge%20Circular%20Road%2C%20Kolkata" target="_blank" rel="noopener noreferrer" class="rounded-full bg-gold-dark px-5 py-2.5 text-xs sm:text-sm font-semibold text-white hover:bg-accent transition">
                   Open in Google Maps
                 </a>
                 <a id="letterGcalBtn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Aparna+%26+Suman+%E2%80%94+Wedding+Ceremony&amp;dates=20270129T183000%2F20270129T220000&amp;details=Together+with+our+families%2C+we+joyfully+invite+you+to+witness+our+Subho+Bibaho+ceremony+as+we+exchange+vows+and+begin+a+new+chapter+surrounded+by+the+people+we+love+most.%0A%0AGoogle+Maps%3A+https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DHeritage%2520Courtyard%2520Conservatory%252C%252014%2520Ballygunge%2520Circular%2520Road%252C%2520Kolkata&amp;location=Heritage+Courtyard+Conservatory%2C+14+Ballygunge+Circular+Road%2C+Kolkata" target="_blank" rel="noopener noreferrer" class="rounded-full border border-gold/50 bg-ivory px-4 py-2.5 text-xs sm:text-sm font-semibold text-charcoal hover:bg-champagne transition">
@@ -957,7 +1127,7 @@ document.addEventListener('click',function(event){
               <h3 class="font-serif text-2xl font-semibold text-charcoal">Gaye Holud &amp; Morning Blessings</h3>
               <p class="text-sm text-charcoal-soft leading-relaxed">Turmeric blessings, marigold garlands, folk music, and festive morning sweets with both families.</p>
             </div>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Heritage%20Courtyard%20Conservatory%2C%2014%20Ballygunge%20Circular%20Road%2C%20Kolkata" class="shrink-0 self-start sm:self-center rounded-full border border-gold/50 bg-ivory px-4 py-2 text-xs font-semibold text-charcoal hover:bg-champagne transition">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Heritage%20Courtyard%20Conservatory%2C%2014%20Ballygunge%20Circular%20Road%2C%20Kolkata" target="_blank" rel="noopener noreferrer" class="event-dir-link shrink-0 self-start sm:self-center rounded-full border border-gold/50 bg-ivory px-4 py-2 text-xs font-semibold text-charcoal hover:bg-champagne transition">
               Directions
             </a>
           </article><article class="rounded-[24px] border border-gold/30 frosted-card editorial-shadow p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -971,7 +1141,7 @@ document.addEventListener('click',function(event){
               <h3 class="font-serif text-2xl font-semibold text-charcoal">Subho Drishti &amp; Wedding Ceremony</h3>
               <p class="text-sm text-charcoal-soft leading-relaxed">Join us for Saat Paak, Mala Badal, and Sindoor Daan followed by a traditional Bengali wedding feast.</p>
             </div>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Heritage%20Courtyard%20Conservatory%2C%2014%20Ballygunge%20Circular%20Road%2C%20Kolkata" class="shrink-0 self-start sm:self-center rounded-full border border-gold/50 bg-ivory px-4 py-2 text-xs font-semibold text-charcoal hover:bg-champagne transition">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Heritage%20Courtyard%20Conservatory%2C%2014%20Ballygunge%20Circular%20Road%2C%20Kolkata" target="_blank" rel="noopener noreferrer" class="event-dir-link shrink-0 self-start sm:self-center rounded-full border border-gold/50 bg-ivory px-4 py-2 text-xs font-semibold text-charcoal hover:bg-champagne transition">
               Directions
             </a>
           </article><article class="rounded-[24px] border border-gold/30 frosted-card editorial-shadow p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -985,7 +1155,7 @@ document.addEventListener('click',function(event){
               <h3 class="font-serif text-2xl font-semibold text-charcoal">Boubhat &amp; Grand Reception</h3>
               <p class="text-sm text-charcoal-soft leading-relaxed">An evening of music, warmth, heartfelt toasts, and celebratory Bengali dining.</p>
             </div>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=The%20Royal%20Orchid%20Banquet%2C%2048%20Park%20Circus%20Avenue%2C%20Kolkata" class="shrink-0 self-start sm:self-center rounded-full border border-gold/50 bg-ivory px-4 py-2 text-xs font-semibold text-charcoal hover:bg-champagne transition">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=The%20Royal%20Orchid%20Banquet%2C%2048%20Park%20Circus%20Avenue%2C%20Kolkata" target="_blank" rel="noopener noreferrer" class="event-dir-link shrink-0 self-start sm:self-center rounded-full border border-gold/50 bg-ivory px-4 py-2 text-xs font-semibold text-charcoal hover:bg-champagne transition">
               Directions
             </a>
           </article></div>
@@ -1072,7 +1242,7 @@ document.addEventListener('click',function(event){
             <p id="venueAddressDisplay" class="text-sm sm:text-base text-charcoal-soft mt-2">14 Ballygunge Circular Road, Kolkata</p>
             <p id="venueDateTimeDisplay" class="text-xs sm:text-sm font-semibold text-accent mt-3">Friday, 29th January 2027 • 6:30 PM</p>
             <div class="mt-6 flex flex-wrap items-center justify-center md:justify-start gap-2.5">
-              <a id="venueMapsBtn" href="https://www.google.com/maps/search/?api=1&amp;query=Heritage%20Courtyard%20Conservatory%2C%2014%20Ballygunge%20Circular%20Road%2C%20Kolkata" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-gold-dark px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-accent transition">
+              <a id="venueMapsBtn" href="https://www.google.com/maps/search/?api=1&amp;query=Heritage%20Courtyard%20Conservatory%2C%2014%20Ballygunge%20Circular%20Road%2C%20Kolkata" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-gold-dark px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-accent transition">
                 Open in Google Maps
               </a>
               <button id="venueCopyMapBtn" type="button" class="inline-flex items-center gap-1.5 rounded-full border border-gold/55 bg-ivory px-4 py-3 text-xs sm:text-sm font-semibold text-charcoal hover:bg-champagne transition">
@@ -1169,9 +1339,12 @@ document.addEventListener('click',function(event){
               <button type="button" data-copy-link="https://sumansadhukhan51-droid.github.io/Aparna-Suman-Wedding/?invite=wedding" class="copy-guest-link-btn rounded-full bg-gold-dark text-white px-4 py-1.5 text-xs font-bold hover:bg-accent transition">
                 Copy Guest Link
               </button>
-              <a href="https://wa.me/?text=You%20are%20warmly%20invited%20to%20the%20Wedding%20(Subho%20Bibaho)%20of%20Aparna%20%26%20Suman!%0A%0ADate%3A%20Friday%2C%2029th%20January%202027%0ATime%3A%206%3A30%20PM%0AVenue%3A%20Heritage%20Courtyard%20Conservatory%2C%2014%20Ballygunge%20Circular%20Road%2C%20Kolkata%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DHeritage%2520Courtyard%2520Conservatory%252C%252014%2520Ballygunge%2520Circular%2520Road%252C%2520Kolkata%0A%0AOpen%20Invitation%20Card%3A%0Ahttps%3A%2F%2Fsumansadhukhan51-droid.github.io%2FAparna-Suman-Wedding%2F%3Finvite%3Dwedding" target="_blank" rel="noopener noreferrer" class="rounded-full border border-emerald-700 bg-emerald-50 text-emerald-900 px-4 py-1.5 text-xs font-bold hover:bg-emerald-100 transition">
+              <a href="https://api.whatsapp.com/send?text=You%20are%20warmly%20invited%20to%20the%20Wedding%20(Subho%20Bibaho)%20of%20Aparna%20%26%20Suman!%0A%0ADate%3A%20Friday%2C%2029th%20January%202027%0ATime%3A%206%3A30%20PM%0AVenue%3A%20Heritage%20Courtyard%20Conservatory%2C%2014%20Ballygunge%20Circular%20Road%2C%20Kolkata%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DHeritage%2520Courtyard%2520Conservatory%252C%252014%2520Ballygunge%2520Circular%2520Road%252C%2520Kolkata%0A%0AOpen%20Invitation%20Card%3A%0Ahttps%3A%2F%2Fsumansadhukhan51-droid.github.io%2FAparna-Suman-Wedding%2F%3Finvite%3Dwedding" target="_blank" rel="noopener noreferrer" class="wa-share-link rounded-full border border-emerald-700 bg-emerald-50 text-emerald-900 px-4 py-1.5 text-xs font-bold hover:bg-emerald-100 transition">
                 Share on WhatsApp
               </a>
+              <button type="button" class="copy-wa-msg-btn rounded-full border border-gold/50 bg-ivory text-charcoal px-3.5 py-1.5 text-xs font-semibold hover:bg-champagne transition">
+                Copy Message
+              </button>
             </div>
           </div><div class="rounded-2xl border border-gold/35 bg-champagne/35 p-4 space-y-2.5">
             <div class="flex items-start justify-between gap-2">
@@ -1188,9 +1361,12 @@ document.addEventListener('click',function(event){
               <button type="button" data-copy-link="https://sumansadhukhan51-droid.github.io/Aparna-Suman-Wedding/?invite=reception" class="copy-guest-link-btn rounded-full bg-gold-dark text-white px-4 py-1.5 text-xs font-bold hover:bg-accent transition">
                 Copy Guest Link
               </button>
-              <a href="https://wa.me/?text=You%20are%20warmly%20invited%20to%20the%20Wedding%20Reception%20(Boubhat)%20of%20Aparna%20%26%20Suman!%0A%0ADate%3A%20Sunday%2C%2031st%20January%202027%0ATime%3A%207%3A00%20PM%0AVenue%3A%20The%20Royal%20Orchid%20Banquet%2C%2048%20Park%20Circus%20Avenue%2C%20Kolkata%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DThe%2520Royal%2520Orchid%2520Banquet%252C%252048%2520Park%2520Circus%2520Avenue%252C%2520Kolkata%0A%0AOpen%20Invitation%20Card%3A%0Ahttps%3A%2F%2Fsumansadhukhan51-droid.github.io%2FAparna-Suman-Wedding%2F%3Finvite%3Dreception" target="_blank" rel="noopener noreferrer" class="rounded-full border border-emerald-700 bg-emerald-50 text-emerald-900 px-4 py-1.5 text-xs font-bold hover:bg-emerald-100 transition">
+              <a href="https://api.whatsapp.com/send?text=You%20are%20warmly%20invited%20to%20the%20Wedding%20Reception%20(Boubhat)%20of%20Aparna%20%26%20Suman!%0A%0ADate%3A%20Sunday%2C%2031st%20January%202027%0ATime%3A%207%3A00%20PM%0AVenue%3A%20The%20Royal%20Orchid%20Banquet%2C%2048%20Park%20Circus%20Avenue%2C%20Kolkata%0AMap%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DThe%2520Royal%2520Orchid%2520Banquet%252C%252048%2520Park%2520Circus%2520Avenue%252C%2520Kolkata%0A%0AOpen%20Invitation%20Card%3A%0Ahttps%3A%2F%2Fsumansadhukhan51-droid.github.io%2FAparna-Suman-Wedding%2F%3Finvite%3Dreception" target="_blank" rel="noopener noreferrer" class="wa-share-link rounded-full border border-emerald-700 bg-emerald-50 text-emerald-900 px-4 py-1.5 text-xs font-bold hover:bg-emerald-100 transition">
                 Share on WhatsApp
               </a>
+              <button type="button" class="copy-wa-msg-btn rounded-full border border-gold/50 bg-ivory text-charcoal px-3.5 py-1.5 text-xs font-semibold hover:bg-champagne transition">
+                Copy Message
+              </button>
             </div>
           </div><div class="rounded-2xl border border-gold/35 bg-champagne/35 p-4 space-y-2.5">
             <div class="flex items-start justify-between gap-2">
@@ -1207,9 +1383,12 @@ document.addEventListener('click',function(event){
               <button type="button" data-copy-link="https://sumansadhukhan51-droid.github.io/Aparna-Suman-Wedding/?invite=both" class="copy-guest-link-btn rounded-full bg-gold-dark text-white px-4 py-1.5 text-xs font-bold hover:bg-accent transition">
                 Copy Guest Link
               </button>
-              <a href="https://wa.me/?text=You%20are%20warmly%20invited%20to%20celebrate%20the%20Wedding%20%26%20Reception%20of%20Aparna%20%26%20Suman!%0A%0AWedding%3A%20Friday%2C%2029th%20January%202027%20at%206%3A30%20PM%0AVenue%3A%20Heritage%20Courtyard%20Conservatory%0A%0AReception%3A%20Sunday%2C%2031st%20January%202027%20at%207%3A00%20PM%0AVenue%3A%20The%20Royal%20Orchid%20Banquet%0A%0AOpen%20Invitation%20Card%3A%0Ahttps%3A%2F%2Fsumansadhukhan51-droid.github.io%2FAparna-Suman-Wedding%2F%3Finvite%3Dboth" target="_blank" rel="noopener noreferrer" class="rounded-full border border-emerald-700 bg-emerald-50 text-emerald-900 px-4 py-1.5 text-xs font-bold hover:bg-emerald-100 transition">
+              <a href="https://api.whatsapp.com/send?text=You%20are%20warmly%20invited%20to%20celebrate%20the%20Wedding%20%26%20Reception%20of%20Aparna%20%26%20Suman!%0A%0AWedding%3A%20Friday%2C%2029th%20January%202027%20at%206%3A30%20PM%0AVenue%3A%20Heritage%20Courtyard%20Conservatory%0A%0AReception%3A%20Sunday%2C%2031st%20January%202027%20at%207%3A00%20PM%0AVenue%3A%20The%20Royal%20Orchid%20Banquet%0A%0AOpen%20Invitation%20Card%3A%0Ahttps%3A%2F%2Fsumansadhukhan51-droid.github.io%2FAparna-Suman-Wedding%2F%3Finvite%3Dboth" target="_blank" rel="noopener noreferrer" class="wa-share-link rounded-full border border-emerald-700 bg-emerald-50 text-emerald-900 px-4 py-1.5 text-xs font-bold hover:bg-emerald-100 transition">
                 Share on WhatsApp
               </a>
+              <button type="button" class="copy-wa-msg-btn rounded-full border border-gold/50 bg-ivory text-charcoal px-3.5 py-1.5 text-xs font-semibold hover:bg-champagne transition">
+                Copy Message
+              </button>
             </div>
           </div><div class="rounded-2xl border border-gold/30 bg-ivory p-3.5 flex flex-wrap items-center justify-between gap-2">
           <div class="text-xs">
@@ -1263,9 +1442,9 @@ document.addEventListener('click',function(event){
         </div>
 
         <!-- Direct Native Download Link Fallback (stays active for Android Chrome) -->
-        <div id="manualDownloadWrap" class="hidden rounded-xl border border-emerald-500/40 bg-emerald-50 p-3 text-xs text-emerald-950 flex flex-wrap items-center justify-between gap-2">
-          <span id="manualDownloadStatus" class="font-medium">File ready! If download didn't start automatically:</span>
-          <a id="manualDownloadLink" href="#" download="index.html" class="inline-flex items-center rounded-full bg-emerald-700 px-3.5 py-1.5 text-xs font-bold text-white hover:bg-emerald-800 transition">
+        <div id="manualDownloadWrap" class="rounded-xl border border-emerald-500/40 bg-emerald-50 p-3 text-xs text-emerald-950 flex flex-wrap items-center justify-between gap-2 hidden">
+          <span id="manualDownloadStatus" class="font-medium">Ready (216 KB). If download didn't start automatically:</span>
+          <a id="manualDownloadLink" href="blob:https://3hlbhzr6q24c1vpkzc3tu2z17bo9os3blo89277d5260sikz6z-h1045175073.scf.usercontent.goog/6b6d8b67-7fc2-45cb-be3a-0ef3a86e6143" download="index.html" class="inline-flex items-center rounded-full bg-emerald-700 px-3.5 py-1.5 text-xs font-bold text-white hover:bg-emerald-800 transition">
             Tap to Save index.html
           </a>
         </div>
@@ -1576,8 +1755,31 @@ document.addEventListener('click',function(event){
     </div>
   </aside>
 
+  <!-- External Link Fallback Modal (Shown when in-app Preview blocks opening Maps / Calendar / WhatsApp) -->
+  <div id="externalLinkModal" class="hidden fixed inset-0 z-[55] bg-charcoal/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="extLinkTitle">
+    <div class="relative w-full max-w-md rounded-[26px] bg-ivory border border-gold/45 shadow-2xl p-6 space-y-4 text-center">
+      <button id="extLinkCloseBtn" type="button" class="absolute top-3.5 right-3.5 w-8 h-8 rounded-full bg-champagne text-charcoal font-bold" aria-label="Close">×</button>
+      <div>
+        <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-gold-dark">External App Notice</p>
+        <h3 id="extLinkTitle" class="font-serif text-2xl font-semibold text-charcoal mt-1">Open Link</h3>
+        <p class="text-xs text-charcoal-soft mt-1.5 leading-relaxed">
+          This in-app preview blocks launching external apps directly. On your live GitHub site in Chrome, this button opens the app automatically.
+        </p>
+      </div>
+      <div id="extLinkUrlBox" class="rounded-xl bg-white border border-gold/30 p-3 font-mono text-[11px] text-charcoal-soft break-all select-all max-h-28 overflow-y-auto text-left"></div>
+      <div class="flex flex-wrap items-center justify-center gap-2.5">
+        <a id="extLinkDirectAnchor" href="#" target="_blank" rel="noopener noreferrer" class="rounded-full bg-gold-dark px-5 py-2.5 text-xs font-bold text-white hover:bg-accent transition">
+          Try Opening Directly ↗
+        </a>
+        <button id="extLinkCopyBtn" type="button" class="rounded-full border border-gold-dark bg-ivory px-5 py-2.5 text-xs font-bold text-gold-dark hover:bg-champagne transition">
+          Copy Link
+        </button>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
-  <div id="toast" role="status" aria-live="polite" class="fixed left-1/2 bottom-6 z-[60] -translate-x-1/2 translate-y-4 opacity-0 pointer-events-none transition-all duration-300 rounded-full bg-charcoal text-ivory border border-gold/45 px-5 py-2.5 text-xs sm:text-sm font-medium shadow-xl max-w-[90vw] text-center"></div>
+  <div id="toast" role="status" aria-live="polite" class="fixed left-1/2 bottom-6 z-[60] -translate-x-1/2 pointer-events-none transition-all duration-300 rounded-full bg-charcoal text-ivory border border-gold/45 px-5 py-2.5 text-xs sm:text-sm font-medium shadow-xl max-w-[90vw] text-center opacity-0 translate-y-4"></div>
 
   <script>
     (function () {
@@ -2009,6 +2211,55 @@ document.addEventListener('click',function(event){
         }
       }
 
+      let activeExtCopyPayload = '';
+      let activeExtCopyLabel = 'Link copied!';
+
+      function openExternalLinkModal(url, title, copyPayload, copyLabel) {
+        $('extLinkTitle').textContent = title || 'Open External Link';
+        $('extLinkUrlBox').textContent = url;
+        $('extLinkDirectAnchor').href = url;
+        activeExtCopyPayload = copyPayload || url;
+        activeExtCopyLabel = copyLabel || 'Link copied!';
+        $('extLinkCopyBtn').textContent = copyPayload && copyPayload !== url ? 'Copy Invite Message' : 'Copy Link';
+        $('externalLinkModal').classList.remove('hidden');
+      }
+
+      function closeExternalLinkModal() {
+        $('externalLinkModal').classList.add('hidden');
+      }
+
+      /**
+       * Reliable cross-browser external navigation handler for Google Maps,
+       * Google Calendar, and WhatsApp across Chrome, Safari, Android WebViews,
+       * and sandboxed in-app previews.
+       */
+      function handleExternalAnchorClick(e, url, title, copyPayload, copyLabel) {
+        if (!url) return;
+
+        // Inside sandboxed in-app preview iframes (like Gemini Preview), <a target="_blank">
+        // is often silently blocked. Try window.open() and show a helpful copy/open fallback if blocked.
+        if (inSandbox) {
+          e.preventDefault();
+          let opened = null;
+          try {
+            opened = window.open(url, '_blank', 'noopener,noreferrer');
+          } catch (err) {
+            opened = null;
+          }
+          if (!opened) {
+            openExternalLinkModal(url, title, copyPayload, copyLabel);
+          }
+          return;
+        }
+
+        // On live public sites inside restricted mobile WebViews (Instagram/FB/WhatsApp WebView),
+        // target="_blank" can be ignored — navigating the top frame hands off cleanly to Android/iOS apps.
+        if (isRestrictedWebView()) {
+          e.preventDefault();
+          window.location.href = url;
+        }
+      }
+
       /* ======================================================================
          3. Application State & Strict Guest vs. Host Initialization
          ====================================================================== */
@@ -2310,16 +2561,12 @@ document.addEventListener('click',function(event){
         $('venueDateTimeDisplay').textContent = `${formatFullDate(ev.date)} • ${formatTime12(ev.time)}`;
         $('venueMapsBtn').href = ev.mapsUrl;
 
-        // In restricted Android/social WebViews, target="_blank" can be blocked silently
-        const useSameTab = isRestrictedWebView();
-        ['letterMapsBtn', 'venueMapsBtn'].forEach((id) => {
+        // Keep standard _blank + rel on live browsers; Android WebView & Preview handled on click
+        ['letterMapsBtn', 'venueMapsBtn', 'letterGcalBtn'].forEach((id) => {
           const btn = $(id);
           if (!btn) return;
-          if (useSameTab) {
-            btn.removeAttribute('target');
-          } else {
-            btn.setAttribute('target', '_blank');
-          }
+          btn.setAttribute('target', '_blank');
+          btn.setAttribute('rel', 'noopener noreferrer');
         });
 
         // Keep Customize drawer live "Test Link" buttons synced
@@ -2394,12 +2641,28 @@ document.addEventListener('click',function(event){
               <h3 class="font-serif text-2xl font-semibold text-charcoal">${escapeHtml(item.title)}</h3>
               <p class="text-sm text-charcoal-soft leading-relaxed">${escapeHtml(item.desc)}</p>
             </div>
-            <a href="${escapeHtml(venueDetails.mapsUrl)}" ${useSameTab ? '' : 'target="_blank" rel="noopener"'} class="shrink-0 self-start sm:self-center rounded-full border border-gold/50 bg-ivory px-4 py-2 text-xs font-semibold text-charcoal hover:bg-champagne transition">
+            <a href="${escapeHtml(venueDetails.mapsUrl)}" target="_blank" rel="noopener noreferrer" class="event-dir-link shrink-0 self-start sm:self-center rounded-full border border-gold/50 bg-ivory px-4 py-2 text-xs font-semibold text-charcoal hover:bg-champagne transition">
               Directions
             </a>
           `;
+          const dirLink = row.querySelector('.event-dir-link');
+          if (dirLink) {
+            dirLink.addEventListener('click', (e) => {
+              handleExternalAnchorClick(e, venueDetails.mapsUrl, 'Open in Google Maps', venueDetails.mapsUrl, 'Google Maps link copied!');
+            });
+          }
           list.appendChild(row);
         });
+      }
+
+      function buildMotifArt(motif) {
+        if (motif === 'prodip') {
+          return `<svg class="w-28 h-28 opacity-90" viewBox="0 0 88 88"><use href="#prodipMotif" width="88" height="88" /></svg>`;
+        }
+        if (motif === 'lotus') {
+          return `<svg class="w-40 h-auto opacity-95" viewBox="0 0 280 230"><use href="#detailedPadmaLotus" width="280" height="230" /></svg>`;
+        }
+        return `<svg class="w-32 h-32 opacity-75" viewBox="0 0 320 320"><use href="#alpanaMandala" width="320" height="320" /></svg>`;
       }
 
       function buildMotifArt(motif) {
@@ -2620,7 +2883,8 @@ document.addEventListener('click',function(event){
         container.innerHTML = '';
 
         cards.forEach((c) => {
-          const waUrl = `https://wa.me/?text=${encodeURIComponent(buildWhatsAppMessage(c.scope))}`;
+          const waMessage = buildWhatsAppMessage(c.scope);
+          const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(waMessage)}`;
           const el = document.createElement('div');
           el.className = 'rounded-2xl border border-gold/35 bg-champagne/35 p-4 space-y-2.5';
           el.innerHTML = `
@@ -2638,11 +2902,24 @@ document.addEventListener('click',function(event){
               <button type="button" data-copy-link="${escapeHtml(c.url)}" class="copy-guest-link-btn rounded-full bg-gold-dark text-white px-4 py-1.5 text-xs font-bold hover:bg-accent transition">
                 Copy Guest Link
               </button>
-              <a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer" class="rounded-full border border-emerald-700 bg-emerald-50 text-emerald-900 px-4 py-1.5 text-xs font-bold hover:bg-emerald-100 transition">
+              <a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer" class="wa-share-link rounded-full border border-emerald-700 bg-emerald-50 text-emerald-900 px-4 py-1.5 text-xs font-bold hover:bg-emerald-100 transition">
                 Share on WhatsApp
               </a>
+              <button type="button" class="copy-wa-msg-btn rounded-full border border-gold/50 bg-ivory text-charcoal px-3.5 py-1.5 text-xs font-semibold hover:bg-champagne transition">
+                Copy Message
+              </button>
             </div>
           `;
+          const waAnchor = el.querySelector('.wa-share-link');
+          if (waAnchor) {
+            waAnchor.addEventListener('click', (e) => {
+              handleExternalAnchorClick(e, waUrl, 'Share on WhatsApp', waMessage, 'WhatsApp invite message copied!');
+            });
+          }
+          const copyMsgBtn = el.querySelector('.copy-wa-msg-btn');
+          if (copyMsgBtn) {
+            copyMsgBtn.addEventListener('click', () => copyText(waMessage, 'Invite message copied!'));
+          }
           container.appendChild(el);
         });
 
@@ -2717,6 +2994,7 @@ document.addEventListener('click',function(event){
           '#lightboxModal',
           '#pinModal',
           '#inviteModal',
+          '#externalLinkModal',
           '#drawerBackdrop',
           '#exportCodeWrap',
           '#manualDownloadWrap',
@@ -3109,6 +3387,38 @@ document.addEventListener('click',function(event){
         // .ics Calendar Download
         $('letterIcsBtn').addEventListener('click', downloadActiveIcs);
 
+        // Reliable External Link Handlers for Google Maps, Google Calendar & Test Links
+        $('letterMapsBtn').addEventListener('click', (e) => {
+          const ev = getEventDetails(activeInviteScope === 'both' ? activeTab : activeInviteScope);
+          handleExternalAnchorClick(e, ev.mapsUrl, 'Open in Google Maps', ev.mapsUrl, 'Google Maps link copied!');
+        });
+        $('venueMapsBtn').addEventListener('click', (e) => {
+          const ev = getEventDetails(activeInviteScope === 'both' ? activeTab : activeInviteScope);
+          handleExternalAnchorClick(e, ev.mapsUrl, 'Open in Google Maps', ev.mapsUrl, 'Google Maps link copied!');
+        });
+        $('letterGcalBtn').addEventListener('click', (e) => {
+          const ev = getEventDetails(activeInviteScope === 'both' ? activeTab : activeInviteScope);
+          const gcalUrl = buildGoogleCalendarUrl(ev);
+          handleExternalAnchorClick(e, gcalUrl, 'Add to Google Calendar', gcalUrl, 'Google Calendar link copied!');
+        });
+        $('testWedMapBtn').addEventListener('click', (e) => {
+          const url = getEventDetails('wedding').mapsUrl;
+          handleExternalAnchorClick(e, url, 'Test Wedding Google Map', url, 'Wedding map link copied!');
+        });
+        $('testRecMapBtn').addEventListener('click', (e) => {
+          const url = getEventDetails('reception').mapsUrl;
+          handleExternalAnchorClick(e, url, 'Test Reception Google Map', url, 'Reception map link copied!');
+        });
+
+        // External Link Fallback Modal Controls
+        $('extLinkCloseBtn').addEventListener('click', closeExternalLinkModal);
+        $('externalLinkModal').addEventListener('click', (e) => {
+          if (e.target === $('externalLinkModal')) closeExternalLinkModal();
+        });
+        $('extLinkCopyBtn').addEventListener('click', () => {
+          copyText(activeExtCopyPayload, activeExtCopyLabel);
+        });
+
         // Copy Google Maps Link button in Venue card
         $('venueCopyMapBtn').addEventListener('click', () => {
           const ev = getEventDetails(activeInviteScope === 'both' ? activeTab : activeInviteScope);
@@ -3131,6 +3441,8 @@ document.addEventListener('click',function(event){
             else if (e.key === 'ArrowRight') openLightbox(lightboxIndex + 1);
           } else if (!$('pinModal').classList.contains('hidden') && e.key === 'Escape') {
             closePinModal();
+          } else if (!$('externalLinkModal').classList.contains('hidden') && e.key === 'Escape') {
+            closeExternalLinkModal();
           } else if (!$('inviteModal').classList.contains('hidden') && e.key === 'Escape') {
             closeInviteModal();
           } else if (!$('customizeDrawer').classList.contains('translate-x-full') && e.key === 'Escape') {
